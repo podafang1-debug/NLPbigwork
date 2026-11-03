@@ -1,0 +1,14 @@
+China says it has launched an investigation into Nvidia over suspected violations of the country's anti-monopoly law, a probe widely seen as a retaliatory shot against Washington's latest curbs on the Chinese chip sector.
+The statement from the State Administration for Market Regulation announcing the probe did not elaborate on how the US company, known for its artificial intelligence and gaming chips, might have violated China's anti-monopoly laws.
+It said the US chipmaker was also suspected of violating commitments it made during its acquisition of Israeli chip designer Mellanox Technologies, under terms outlined in the regulator's 2020 conditional approval of that deal.
+The announcement on Monday is the latest salvo in a long-running trade war between China and the United States as the countries vie for technological superiority.
+Last week, four of China's top industry associations issued a rare and co-ordinated response saying that Chinese companies should be wary of buying US chips as they were "no longer safe" and should buy locally instead.
+Nvidia's shares closed 2.5 per cent lower on Monday.
+An Nvidia spokesperson said the company worked hard to "provide the best products we can in every region and honor our commitments everywhere we do business", adding "we are happy to answer any questions regulators may have about our business".
+The probe is unlikely to have much of an impact on the company, particularly in the near term because most of Nvidia's most advanced chips are already restricted from being sold into China, TECHnalysis Research chief analyst Bob O'Donnell told Reuters.
+The investigation comes after the US launched its third crackdown in three years on China's semiconductor industry, which saw Washington curb exports to 140 companies including chip equipment makers.
+Shortly after Washington's announcement last week, Beijing banned exports to the US of the critical minerals gallium, germanium and antimony.
+Nvidia is one of many companies caught up in US-China friction. US sanctions in 2022 banned shipments of A100 and H100 AI chips to China, leading Nvidia to develop modified versions.
+These China-specific variants were later restricted under tightened US controls in October 2023, prompting Nvidia to release another set of modified chips for the Chinese market.
+"It's clear that the Chinese government is trying to react against recent restrictions from the US, but their ability to impact the US semiconductor industry continues to decrease over time," O'Donnell said.
+Australian Associated Press

@@ -1,0 +1,4 @@
+# Large corpus files are shared separately; keep local copies.
+/交付给组员_制裁语料/数据/sanction_articles.jsonl
+/交付给组员_制裁语料/数据/sanction_event_article.jsonl
+/交付给组员_制裁语料/数据/sanction_events.jsonl

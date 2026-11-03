@@ -1,0 +1,97 @@
+OpenAI CEO Sam Altman says that export controls alone won’t hold back China's AI ambitions — “My instinct is that doesn’t work”
+“I’m worried about China.” — Sam Altman | Altman is the second major tech company CEO to question the effectiveness of export controls.
+OpenAI CEO Sam Altman has said in an interview that the U.S. could be underestimating China’s progress and capability in artificial intelligence. CNBC quoted Altman saying that export controls alone likely aren’t a reliable solution and that he’s worried about America’s biggest rival since the Cold War.
+“There’s inference capacity, where China probably can build faster. There’s research, there’s product; a lot of layers to the whole thing,” Sam told CNBC. “I don’t think it’ll be as simple as: Is the U.S. or China ahead?”
+Altman is the second CEO of a major tech company that has questioned the effectiveness of export controls. Nvidia CEO Jensen Huang has said time and again that this policy was a failure, claiming that stopping China from getting AI chips like the Nvidia H20 and AMD MI308 is stifling the U.S.’s economic and technological leadership. It’s argued that despite the numerous bans, China was still able to develop advanced AI LLMs, like DeepSeek.
+“My instinct is that doesn’t work,” Altman added. “You can export-control one thing, but maybe not the right thing… maybe people build fabs or find other workarounds.”
+Even if Washington fully banned the export of all AI chips to Beijing, Chinese companies would still be able to get their hands on them through the black market. Just last quarter, it’s alleged that at least a billion dollars’ worth of banned Nvidia GPUs have entered China, with some smugglers even advertising that they can get their hands on the B300 even before it has officially launched.
+Despite this, Beijing is encouraging its companies to move away from Nvidia. Chinese state media branded the H20 as unsafe and outdated, instead urging companies to rely on domestic hardware. This might be a difficult task, though, especially as Nvidia’s product stack is what gives it an advantage over its competitors. And even though its homegrown chips aren’t as powerful as what Nvidia offers, it can overcome this limitation through sheer brute force. This won’t be a problem for the country, too, as it has ample electricity production to cover the power demand of its burgeoning AI industry — something that the U.S. is having trouble keeping up with.
+Follow Tom's Hardware on Google News to get our up-to-date news, analysis, and reviews in your feeds. Make sure to click the Follow button.
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+acadia11 The US needs to realize they can not hold back China's AI ambition, it's trying to hold back water, the wheel, electicity, internet , railroads, ... China unlike say Russia has made being the worlds technological juggernaut their priority. Remember historically China was a cradle of man's technological innovation ... after a few centuries of isolationist ideals put them in the backseat and they've been on this March since opening their borders again the 1800's and really made this a priority in the 1970's or being in the position as they turned away from egalitarian ideals of peasent workers and what not. The truth is China is just re-asserting their place in the world which has historically been one of the world's super powers ... it's always been the most populous area since man walked out of Africa and the fact is advancement in culture has generally been a function of population size. China simply put has too many resources and too many minds and access to information that stopping them from AI advancement is a silly idea. Jensen is correct on one thing and it makes sense he understood Nvidias power was in essentially becoming the framework for AI by supplying the compute and building CUDA to take advantage of the GPU compute.Reply
+ 
+NOw that's ubiquitous Nvidia is well Nvidia much like x86 (IBM compaitible) won the PC race. Mkaing China reliant on US technology was the only real answer but China's government understnads the importance of self sufficiency controlling exports will just accelerate them building out a complete full stack solution that rivals Nvidia, and with the current geo-political landscape their will be plenty of adopters of Chinese tech. YOu see it especially in Africa. While the US is going into an isolationist mentality ... they are creating a vacuum and China more so then say Russia is filling that void. China is number two in AI only behind the US , and they'll ahve the compute capabilities in next couple of years and full stack framework to go with it with in that timeframe. But I believe the idea is to get the best deal possible now on a clearly soon to be much more formidable frenemy, foe, friend , enemy ... don't know o the world stage.
+- 
+zsydeepsky I would say that AI is something too important to be held by only one nation and privately owned companies.Reply
+So having China provide open-source AI models is a good thing for everyone, including Americans.
+- 
+bit_user Reply
+ I don't agree with the overall air of inevitability. The question isn't whether China will develop AI technologies and capabilities, but whether it will dominate this market. That isn't a foregone conclusion.acadia11 said:The US needs to realize they can not hold back China's AI ambition, it's trying to hold back water, the wheel, electicity, internet , railroads,
+ 
+ 
+ There are lots of examples of societies which went through a spurt of advancement, only later to fall behind. Where do you think decimal numbers came from, for instance?acadia11 said:historically China was a cradle of man's technological innovation ...
+ 
+ Past performance is not a predictor of future results. All it means is that there was the right confluence of factors to support those developments. It's sort of like why Europe had the dark ages, followed by the renaissance. It was the same countries and the same people, but conditions changed to favor enlightenment.
+ 
+ 
+ That's their state-approved narrative, at least.acadia11 said:China is just re-asserting their place in the world which has historically been one of the world's super powers
+ 
+ 
+ India isn't far behind.acadia11 said:it's always been the most populous area
+ 
+ 
+ Restricting access to US hardware does slow Chinese developments of AI models. That's why China is upset over the policy. Sanctions don't have to be leak-proof to have an impact.acadia11 said:China's government understnads the importance of self sufficiency controlling exports will just accelerate them building out a complete full stack solution that rivals Nvidia,
+ 
+ On the other hand, it is forcing China to invest more in its hardware stack. That part is getting accelerated. The way China would've preferred to do it is leverage US hardware to win the race towards the best AI models and algorithms. Then, use that dominance to support an indigenous hardware stack. They don't appreciate being forced to rebuild the entire stack, all at once.
+ 
+ 
+Not just political, but also economic. They can afford to subsidize products until they sew up a market, which is a major way they achieve domination. Once the competitors and their supporting infrastructure are gone, prices will go up to help fund the next industry they want to dominate.acadia11 said:with the current geo-political landscape their will be plenty of adopters of Chinese tech.
+- 
+bit_user Reply
+ Most of their models aren't and won't be open source. Deep Seek's open source model was mostly a publicity stunt, and it worked!zsydeepsky said:having China provide open-source AI models is a good thing for everyone, including Americans.
+ 
+If China is so committed to open source models, let's have them prove it by open sourcing the Tik Tok algorithm.
+- 
+Alex/AT It's okay, China can burn as much energy for nothing as they want.Reply
+I actually won't be surprised if "AI" hype ambitions will bring China down eventually.
+- 
+Constellar Reply
+ I don't even know where to begin with this bit of Xinhua propaganda...acadia11 said:The US needs to realize they can not hold back China's AI ambition, it's trying to hold back water, the wheel, electicity, internet , railroads, ... China unlike say Russia has made being the worlds technological juggernaut their priority. Remember historically China was a cradle of man's technological innovation ... after a few centuries of isolationist ideals put them in the backseat and they've been on this March since opening their borders again the 1800's and really made this a priority in the 1970's or being in the position as they turned away from egalitarian ideals of peasent workers and what not. The truth is China is just re-asserting their place in the world which has historically been one of the world's super powers ... it's always been the most populous area since man walked out of Africa and the fact is advancement in culture has generally been a function of population size. China simply put has too many resources and too many minds and access to information that stopping them from AI advancement is a silly idea. Jensen is correct on one thing and it makes sense he understood Nvidias power was in essentially becoming the framework for AI by supplying the compute and building CUDA to take advantage of the GPU compute.
+ 
+ NOw that's ubiquitous Nvidia is well Nvidia much like x86 (IBM compaitible) won the PC race. Mkaing China reliant on US technology was the only real answer but China's government understnads the importance of self sufficiency controlling exports will just accelerate them building out a complete full stack solution that rivals Nvidia, and with the current geo-political landscape their will be plenty of adopters of Chinese tech. YOu see it especially in Africa. While the US is going into an isolationist mentality ... they are creating a vacuum and China more so then say Russia is filling that void. China is number two in AI only behind the US , and they'll ahve the compute capabilities in next couple of years and full stack framework to go with it with in that timeframe. But I believe the idea is to get the best deal possible now on a clearly soon to be much more formidable frenemy, foe, friend , enemy ... don't know o the world stage.
+ First of all, it was the Roman empire --not China, that was the ancient superpower, especially in matters related to tech innovation (I don't care what that weak, poorly-cited article in Wikipedia has to say on the matter). But the real defining historical moment was the Western Renaissance, which brought forth scientific inquiry and innovation like the Cambrian explosion brought forth life: great names like Newton, Copernicus, Goethe, Jenner, Hooke, ... They all march past in an endless procession. In short order, modern chemistry, mathematics, physics, astronomy, biology, they were all borne of Western thought. China was quite aware of our achievements, yet did nothing but invent gunpowder by accident, and "invent" paper of all things. Until the 21st century, this is the essence of China's contribution to the world. The UK during the 19th century of humiliation failed to force China into Renaissancing. Hell, even the United States's mighty, towering scientific achievements post WW2 failed to make China Renaissance. Nixon, and later American industrialists and universities had to go down there and shove a love of science down the throats of the Chinese, and even then they didn't quite grab hold of it until they started making big money from it.
+ 
+ Chairman Xi made China do the 180* turn around with his talk of national rejuvenation. Jinping has been speaking of global domination by 2049 (guess the significance of the year. The year is no accident). This has been resonating with the Chinese people, making them actually believe in all this poppycock about how China somehow has a right to Lord over the rest of the world because they're the middle kingdom or some nonsense. Nevertheless, the Chinese have been lapping it up, working hard to meet Chairman Xi 's 2049 unspoken deadline.
+ 
+ There are currently 23 years to go. Do you guys think China can kick our asses by then? That means, of course, that China's GDP has to blast past ours, and so far, China is doing a poor job of it. We sit at $30T and China at only $19T.
+ 
+ It's flawed thinking to say that people are an asset. They are, up to a point. When you get into populations of the scale of China's, then their numbers become a liability because you just end up with a surplus number of engineers sitting around twiddling their collective thumbs, waiting for an innovation to arrive so that they can engineer products of it. Unlike infrastructure development--which can take place at breakneck speed (and whose speed is population-dependent), science really is zero-sum: s scientific development can only accelerate to a point, and this point has been reached over 30 years ago. You notice how we're still using cellphones? They were introduced in 2007 and have undergone little change since then. They will continue to dominate for the foreseeable future because cellphone science depends on other branches of science for its progress and ultimate retirement. Soon, cellphones will have been around longer than land-line telephony with autorouting, and have already been around longer than telephones with push-button dialing. All of this stagnation despite a near 20-fold increase in the number of engineers since the late 20th century.
+ 
+ China is beating us in patents but the whole world by now knows they are shit patents, and that the United States remains the hub of scientific advancements. You ever read a journal paper by Chinese authors? These biased nationalists will only work with other Chinese, cute other Chinese in their work, and be financed by Chinese institutions. Therefore, Chinese patents or journals cannot be taken seriously, nor are they taken seriously.
+ 
+ China's great numbers are helpful only in areas of manufacturing and infrastructure building. When it comes to the scientific pursuit, only a curious mind and a passion for the work will meet the overbearing and demanding finish line; sending a bunch of kids through engineering college in a regimented, hierarchical and authoritarian society won't cut the mustard.
+ 
+You guys ever notice that the great Chinese ideas of the 20th and 21st centuries have been accomplished by Chinese scientists who were educated at American universities? There's a reason for this, and that reason is not related to educational rigor!
+- 
+Constellar Reply
+ Good point about tic toc. Also, the primary and only reason why DeepSeek and other Chinese LLMs are open-source is because... Wait for it... It's because the Chinese AI is largely based off of American AI. No big risk to proprietary company Intel if that Intel isn't even original...bit_user said:Most of their models aren't and won't be open source. Deep Seek's open source model was mostly a publicity stunt, and it worked!
+ 
+If China is so committed to open source models, let's have them prove it by open sourcing the Tik Tok algorithm.
+- 
+zsydeepsky Replybit_user said:Most of their models aren't and won't be open source. Deep Seek's open source model was mostly a publicity stunt, and it worked!
+ 
+ If China is so committed to open source models, let's have them prove it by open sourcing the Tik Tok algorithm.
+ I see you haven't been following the AI model updates.
+ 
+ You can check all open-source AI models from Huggingface, the Chinese models occupy more than half of the first page of the trending models. I'll list them for you to check yourself:
+ 
+ Qwen/Qwen-Image-Editdeepseek-ai/DeepSeek-V3.1-Basetencent/Hunyuan-GameCraft-1.0zai-org/GLM-4.5VAIDC-AI/Ovis2.5-9Bopenbmb/MiniCPM-V-4stepfun-ai/NextStep-1-Largerednote-hilab/dots.ocrPhr00t/WAN2.2-14B-Rapid-AllInOne
+ Then some models derived from them, such as:
+ janhq/Jan-v1-4Blightx2v/Qwen-Image-Lightning
+ The thing is, Open-source models are almost dominated by Chinese models now. And they are not just listed models, but actually have been used, not only by Chinese consumers, but also by Western users. You can see it from OpenRouters model usage ranklists. in this list, you can see other Chinese model names (since older models might still be used in some existing systems), such as:
+ 
+ ERNIE 4.5 21B A3BQwQ 32B RpR v1GLM Z1 32BInternVL3 14BMiniMax M1GLM 4 32BQwen-Turbo
+ On the other hand, American companies have almost fully retreated from open-source models, like Meta discontinued Llama, Google open-sourced only Gemma but not Gemini, Elon Musk promised to open-source Grok2 which hasn't been realized yet, and Claude that never went open source.
+ 
+ The Chinese models are gaining traffic even from American users, literally because they have very little choice. Only China is providing open-source models that match cutting-edge private models with vast variety of choices.
+ 
+So no, DeepSeek is not a publicity stunt, it's just the first name you saw on mainstream news reports, and it's only a glimpse of China's AI industry.
+- 
+truenorth At best you slow them down a bit. But while you do that, they develop independent means and the means to compete in the global hardware market. Once you start using export controls, you have the beginnings of annoying defeat and lacking the confidence to "win".Reply
+- 
+Constellar Reply
+ Tell that to the Chinese! The Chinese have shown that controls work. Just look at what their forced joint venture controls have done for their automotive industry--absolutely crushed Volkswagen and General Motors, and BYD is in first place. When you didn't do controls like with Tesla, Tesla is still the number one EV seller in China, meaning eliminating controls cause native businesses to suffer.truenorth said:At best you slow them down a bit. But while you do that, they develop independent means and the means to compete in the global hardware market. Once you start using export controls, you have the beginnings of annoying defeat and lacking the confidence to "win".
+ Just look at what controls on the iPhone has done--it allowed an inferior phone brand with a long-obsolete chip processor to sell to the number one position in China, and at the same price as iPhone products! And shutting out Facebook, open AI, X, Google and others from the Chinese market altogether only resulted in Chinese equivalent companies flourishing in their home markets.
+So don't tell me controls don't work; China is living proof that they not only work, but they destroy the foreign competition!

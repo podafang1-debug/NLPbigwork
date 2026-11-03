@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-10-01 17:14:11",
+  "main_events": 40022,
+  "primary_and_both": 40022,
+  "extended_events": 2072900,
+  "unique_articles_fetched": 24036,
+  "events_with_text": 22187,
+  "events_without_text": 17835,
+  "text_coverage": 0.5544,
+  "fetch_status_distribution": {
+    "ok": 12643,
+    "blocked": 5431,
+    "too_short": 1360,
+    "error": 1792,
+    "timeout": 984,
+    "dead": 1687,
+    "paywall": 122,
+    "non_html": 17
+  },
+  "fetch_source_distribution": {
+    "live": 24021,
+    "wayback": 15
+  },
+  "decode_method_distribution": {
+    "http_header:utf-8": 13121,
+    "": 9935,
+    "meta_charset:utf-8": 528,
+    "http_header:latin-1": 319,
+    "fallback:gb18030": 57,
+    "bom:utf-8-sig": 37,
+    "charset_normalizer:cp1252": 12,
+    "charset_normalizer:cp775": 7,
+    "fallback:cp1252": 6,
+    "fallback:shift_jis": 5
+  },
+  "extract_method_distribution": {
+    "trafilatura": 13018,
+    "": 9935,
+    "bs4_wholepage": 1067,
+    "bs4_selector:main": 4,
+    "bs4_selector:article": 3,
+    "bs4_selector:#content": 2,
+    "bs4_density": 2,
+    "bs4_selector:[role=main]": 2,
+    "bs4_paragraphs": 2,
+    "bs4_selector:.article-body": 1
+  },
+  "top_domains": {
+    "www.msn.com": 745,
+    "www.yahoo.com": 394,
+    "www.theepochtimes.com": 331,
+    "www.dailymail.co.uk": 285,
+    "news.yahoo.com": 231,
+    "www.globalsecurity.org": 159,
+    "www.reuters.com": 154,
+    "www.scmp.com": 138,
+    "www.cbc.ca": 128,
+    "www.breitbart.com": 126,
+    "www.globaltimes.cn": 125,
+    "www.newsweek.com": 122,
+    "www.theguardian.com": 119,
+    "www.foxnews.com": 119,
+    "economictimes.indiatimes.com": 117,
+    "www.marketscreener.com": 114,
+    "timesofindia.indiatimes.com": 114,
+    "biztoc.com": 114,
+    "www.taipeitimes.com": 108,
+    "www.bignewsnetwork.com": 105
+  },
+  "language_distribution": {
+    "en": 13122,
+    "ko": 27,
+    "zh": 22,
+    "de": 4,
+    "it": 4,
+    "unknown": 3,
+    "ru": 2,
+    "fr": 2,
+    "es": 2,
+    "id": 1,
+    "hi": 1,
+    "nl": 1
+  },
+  "language_name_zh": {
+    "en": "英语",
+    "zh": "中文",
+    "ja": "日语",
+    "ko": "韩语",
+    "es": "西班牙语",
+    "pt": "葡萄牙语",
+    "fr": "法语",
+    "de": "德语",
+    "it": "意大利语",
+    "ru": "俄语",
+    "ar": "阿拉伯语",
+    "th": "泰语",
+    "vi": "越南语",
+    "id": "印尼语",
+    "ms": "马来语",
+    "tr": "土耳其语",
+    "nl": "荷兰语",
+    "pl": "波兰语",
+    "hi": "印地语",
+    "fa": "波斯语",
+    "uk": "乌克兰语",
+    "he": "希伯来语",
+    "el": "希腊语",
+    "sv": "瑞典语",
+    "da": "丹麦语",
+    "no": "挪威语",
+    "fi": "芬兰语",
+    "cs": "捷克语",
+    "ro": "罗马尼亚语",
+    "hu": "匈牙利语",
+    "bg": "保加利亚语",
+    "tl": "他加禄语",
+    "bn": "孟加拉语",
+    "ta": "泰米尔语",
+    "ur": "乌尔都语",
+    "my": "缅甸语",
+    "km": "高棉语",
+    "lo": "老挝语",
+    "ne": "尼泊尔语",
+    "si": "僧伽罗语",
+    "ka": "格鲁吉亚语",
+    "az": "阿塞拜疆语",
+    "kk": "哈萨克语",
+    "uz": "乌兹别克语",
+    "unknown": "未知/过短"
+  },
+  "language_method_distribution": {
+    "langdetect": 13187,
+    "none": 3,
+    "script_rule": 1
+  },
+  "mojibake_repaired_count": 9,
+  "text_quality_distribution": {
+    "full": 12405,
+    "too_short": 514,
+    "nav_like": 154,
+    "paywall_partial": 116,
+    "error_page": 2
+  },
+  "validation": [
+    {
+      "file": "sanction_event_article.jsonl",
+      "records": 40022,
+      "bad_json_lines": 0,
+      "bad_utf8": 0,
+      "with_replacement_char": 0,
+      "with_surrogate_issue": 0,
+      "with_suspected_mojibake": 0,
+      "empty_article_text": 17835,
+      "date_out_of_range": 0,
+      "cameo_not_primary": 0,
+      "dyad_not_both_in_7": 0,
+      "distinct_article_keysets": 1,
+      "sample_errors": []
+    },
+    {
+      "file": "sanction_events.jsonl",
+      "records": 40022,
+      "bad_json_lines": 0,
+      "bad_utf8": 0,
+      "with_replacement_char": 0,
+      "with_surrogate_issue": 0,
+      "with_suspected_mojibake": 0,
+      "empty_article_text": 40022,
+      "date_out_of_range": 0,
+      "cameo_not_primary": 0,
+      "dyad_not_both_in_7": 0,
+      "distinct_article_keysets": 1,
+      "sample_errors": []
+    },
+    {
+      "file": "sanction_articles.jsonl",
+      "records": 24046,
+      "bad_json_lines": 0,
+      "bad_utf8": 0,
+      "with_replacement_char": 0,
+      "with_surrogate_issue": 0,
+      "with_suspected_mojibake": 0,
+      "empty_article_text": 24046,
+      "date_out_of_range": 24046,
+      "cameo_not_primary": 24046,
+      "dyad_not_both_in_7": 24046,
+      "distinct_article_keysets": 1,
+      "sample_errors": []
+    }
+  ],
+  "files": {
+    "sanction_events.jsonl": {
+      "bytes": 158678614,
+      "mb": 158.68
+    },
+    "sanction_event_article.jsonl": {
+      "bytes": 199452949,
+      "mb": 199.45
+    },
+    "sanction_articles.jsonl": {
+      "bytes": 88694203,
+      "mb": 88.69
+    },
+    "sanction_articles.csv": {
+      "bytes": 25164552,
+      "mb": 25.16
+    },
+    "sanction_extended_events.parquet": {
+      "bytes": 160571642,
+      "mb": 160.57
+    },
+    "sanction_dataset.json.gz": {
+      "bytes": 34083643,
+      "mb": 34.08
+    }
+  }
+}

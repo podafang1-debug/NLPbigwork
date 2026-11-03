@@ -1,0 +1,99 @@
+Tentative trade as markets await the FOMC Minutes and Nvidia earnings - Newsquawk European Opening News
+- APAC stocks were choppy, cautious, and eventually traded subdued, as the region held a tentative stance ahead of the FOMC minutes and NVIDIA earnings.
+- The Trump administration has been secretly working in consultation with Russia to draft a new plan to end the war in Ukraine, according to Axios sources; Russia said Ukraine attempted to strike targets deep inside Russian territory.
+- BoJ Governor Ueda, Japanese Finance Minister Katayama, and Japanese Economy Minister Kiuchi are set to meet at 09:10 GMT (04:10 EST), according to JiJi; Japanese Finance Minister Katayama is expected to speak to media at 09:30 GMT (04:30 EST).
+- The White House confirmed that US President Trump is set to speak at the US-Saudi investment forum on Wednesday at 12:00 EST (17:00 GMT) in Washington.
+- US Treasury Secretary Bessent said US President Trump may announce the next Fed Chair before Christmas, via Fox News.
+- Looking ahead, highlights include UK CPI, EZ HICP (Final), US International Trade (Aug), FOMC Minutes, Fed’s Williams, Logan, Barkin, Miran; BoE’s Dhingra, supply from the UK & US. Earnings from NVIDIA, Target & Lowe’s.
+- Click for the Newsquawk Week Ahead.
+Newsquawk in 3 steps:
+1. Subscribe to the free premarket movers reports
+2. Listen to this report in the market open podcast (available on Apple and Spotify)
+3. Trial Newsquawk’s premium real-time audio news squawk box for 7 days
+US TRADE
+EQUITIES
+- US stocks were lower, albeit settling well off troughs, as mega-cap sectors Consumer Discretionary and Technology underperformed amid continued concerns regarding AI overvaluation. These worries were heightened on Tuesday, as Rothschild downgraded both Amazon and Microsoft, saying it’s time to take a more cautious stance on AI hyperscalers. Health and Energy sat at the top of the sectorial breakdown, with the latter buoyed by strength in the crude complex, albeit not on any specific headline driver.
+- SPX -0.83% at 6,617, NDX -1.20% at 24,503, DJI -1.05% at 46,103, RUT +0.21% at 2,346.
+- Click here for a detailed summary.
+NOTABLE US HEADLINES
+- US President Trump said he has begun interviews for Fed Chair and would love to remove Powell immediately, adding he thinks he already knows his choice; he said there are some surprising names under consideration but he may go the standard route, and noted that people are holding him back from firing Powell, according to Reuters.
+- US Treasury Secretary Bessent said US President Trump may announce the next Fed Chair before Christmas, via Fox News.
+US DELAYED DATA UPDATES
+- The US Department of Labor said weekly jobless-claims data will be released on Thursday and that a technical issue caused an early posting of some of the claims data, according to Reuters.
+- The BLS said the PPI for September will be released on November 25th, while the Import and Export Price Indices for September will be released on December 3rd, 2025, according to Reuters.
+NOTABLE US EQUITY HEADLINES
+- Meta (META) won its FTC antitrust trial over the Instagram and WhatsApp acquisitions, with the judge ruling the deals did not create an illegal monopoly, according to Bloomberg.
+- NVIDIA (NVDA) and Microsoft (MSFT) are committing to invest in Anthropic’s next fundraising round, according to Reuters citing sources.
+- US President Trump posted "Investment in AI is helping to make the U.S. Economy the “HOTTEST” in the World — But overregulation by the States is threatening to undermine this Growth Engine...We MUST have one Federal Standard instead", via Truth Social.
+- Tesla (TSLA) CEO Musk and NVIDIA (NVDA) CEO Huang are set to participate in a panel at the US-Saudi investment forum on November 19th, according to Reuters.
+- Elon Musk's xAI is said to be in advanced talks to raise USD 15bln in new equity at a USD 230bln valuation, according to WSJ sources.
+TRADE/TARIFFS
+- US President Trump said China is on schedule in buying US farm products but wants China to speed up soybean purchases, adding that he wants Treasury Secretary Bessent to tell China to accelerate those purchases, according to Reuters.
+- The White House stated that the US and Saudi Arabia have agreed to increase engagement on trade issues in the coming weeks, with an agreement secured for Saudi Arabia to purchase nearly 300 American tanks. President Trump approved a major defence sale package, including future F-35 deliveries. Key Saudi-US achievements include a civil nuclear cooperation agreement, advancements in critical minerals cooperation, and a landmark AI memorandum of understanding (MOU).
+- The White House confirmed that US President Trump is set to speak at the US-Saudi investment forum on Wednesday at 12:00 EST (17:00 GMT) in Washington.
+APAC TRADE
+EQUITIES
+- APAC stocks were choppy, cautious, and eventually traded subdued, as the region held a tentative stance ahead of the FOMC minutes and NVIDIA earnings.
+- ASX 200 printed on either side of the unchanged mark with limited news flow in the region. Wage Price Index data came in as expected, producing little market reaction. The index found support from gains in gold miners after the metal bounced from support around USD 4,000/oz.
+- Nikkei 225 experienced choppy trade, swinging between gains and losses. Following modest opening gains, the index quickly turned negative within the first 30 minutes as JGB yields continued to rise, while Japan navigated ongoing tensions with China and PM Takaichi's fiscal package. Nikkei thereafter moved to session highs above 49,000 before trimming those gains once again.
+- KOSPI saw a sharp acceleration in losses shortly after the open (-2.2% at one point), driven by declines in its heavily-exposed tech sector, with Samsung Electronics falling some 3% at one point. KOSPI thereafter trimmed a bulk of its losses but remained negative.
+- Hang Seng and Shanghai Comp opened with modest, cautious gains, in contrast to the more negative tone in Japan and South Korea, although the former later conformed to the global tech losses, whilst the latter gave up initial modest gains.
+- US equity futures initially traded flat but soon adopted a negative bias as sentiment soured in Japan and South Korea shortly after the open. Some positivity was seen around the China open, although futures later waned once again ahead of FOMC minutes and NVIDIA earnings.
+- European equity futures Indicative of an uneventful open with the Euro Stoxx 50 future U/C after cash closed -1.9% on Tuesday.
+FX
+- DXY was choppy in a narrow 99.524–99.669 range, remaining within Tuesday's parameters for most of the session before it eclipsed yesterday's peak (99.661) before trimming modest gains. Market focus shifted towards the FOMC minutes, with attention also on NVIDIA earnings.
+- EUR/USD saw little movement as the pair consolidated following yesterday's losses, which saw it fall below the 1.16 mark. Traders are now looking ahead to the EZ Final CPI data, though this is unlikely to have a significant impact on EUR assets.
+- GBP/USD continued to tread water ahead of the upcoming UK CPI, with current BoE pricing suggesting a 79% chance of a 25bps rate cut at the December 18th announcement.
+- USD/JPY traded choppily within a tight range, with the yen showing modest strength as risk sentiment in Japan and South Korea deteriorated. The pair fluctuated around 155.50, staying within the 154.81–155.73 range seen yesterday. Some JPY weakness was seen on reports that the Chinese government issued a renewed ban on Japanese seafood imports.
+- Antipodeans eventually traded lower as sentiment tilted lower. AUD saw little reaction to the Australian Wage Price Index, which printed in line with expectations and prior readings.
+- PBoC set USD/CNY mid-point at 7.0872 vs exp. 7.1121 (Prev. 7.0856)
+FIXED INCOME
+- 10yr UST futures held a mild upward bias following the previous day’s steepening, supported by the cautious risk profile across APAC.
+- Bund futures were underpinned amid the cautious risk tone, with little material data on the EZ docket, as traders focused on the upcoming FOMC minutes and NVIDIA earnings.
+- 10yr JGB futures bucked the trend, with yields rising across the Japanese curve. The market remained under pressure, with downticks after Japan’s 20-year JGB auction, where weak demand raised concerns about the fiscal stimulus plan, although the 10yr JGB future edged higher after the initial reaction to the auction. Meanwhile, the 40-year JGB yield reached a record high of 3.685%.
+- Japan sold JPY 600bln vs exp. JPY 800bln 20-year JGB; b/c 3.28x (prev. 3.56x), average yield 2.809% (prev. 2.674%)
+- Australia sold AUD 1bln 2.75% 2035 AGB; b/c 3.65x (prev. 2.91x), average yield 4.414% (prev. 4.1047%).
+- China prices 4-year EUR bond at mid swaps +5bps (vs IPT mid swaps +28bps); prices 7-year EUR bond at mid swaps +13bps (vs IPT mid swaps +38bps), according to the term sheet
+COMMODITIES
+- Crude futures consolidated after the prior day's gains, which occurred despite no specific headlines. The upside coincided with the Trump/Saudi Crown Prince conference, likely due to traders' belief that the recent US-Saudi engagement reduced pressure on the Kingdom to lower oil prices. Mild downticks were seen overnight following reports that the Trump administration has been working with Russia to draft a new plan to end the war in Ukraine, according to Axios sources.
+- Spot gold was uneventful for most of the session after finding support at USD 4,000/oz on Tuesday, with traders focusing on the upcoming FOMC minutes ahead of NVIDIA earnings. Modest upticks were seen across precious metals overnight around the China open and despite a lack of newsflow.
+- Copper futures were subdued and largely reflected the broader cautious and tentative risk profile across markets.
+- US Private inventory data (bbls): Crude +4.4mln (exp. -0.6mln), Distillate +0.6mln (exp. -1.2mln), Gasoline +1.5mln (exp. -0.2mln), Cushing -0.8mln
+- EU plans to create a central body to co-ordinate the purchasing and stockpiling of critical minerals, according to the FT.
+CRYPTO
+- Bitcoin traded with modest losses overnight as it edged lower towards USD 91,000 to the downside.
+NOTABLE ASIA-PAC HEADLINES
+- BoJ Governor Ueda, Japanese Finance Minister Katayama, and Japanese Economy Minister Kiuchi are set to meet at 09:10 GMT (04:10 EST), according to JiJi; Japanese Finance Minister Katayama is expected to speak to media at 09:30 GMT (04:30 EST).
+- Japan's government plans to spend over JPY 20tln in an economic package, according to Kyodo News.
+- Japanese PM Takaichi's advisory panel member Kataoka said the BoJ is not likely to raise rates before March and estimated that a budget of JPY 20tln is needed for this fiscal year, via Bloomberg.
+- Former TSMC (2330 TT) Senior VP Dr. Wei-Jen Lo is rumoured to have obtained the latest data on TSMC’s 2nm advanced chip manufacturing processes before joining Intel (INTC), according to MoneyUDN.
+DATA RECAP
+- New Zealand PPI - Outputs QQ (Q3) 0.6% (Prev. 0.6%)
+- New Zealand PPI - Inputs QQ (Q3) 0.2% (Prev. 0.6%)
+- Australian Wage Price Index YY (Q3) 3.4% vs. Exp. 3.4% (Prev. 3.4%)
+- Australian Wage Price Index QQ (Q3) 0.8% vs. Exp. 0.8% (Prev. 0.8%)
+- Japanese Machinery Orders YY (Sep) 11.6% vs. Exp. 5.4% (Prev. 1.6%)
+- Japanese Machinery Orders MM * (Sep) 4.2% vs. Exp. 2.5% (Prev. -0.9%)
+GEOPOLITICS
+MIDDLE EAST
+- US President Trump said he is working on approving advanced chips for Saudi Arabia, calling Saudi a great ally; he said F-35 jets sold to Saudi will be similar to those sold to Israel and that both Israel and Saudi should receive top-of-the-line F-35s. He said he had a good discussion on the Abraham Accords, that the US has reached a defence agreement with Saudi Arabia, and that he can see a civil-nuclear deal happening with the kingdom.
+- Saudi Crown Prince Mohammed bin Salman said Saudi Arabia wants to be part of the Abraham Accords while ensuring a path to a two-state solution, and added that the kingdom will raise its investment in the US to USD 1tln, according to Reuters.
+- US President Trump said Iran wants to make a deal very badly, while Saudi Crown Prince Mohammed bin Salman said Saudi Arabia will do its best on an Iran deal, according to Reuters.
+- France, Britain, Germany, and the US submitted a draft resolution on Iran to the IAEA's 35-nation board of governors, according to Reuters.
+- US President Trump reiterated that Iran would like to make a deal with the US.
+- US President Trump said Saudi Arabia has been designated as a major non-NATO ally to the US, according to Reuters.
+RUSSIA-UKRAINE
+- The Trump administration has been secretly working in consultation with Russia to draft a new plan to end the war in Ukraine, according to Axios sources. The plan’s 28 points fall into four general categories: peace in Ukraine, security guarantees, security in Europe, and future US relations with Russia and Ukraine. The basic idea was to take the principles that Trump and Russian President Vladimir Putin agreed to in Alaska in August and produce a proposal to address the Ukraine conflict, restore US-Russia ties, and address Russia’s security concerns, according to Axios.
+- US President Trump dispatched a high-level Pentagon delegation to Kyiv for talks on Wednesday, in the administration’s latest attempt to revive negotiations on halting Ukraine’s war with Russia, according to WSJ.
+- Russia's Defence Ministry said Ukraine attempted to strike targets deep inside Russian territory with ATACMS missiles (long-range, guided missiles) on Tuesday, with Voronezh as the target; Russian media reported that all of the ATACMS were shot down.
+- Russia and the US have reportedly discussed the possibility of conducting another prisoner exchange, via Axios’ Ravid citing comments from a Russian special envoy.
+- Poland scrambled aircraft to secure its airspace following Russian strikes on Ukraine, according to the Polish armed forces.
+- Explosions reported in Lviv in Western Ukraine, following Ukrainian military warning of high threat of Russian missile and drone attacks. Note, Lviv is approximately 70km (43 miles) from the Polish border.
+CHINA-JAPAN
+- The Chinese government issued a renewed ban on Japanese seafood imports, according to Kyodo.
+- China told Japan that the suspended seafood imports are amid monitoring of treated water release from the Fukushima nuclear plant, according to Kyodo.
+EU/UK
+NOTABLE HEADLINES
+- UK Chancellor Reeves is reportedly considering shielding small businesses from tax rises, according to The Times.
+- BoE’s Dhingra said interest rates should be brought to the neutral level soon and added that UK disposable income is just as weak as consumption.
+- German Chancellor Merz said French and German companies took part in today’s digital sovereignty summit and agreed on additional investments of EUR 12bln, according to Reuters.

@@ -1,0 +1,42 @@
+- Industry
+- 2 min read
+Treasury levels sanctions tied to massive hack of telecom companies, breach of its own network
+ The sanctions target a Chinese hacker who officials say is affiliated with Beijing's Ministry of State Security and was involved in a cyberintrusion disclosed last month that gave hackers access to an untold number of Treasury Department workstations.
+ 
+ 
+ 
+ 
+ 
+ 
+ Washington: The Treasury Department on Friday announced sanctions in connection with a massive Chinese hack of American telecommunications companies and a breach of its own computer network. The sanctions target a Chinese hacker who officials say is affiliated with Beijing's Ministry of State Security and was involved in a cyberintrusion disclosed last month that gave hackers access to an untold number of Treasury Department workstations. 
+Also targeted is a China-based cybersecurity company that US officials say has direct links to a Chinese hacking group known as Salt Typhoon, which is believed responsible for a massive hack campaign into telecommunications companies that gave Beijing access to private texts and phone conversations of an unknown number of Americans.
+The US believes senior US government officials and prominent political figures are among those whose communications were accessed.
+"The Treasury Department will continue to use its authorities to hold accountable malicious cyber actors who target the American people, our companies, and the United States government, including those who have targeted the Treasury Department specifically," Deputy Treasury Secretary Adewale Adeyemo said in a statement.
+The sanctions mean that neither the hacking suspect, Yin Kecheng, who is based in Shanghai, nor the company, Sichuan Juxinhe Network Technology Co. LTD, can engage in any business transactions in the US.
+The Treasury Department earlier this month sanctioned a Beijing-based cybersecurity company for its alleged role in multiple hacking incidents targeting critical US infrastructure.
+The Chinese government has repeatedly denied US accusations of hacking, including disputing last month the allegations of the Treasury Department hack.
+Friday's sanctions announcement does not provide new details about the scope of the hack into the Treasury Department, which the agency said it learned of on December 8.
+That's when a third-party software service provider, BeyondTrust, flagged that hackers had stolen a key "used by the vendor to secure a cloud-based service used to remotely provide technical support" to workers.
+That key helped the hackers override the service's security and gain remote access to several employee workstations.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Also targeted is a China-based cybersecurity company that US officials say has direct links to a Chinese hacking group known as Salt Typhoon, which is believed responsible for a massive hack campaign into telecommunications companies that gave Beijing access to private texts and phone conversations of an unknown number of Americans.
+The US believes senior US government officials and prominent political figures are among those whose communications were accessed.
+"The Treasury Department will continue to use its authorities to hold accountable malicious cyber actors who target the American people, our companies, and the United States government, including those who have targeted the Treasury Department specifically," Deputy Treasury Secretary Adewale Adeyemo said in a statement.
+The sanctions mean that neither the hacking suspect, Yin Kecheng, who is based in Shanghai, nor the company, Sichuan Juxinhe Network Technology Co. LTD, can engage in any business transactions in the US.
+The Treasury Department earlier this month sanctioned a Beijing-based cybersecurity company for its alleged role in multiple hacking incidents targeting critical US infrastructure.
+The Chinese government has repeatedly denied US accusations of hacking, including disputing last month the allegations of the Treasury Department hack.
+Friday's sanctions announcement does not provide new details about the scope of the hack into the Treasury Department, which the agency said it learned of on December 8.
+That's when a third-party software service provider, BeyondTrust, flagged that hackers had stolen a key "used by the vendor to secure a cloud-based service used to remotely provide technical support" to workers.
+That key helped the hackers override the service's security and gain remote access to several employee workstations.

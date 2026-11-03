@@ -1,0 +1,9 @@
+Semiconductor firm Nvidia has bounced back in the second quarter, which ended on 30 April, announcing a 19% rise in quarterly revenue to US$7.19 billion (A$10.98 billion).
+The company said its data centre revenue came in at a record US$4.28 billion, and announced a second-quarter fiscal revenue outlook of US$11 billion.
+Chief executive and founder Jensen Huang said: “The computer industry is going through two simultaneous transitions — accelerated computing and generative AI.
+“A trillion dollars of installed global data centre infrastructure will transition from general purpose to accelerated computing as companies race to apply generative AI into every product, service and business process.
+Nvidia was hit by US measures in October 2022 to restrict sales of semiconductors in China, which the government claimed were meant "to protect US national security and foreign policy interests".
+The company sought to get around this by creating a new advanced chip in China that conformed to the export control rules laid down by the US administration.
+Huang told the Financial Times in an interview recently that the US export controls had left his company with “our hands tied behind our back”.
+And he warned of adverse effects from these controls. “If [China] can’t buy from... the United States, they’ll just build it themselves,” he said. “So the US has to be careful. China is a very important market for the technology industry.”
+China has hit back in recent days, announcing a ban on sales of memory made by US firm Micron to operators of key infrastructure in China.

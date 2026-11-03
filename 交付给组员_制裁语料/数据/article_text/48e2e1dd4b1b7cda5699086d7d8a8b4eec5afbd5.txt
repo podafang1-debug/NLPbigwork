@@ -1,0 +1,40 @@
+China’s frugal innovation in artificial intelligence has opened the floodgates for cheap AI models which require far lesser compute resources than was the norm. After DeepSeek V3, Chinese tech giant Alibaba on Tuesday released a new version of its Qwen 2.5 AI model.
+Qwen achieves competitive performance against top-tier models and outcompetes DeepSeek V3 in popular coding and user query benchmarks, Alibaba said, adding that it will continue scaling the model in pre-training and further invest in boosting its reinforcement learning to allow for improved reasoning.
+Deepseek, Alibaba, Tencent and other Chinese companies have figured out a way to make do with the fewer resources at their disposal amid US sanctions on exporting AI chips to China. The result? Open-source AI models that match ChatGPT creator OpenAI’s model in reasoning benchmarks, while delivering results nearly twice as fast, trained at less than a tenth of compute resources.
+Also Read: ETtech Explainer: The story behind DeepSeek’s greener and leaner chatbot
+ET explains how the Chinese have marvelled cost-cutting for AI training:
+Team of specialists approach
+Unlike conventional dense models which scan the entire length of the model to find the answer, Qwen and DeepSeek have used what is called a Mixture of Experts (MoE) approach which breaks down complex tasks into specialised sub-tasks, each assigned to a specific ‘expert’ to process the data. Think of it like a team of specialists, each focusing on his or her area of expertise to jointly solve a complex problem.
+ 
+Who are these experts?
+These are individual machine learning models or neural networks that are pre-trained on different subsets of training data, allowing them to become proficient in handling specific types of inputs.
+When DeepSeek or Qwen receives a query on their chatbot, a ‘traffic director’ assigns the task to the most relevant specialist or expert by assessing the input, determining which expert will be best suited for the task, and route that task to the selected expert.
+Doing so, these models have been able to reduce computational costs by selectively activating only the required experts needed for the given task and achieve faster performance during inference.
+For example, while the DeepSeek model has a massive 671 billion parameters, it only uses a fraction of them for any given task.
+Also Read: DeepSeek’s evolution: A timeline of breakthroughs and controversies
+Interestingly, the core MoE concept dates back to a 1991 research paper named ‘Adaptive Mixture of Local Experts’. French AI startup Mistral AI has also used the MoE approach to train its models, but could not master the cost-cutting as their Chinese rivals have done.
+Software-driven resource optimisation
+China’s AI developers are facing crippling sanctions on accessing the latest GPUs, which are the backbone of AI development. To get around them, engineers at DeepSeek and Alibaba took an algorithmic approach to reduce computational requirements.
+DeepSeek engineers developed a technique called Multi-head Latent Attention (MLA) that targets a major obstacle when training AI models — the need for high cache memory. The MLA approach compressed the tokens (the smallest unit into which text data is broken down for an AI model to process), enabling more efficient memory usage.
+Pure reinforcement learning
+This approach gave the DeepSeek model its ground-breaking reasoning skills. Through reinforcement learning, a model learns by receiving rewards or penalties based on its actions, improving through trial and error. Usually, this is accompanied by human supervision, where engineers guide the model towards the right answer. DeepSeek engineers, though, did not do any such human intervention, allowing the model to learn on its own through multiple trials and error, which helped it form a ‘chain of thought’ before arriving at the answer.
+Also Read: DeepSeek's fast rise sparks debate on Indian AI models
+ Qwen achieves competitive performance against top-tier models and outcompetes DeepSeek V3 in popular coding and user query benchmarks, Alibaba said, adding that it will continue scaling the model in pre-training and further invest in boosting its reinforcement learning to allow for improved reasoning.
+Deepseek, Alibaba, Tencent and other Chinese companies have figured out a way to make do with the fewer resources at their disposal amid US sanctions on exporting AI chips to China. The result? Open-source AI models that match ChatGPT creator OpenAI’s model in reasoning benchmarks, while delivering results nearly twice as fast, trained at less than a tenth of compute resources.
+Also Read: ETtech Explainer: The story behind DeepSeek’s greener and leaner chatbot
+ET explains how the Chinese have marvelled cost-cutting for AI training:
+Team of specialists approach
+Unlike conventional dense models which scan the entire length of the model to find the answer, Qwen and DeepSeek have used what is called a Mixture of Experts (MoE) approach which breaks down complex tasks into specialised sub-tasks, each assigned to a specific ‘expert’ to process the data. Think of it like a team of specialists, each focusing on his or her area of expertise to jointly solve a complex problem.
+Who are these experts?
+These are individual machine learning models or neural networks that are pre-trained on different subsets of training data, allowing them to become proficient in handling specific types of inputs.
+When DeepSeek or Qwen receives a query on their chatbot, a ‘traffic director’ assigns the task to the most relevant specialist or expert by assessing the input, determining which expert will be best suited for the task, and route that task to the selected expert.
+Doing so, these models have been able to reduce computational costs by selectively activating only the required experts needed for the given task and achieve faster performance during inference.
+For example, while the DeepSeek model has a massive 671 billion parameters, it only uses a fraction of them for any given task.
+Also Read: DeepSeek’s evolution: A timeline of breakthroughs and controversies
+Interestingly, the core MoE concept dates back to a 1991 research paper named ‘Adaptive Mixture of Local Experts’. French AI startup Mistral AI has also used the MoE approach to train its models, but could not master the cost-cutting as their Chinese rivals have done.
+Software-driven resource optimisation
+China’s AI developers are facing crippling sanctions on accessing the latest GPUs, which are the backbone of AI development. To get around them, engineers at DeepSeek and Alibaba took an algorithmic approach to reduce computational requirements.
+DeepSeek engineers developed a technique called Multi-head Latent Attention (MLA) that targets a major obstacle when training AI models — the need for high cache memory. The MLA approach compressed the tokens (the smallest unit into which text data is broken down for an AI model to process), enabling more efficient memory usage.
+Pure reinforcement learning
+This approach gave the DeepSeek model its ground-breaking reasoning skills. Through reinforcement learning, a model learns by receiving rewards or penalties based on its actions, improving through trial and error. Usually, this is accompanied by human supervision, where engineers guide the model towards the right answer. DeepSeek engineers, though, did not do any such human intervention, allowing the model to learn on its own through multiple trials and error, which helped it form a ‘chain of thought’ before arriving at the answer.
+Also Read: DeepSeek's fast rise sparks debate on Indian AI models

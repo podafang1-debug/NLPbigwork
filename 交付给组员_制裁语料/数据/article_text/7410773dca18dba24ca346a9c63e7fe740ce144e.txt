@@ -1,0 +1,19 @@
+BEIJING (Reuters): Chinese tech majors, including Huawei and Baidu, as well as startups, are said to be stockpiling high bandwidth memory (HBM) semiconductors from Samsung Electronics in anticipation of U.S. curbs on exports of the chips to China, three sources familiar with the matter told Reuters.
+The companies have ramped up their buying of artificial intelligence-capable semiconductors since early this year, helping China account for about 30% of Samsung’s HBM chip revenue in the first half of 2024, one of the sources said.
+The moves show how China is gearing up to keep its technology ambitions on track amid rising trade tensions with the U.S. and other Western nations. They also show how the tensions are impacting the global semiconductor supply chain.
+U.S. authorities are planning to unveil an export control package this month that will impose new restrictions on shipments for China’s semiconductor industry, Reuters reported last week, citing sources.
+Those sources also said the package is expected to lay out parameters for restricting high bandwidth memory chip access. The U.S. Department of Commerce declined to comment but had said in a statement last week that it is continually assessing the evolving threat environment and updating export controls “to protect U.S. national security and safeguard our technological ecosystem.”
+Reuters was unable to determine the details of the proposed HBM restrictions and how they would impact China.
+HBM chips are crucial components in developing advanced processors, such as Nvidia’s graphics processing units, that can be used for generative AI work.
+Only three major chipmakers are producing HBM chips: SK Hynix and Samsung in South Korea and Micron Technology in the U.S.
+Chinese chip demand has been largely focused on the HBM2E model, which is two generations behind the most advanced version of HBM3E, said the sources who are familiar with China’s interest in HBM. The global AI boom has led to a tightness in the supply of advanced models.
+“Given that its domestic technology development is not yet fully mature, China’s demand for Samsung’s HBM has become exceptionally high, as other manufacturers’ capacities are already fully booked by American AI companies,” said Nori Chiou, investment director at Singapore-based White Oak Capital Partners.
+While it is hard to estimate the volume or value of the stockpiled HBM chips in China, businesses ranging from satellite manufacturers to tech firms such as Tencent have been buying them, the sources said. One of the sources said that the chip design startup Hawking recently ordered HBM chips from Samsung.
+Huawei, meanwhile, has been using Samsung HBM2E semiconductors to make its advanced Ascend AI chip, according to one of the sources.
+Samsung and SK Hynix declined to comment. Micron, Baidu, Huawei, Tencent and Haawking did not respond to requests for comment. The sources did not wish to be named due to the sensitivity of the subject.
+Samsung vs HBM rivals
+Chinese firms have made some headway in producing HBM, with Huawei and memory chipmaker CXMT focusing on developing HBM2 chips, three generations behind the HBM3E model, Reuters reported earlier.
+But those efforts could be impacted by the new U.S. rule.
+Restrictions on HBM sales to China could have a bigger impact on Samsung than on its key rivals, which rely less on the Chinese market, said the sources who were briefed on the sales.
+Micron has refrained from selling its HBM products to China since last year, while SK Hynix, whose major HBM customers include Nvidia, focuses more on advanced HBM chip production, they said.
+SK Hynix said earlier this year that it is adjusting production to expand HBM3E output and its HBM chips were sold out for this year and almost sold out for 2025.

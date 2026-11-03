@@ -1,0 +1,27 @@
+US and UK accuse China of cyber espionage campaign affecting millions of people around world
+US and British officials have filed charges, imposed sanctions, and called out Beijing over a sweeping cyber espionage campaign that allegedly hit millions of people, including politicians, academics and journalists.
+Authorities from both nations accused the hacking group nicknamed "APT31" of being an arm of China's Ministry of State Security.
+It reeled off a laundry list of targets: White House staffers, US senators, British parliamentarians, and government officials across the world who have criticised Beijing.
+Defence contractors, dissidents, security companies were also hit, the officials said.
+In an indictment unsealed on Monday against seven of the alleged Chinese hackers involved, US prosecutors said in court the hacking resulted in the confirmed or potential compromise of work accounts, personal emails, online storage and telephone call records belonging to millions of Americans.
+Officials in London accused APT31 of hacking UK politicians critical of China and said that a second group of Chinese spies was behind the hack of Britain's electoral watchdog that separately compromised the data of millions more people.
+Foreign Minister Penny Wong said Australia joined the international community in "expressing serious concerns about malicious cyber activities by China state-backed actors", noting Australia had not been affected by the latest alleged attacks.
+"The persistent targeting of democratic institutions and processes has implications for democratic and open societies like Australia … this behaviour is unacceptable and must stop," Senator Wong said in a statement.
+"Australia's electoral systems were not compromised by the cyber campaigns targeting the UK.
+"Australia remains well positioned to continue to resist and address threats to our electoral roll. This is critical to maintaining public trust in our democracy."
+"Today's announcement exposes China's continuous and brash efforts to undermine our nation's cybersecurity and target Americans and our innovation," FBI director Christopher Wray said in a statement.
+The aim of the global hacking operation was to "repress critics of the Chinese regime, compromise government institutions, and steal trade secrets", Deputy Attorney-General Lisa Monaco said in a statement.
+Chinese diplomats in London and Washington dismissed the allegations as unwarranted and lacking "valid evidence". The Chinese embassy in London called the charges "completely fabricated and malicious slanders".
+Reuters was not immediately able to locate contact information for the seven alleged hackers being charged by the Department of Justice.
+US and UK impose sanctions amid rising tensions over cyber espionage
+The announcements were made as both Britain and the US imposed sanctions on a company they said was a Ministry of State Security front company tied to the hacking activity.
+The US Treasury Department said in a statement the sanctions were imposed on Wuhan Xiaoruizhi Science and Technology, as well as on two Chinese nationals.
+Tensions between Beijing and Washington over issues relating to cyber espionage have been rising as Western intelligence agencies have increasingly sounded the alarm about alleged Chinese state-backed hacking activity.
+China has also in recent years begun to call out alleged Western hacking operations. For example, last year, the Ministry of State of Security claimed said the US National Security Agency had repeatedly penetrated Chinese telecommunication giant Huawei Technologies.
+Prosecutors say hackers targeted Biden campaign
+Prosecutors listed numerous unnamed victims around the globe who they said were targeted by APT31, but several stand out in the US indictment.
+In 2020, the Chinese hackers targeted staffers working for a US presidential campaign, prosecutors wrote. The disclosure matches public reporting at the time by Google that Chinese hackers sent malicious emails to the campaign of US President Joe Biden, but no compromise had been detected.
+Another alleged mission involved the hacking of an American company known for public opinion research in 2018, the same year of a US midterm election.
+"Politicians, parties, and elections organisations are rich sources of intelligence that offer collectors everything from rare geopolitical insights to enormous troves of data," said John Hultquist, chief analyst for US cybersecurity intelligence firm Mandiant, a division of Google Cloud.
+"As we've seen in previous election cycles, actors like APT31 turn to political organisations to find the geopolitical intelligence that they're tasked with collecting."
+Reuters/ABC

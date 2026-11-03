@@ -1,0 +1,5 @@
+Why Nvidia’s H200 is unlikely to derail chip ambitions of China’s Huawei, Moore Threads
+China’s huge demand for AI computing power leaves room for growth for both US and domestic chips, analysts say
+The US approval for Nvidia’s H200 artificial intelligence processors will give China a much-needed boost in computing power rather than pose a direct threat to domestic chips, even though the US chip is more powerful than rivals from Huawei Technologies and Moore Threads, according to analysts.
+With a total processing performance (TPP) of 15,832, the H200 has surpassed all AI chips made by domestic vendors on the market so far as well as Nvidia’s H20, which was previously the most advanced Nvidia processor allowed to be shipped to China, according to a report from Bernstein Research. TPP measures how many calculations a chip can complete per second.
+The H200, the latest generation of Nvidia’s Hopper-series chips, is an advanced version of the H100, which has been banned from export to China since 2022.

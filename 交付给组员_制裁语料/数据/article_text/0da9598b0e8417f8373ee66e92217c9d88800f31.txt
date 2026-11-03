@@ -1,0 +1,26 @@
+US sanctions Chinese cybersecurity firm for alleged role in Beijing-sponsored hacks
+- The US has imposed sanctions on a Beijing-based cybersecurity company, Integrity Technology Group, for its alleged role in Chinese government-sponsored hacks against critical US infrastructure.
+The US has imposed sanctions on a Beijing-based cybersecurity company for its alleged role in Chinese government-sponsored hacks against critical US infrastructure.
+Integrity Technology Group, known as Integrity Tech, was accused of playing a role in "multiple computer intrusion incidents against US victims", the Treasury Department said on Friday.
+In a statement, it said the incidents had been publicly linked to a Chinese-sponsored hacking group nicknamed Flax Typhoon, which the Treasury said had been active since at least 2021 and was "known for frequently targeting organisations in US critical infrastructure sectors".
+Do you have questions about the biggest topics and trends from around the world? Get the answers with SCMP Knowledge, our new platform of curated content with explainers, FAQs, analyses and infographics brought to you by our award-winning team.
+"Chinese malicious cyber actors continue to be one of the most active and most persistent threats to US national security," the department said.
+"These actors continue to target US government systems as part of their efforts, including the recent targeting of Treasury's own IT infrastructure."
+The sanctions followed the department's announcement on Monday that Chinese state-sponsored hackers had infiltrated its workstations and unclassified documents.
+The White House confirmed on Friday that US President Joe Biden had been briefed on what the Treasury described as an "major cybersecurity incident".
+The US Treasury Department said on Monday that a China state-sponsored actor was behind a cyber breach that gained access to some of its workstations. Photo: AFP alt=The US Treasury Department said on Monday that a China state-sponsored actor was behind a cyber breach that gained access to some of its workstations. Photo: AFP>
+Beijing denied that allegation on Monday, calling it "groundless", with Chinese foreign ministry spokesperson Mao Ning accusing the US of "spreading false information about China for political purposes".
+In a separate statement, the US State Department said the company had ties with China's Ministry of State Security and the hackers working for Integrity Tech were working "at the direction of the PRC government, targeting critical infrastructure in the United States and overseas".
+"These multi-agency efforts reflect our whole-of-government approach to protecting and defending against PRC cyber threats to Americans, our critical systems, and those of our allies and partners," State Department spokesperson Matthew Miller said.
+"The United States will continue to use all the tools at its disposal to safeguard US critical infrastructure and the American people from irresponsible and reckless cyber actors."
+In September, the US Department of Justice announced a court-authorised operation to disrupt a botnet - a network of computers infected by malware under the control of a single attacker - consisting of more than 200,000 consumer devices it said were infected by Integrity Tech in the US and worldwide.
+At that time, the FBI said that Integrity Tech managed those devices to support malicious cyber activities by the Flax Typhoon hackers.
+In its statement on Friday, Treasury said Flax Typhoon had used infrastructure linked to Integrity Tech to compromise computer networks in North America, Europe, Africa and Asia, "with a focus on Taiwan".
+The hacking group is also accused of accessing several hosts associated with US and European entities between summer 2022 and autumn 2023, during the same period when Flax Typhoon routinely sent and received information from Integrity Tech infrastructure, it said.
+In summer 2023, Flax Typhoon compromised multiple servers and workstations at a California-based entity, Treasury added.
+"The United States will use all available tools to disrupt these threats as we continue working collaboratively to harden public and private sector cyber defences," Bradley Smith, Treasury's acting undersecretary for terrorism and financial intelligence, said in the statement.
+Founded in 2010, Integrity Tech mainly engages in cutting-edge technology research network security service in China and abroad, according to its website.
+Headquartered in Beijing, it has four offices in mainland China and one in Hong Kong, and its service areas covers enterprises in multiple areas, including finance, telecommunications, government, military, energy.
+Attempts to reach Integrity Tech for comment failed as all emails to the company bounced back unanswered.
+This article originally appeared in the South China Morning Post (SCMP), the most authoritative voice reporting on China and Asia for more than a century. For more SCMP stories, please explore the SCMP app or visit the SCMP's Facebook and Twitter pages. Copyright © 2025 South China Morning Post Publishers Ltd. All rights reserved.
+Copyright (c) 2025. South China Morning Post Publishers Ltd. All rights reserved.

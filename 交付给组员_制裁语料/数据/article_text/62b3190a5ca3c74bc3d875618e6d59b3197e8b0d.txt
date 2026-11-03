@@ -1,0 +1,14 @@
+Nvidia's (NVDA) meteoric rise continues, with shares surging more than 80% from their April lows to reclaim the title of the world's most valuable company, boasting a $3.85 trillion market capitalization. The AI chipmaker has posted six consecutive days of gains, setting a new record high above $158.
+The resilience of NVDA stock is remarkable considering Nvidia faces an effective lockout from China's $50 billion semiconductor market. New rules under President Donald Trump have blocked sales of Nvidia's H20 processors, forcing the company to write off $4.5 billion in inventory and forfeit $8 billion in potential sales. CEO Jensen Huang acknowledged the China market is "effectively closed to U.S. industry."
+More News from Barchart
+- Jeff Bezos Unloads $5.4B in Amazon Shares: Should You Buy or Sell AMZN Stock Now?
+- Elon Musk's Tesla Makes History With 'First Time That a Car Has Delivered Itself to Its Owner'
+- This Defense Stock Could Be the Next Palantir. Should You Buy It Now?
+- Tired of missing midday reversals? The FREE Barchart Brief newsletter keeps you in the know. Sign up now!
+However, Nvidia's dominance in AI infrastructure remains unchallenged. The company reported 69% year-over-year revenue growth in May, driven by a 73% surge in its data center business. Analysts project 53% revenue growth to nearly $200 billion for fiscal 2026.
+Wedbush's Dan Ives predicts Nvidia will join the $4 trillion club this summer and reach $5 trillion within 18 months. Beyond AI, Huang highlighted robotics as the next major opportunity, envisioning billions of robots powered by Nvidia technology.
+While geopolitical risks persist, Nvidia's technological moat and expanding addressable markets suggest the rally has fundamental support at current levels.
+The Bull Case for Nvidia Stock
+Nvidia is capitalizing on an emerging wave of sovereign AI investments as countries worldwide rush to build domestic artificial intelligence capabilities, signaling a new phase of growth beyond traditional hyperscaler customers.
+The chip giant is experiencing unprecedented demand from governments and regional cloud providers seeking to establish AI sovereignty, with executives highlighting tens of billions of dollars in near-term opportunities that could reach $1 trillion over several years. This represents a fundamental shift from the concentrated AI infrastructure buildouts of the past two years.
+Countries across Europe, the Middle East, and Asia are prioritizing local AI infrastructure to maintain control over their data and develop models trained on native languages and cultural contexts. Nvidia recently announced partnerships in the United Kingdom, Germany, and France, following commitments in the Middle East.

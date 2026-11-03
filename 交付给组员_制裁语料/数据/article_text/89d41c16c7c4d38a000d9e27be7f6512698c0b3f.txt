@@ -1,0 +1,8 @@
+Nvidia has refuted a report which claimed that the Chinese artificial intelligence (AI) startup DeepSeek is utilising smuggled Blackwell chips to develop its upcoming AI model. DeepSeek drew attention in January this year when it launched the R1 AI model which, the company claimed, was trained at a fraction of the cost of comparable US-made models.
+“We haven’t seen any substantiation or received tips of ‘phantom datacenters’ constructed to deceive us and our OEM partners, then deconstructed, smuggled, and reconstructed somewhere else,” an Nvidia spokesperson said in a statement, as per CNBC. 
+“While such smuggling seems farfetched, we pursue any tip we receive,” the spokesperson added. The denial follows a report by The Information that alleged DeepSeek has been using the advanced chips, which were snuck into the country without authorisation. 
+The US has banned the export of Nvidia’s Blackwell chips, which are considered the company’s most advanced offerings, to China as part of its strategy to maintain a lead in the global AI race.
+Nvidia builds tech to fight AI chip smuggling 
+Earlier in the day, a report said that Nvidia has built a new location verification technology that can help the company track its AI chips and prevent their smuggling into restricted countries like China. The feature has been demonstrated privately and will be an optional software agent that customers can install. 
+An Nvidia official explained that the software is designed to allow customers to track a chip's overall computing performance. 
+“We're in the process of implementing a new software service that empowers data center operators to monitor the health and inventory of their entire AI GPU fleet,” Nvidia stated.

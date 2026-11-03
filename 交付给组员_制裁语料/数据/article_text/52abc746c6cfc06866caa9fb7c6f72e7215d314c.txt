@@ -1,0 +1,2 @@
+Verifying your device, please wait
+Verification failed. Please try again.

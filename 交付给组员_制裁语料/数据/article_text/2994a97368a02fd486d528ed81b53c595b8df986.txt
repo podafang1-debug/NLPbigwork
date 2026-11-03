@@ -1,0 +1,45 @@
+More than 8,000 smartphone apps - including those used by US Army and CDC - contain coding created by 'Russian company pretending to be American' that can monitor users
+- A report from Reuters claims Pushwoosh is based in Russia and not in the US as it has previously stated on filings and social media platforms
+- Reuters claims it obtained a filing showing the software company's headquarters is in the Siberian town of Novosibirsk
+- Pushwoosh also has filings here in the US that lists California, Maryland and Washington DC
+- The code has been found in apps in the Google Play Store and Apple App Store
+- Pushwoosh, in a public statement, said it 'was never owned by any company registered in the Russian Federation'
+More than 8,000 apps in Google Play Store and the Apple App Store, including those used by the CDC and US Army, contain code from a Russian-based software company that has been masquerading as an American firm, Reuters reports.
+The claims come as Pushwoosh made a public filing in Russia, naming the Siberian town of Novosibirsk as its headquarters, but also filing in the US where it lists California, Maryland and Washington DC.
+The company's filing in Russia states to pay taxes to the government, which means it has to share user data upon request, reports Reuters.
+Pushwoosh provides code and data processing support for software developers, enabling them to profile the online activity of smartphone app users and send tailor-made push notifications from Pushwoosh servers.
+The CDC and Army have removed Pushwoosh's codes upon hearing Reuter's findings, both noting the action was taken due to 'security issues.'
+Pushwoosh declined to provide a comment to DailyMail.com, but did share a link to its statement regarding the report, which states it 'was never owned by any company registered in the Russian Federation.'
+Reuters claims to have obtained a filing Pushwoosh submitted in Russia, showing its headquarters is in the Siberian town of Novosibirsk - but the firm's social media lists several US cities including its Twitter account that shows Washington DC
+'Pushwoosh Inc. used to outsource development parts of the product to the Russian company in Novosibirsk, mentioned in the article. However, in February 2022, Pushwoosh Inc. terminated the contract,' the statement continues.
+'Since the COVID-19 pandemic, Pushwoosh has been operating globally.'
+Along with governments as clients, Pushwoosh states its 'mobile-inspired customer engagement platform [is] trusted by 80,000 clients from all industries, including global brands such as Unilever, Deloitte, Coca-Cola, McDonald's, FIBA, Sport1, SPAR,' according to its YouTube page.
+DailyMail.com has contacted Pushwoosh for comment.
+Pushwoosh's Russian filing, which was obtained by Reuters, shows it employs about 40 people and reported $2.4 million in revenue last year.
+On its Facebook page, the firm lists 3413 Dupont Ave, Kensington, Maryland, United States as its address and a search in Google Earth shows a residential neighborhood, which suggests the location is a fake.
+And a number listed for the company is not in service.
+Reuters reports the Kensington house is a friend of Max Konev, Pushwoosh's founder, who told the news outlet that 'he had nothing to do with Pushwoosh and had only agreed to allow Konev to use his address to receive mail.'
+Konev claims to have said Pushwoosh had begun using the Maryland address to 'receive business correspondence' during the coronavirus pandemic.
+On its Facebook page, the firm lists 3413 Dupont Ave, Kensington, Maryland, United States. Pushwoosh provides code and data processing support for software developers, enabling them to profile the online activity of smartphone app users
+A search in Google Earth shows a residential neighborhood, which suggests the location is a fake. Pushwoosh has used its code in 8,000 apps, including those used by the CDC and US Army
+Along with listing a residential address as its company location, Pushwoosh is also said to have created fake employee profiles for its LinkedIn account.
+James Pearson, the journalist who wrote the Reuters report, posted on Twitter that the two profiles 'belonged to two D.C.-based executives named Mary Brown and Noah O'Shea.'
+The picture of Brown is an Austria-based dance teacher and the Moscow photographer who took it does not know how it ended up on Pushwoosh's LinkedIn site, according to Pearson's tweet.
+However, a Google image search on others listed as employees comes up empty.
+Pushwoosh's business with US government agencies and private companies could violate contracting and Federal Trade Commission (FTC) laws or trigger sanctions, 10 legal experts told Reuters.
+Jessica Rich, former director of the FTC's Bureau of Consumer Protection, said 'this type of case falls right within the authority of the FTC,' which cracks down on unfair or deceptive practices affecting consumers.
+If the US government takes action it could impose sanctions on Pushwoosh since it is based in Russia.
+'Pushwoosh collects user data including precise geolocation, on sensitive and governmental apps, which could allow for invasive tracking at scale,' said Jerome Dangu, co-founder of Confiant, a firm that tracks misuse of data collected in online advertising supply chains.
+'We haven't found any clear sign of deceptive or malicious intent in Pushwoosh's activity, which certainly doesn't diminish the risk of having app data leaking to Russia,' he added.
+The CDC, upon hearing of Reuters findings, removed the code from its app because 'the company presents a potential security concern,' spokesperson Kristen Nordlund said.
+'CDC believed Pushwoosh was a company based in the Washington, D.C. area,' Nordlund said in a statement. The belief was based on 'representations' made by the company, she said, without elaborating.
+The firm's LinkedIn (pictured) account also shows the Maryland town as its location. Reuters also found two of the employee accounts 'we're also fake'
+James Pearson, the journalist who wrote the Reuters report, posted on Twitter that the two profiles 'belonged to two D.C.-based executives named Mary Brown and Noah O'Shea'
+The apps used by the CDC could be used to collect sensitive data, which included notifications for health matters surrounding COVID.
+The CDC, however, said it 'did not share user information with Pushwoosh'
+The Army told Reuters it removed an app containing Pushwoosh in March, citing 'security issues.'
+The app was a portal used for its National Training Center (NTC) in California and had been used by troops.
+The NTC is a major battle training center in the Mojave Desert for pre-deployment soldiers, meaning a data breach there could reveal upcoming overseas troop movements.
+Army spokesperson Bryce Dubee said the Army had suffered no 'operational loss of data,' adding that the app did not connect to the Army network.
+Some large companies and organizations including UEFA and Unilever said third parties set up the apps for them, or they thought they were hiring a U.S. company.
+When asked to comment on Pushwoosh adding code to its Google Play Store, a Google spokesperson told DailyMail.com: ' Privacy and SDK safety are huge areas of focus for Google Play and Android. When we find apps that violate Google Play policies, we take appropriate action.'

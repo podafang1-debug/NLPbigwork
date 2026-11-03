@@ -1,0 +1,15 @@
+Nvidia reportedly halts RTX 5090D deliveries in China — undelivered orders canceled, GPU ban speculated
+Is the 5090D also affected by the H20 ban?
+The U.S. recently lowered the bar for the AI chips that required export licenses, meaning specialty chips like the Nvidia H20 — which, surprisingly, still sells well despite being defanged — are no longer legal to sell in China. This has led to rampany speculation that the RTX 5090D will also be included in the ban, even though its AI performance was reduced by 23% from the full-fat version, and it also lost other features like multi-GPU configuration. Unfortunately, this ban seems to be the case as popular hardware leaker HXL shared a WeChat post on X (formerly Twitter) reporting Nvidia's cancellation of 5090D orders.
+According to the original post [machine translated], "Nvidia has basically confirmed that RTX 5090D series GPUs cannot be ordered in Q2. All orders for 5090D chips that have been placed and undelivered POs have been temporarily cancelled, which means that RTX 5090D has been officially banned from sale." Channel Gate Vision Conversion posted on the WeChat Official Accounts Platform, suggesting that it is a Chinese business or news outlet.
+Even though the RTX 5090D has reduced performance versus the RTX 5090 (which can be used for smaller-scale AI training), Chinese manufacturers still use the former to build systems for AI training. We've even seen a blower-style RTX 5090D leak on Bilibili with the same GB202 chip found on the RTX 5090 and 32GB of GDDR7 VRAM. So, it's likely that when the White House lowered the performance threshold on the ban, this GPU was also affected.
+However, Nvidia hasn't made any official statement yet regarding the discontinuation of the RTX 5090D. Aside from that, the statement said "temporarily," so there is a chance that Team Green is still negotiating with the U.S. government to allow it to continue selling the 5090D or at least liquidate its remaining stocks. Jensen Huang reportedly spent a million dollars to join a presidential dinner at Mar-a-Lago in early April, where he was supposedly able to secure a suspension on the Nvidia H20 ban that was set to go live that month. Despite that, the White House went ahead with the export restrictions, which led to Nvidia writing off $5.5 billion in lost sales and other opportunities.
+Follow Tom's Hardware on Google News to get our up-to-date news, analysis, and reviews in your feeds. Make sure to click the Follow button.
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
+- 
+aberkae Nvidia has many opportunities here. Rename it 5090 lobster edition for them smuggling expeditions. 5090WE western eagle for the western markets or 5080ti for all non sanctioned countries. 😵💫Reply
+- 
+Amdlova They have stock piled these gpu and now china don't has money to buy the American dream...Reply
+ 
+Ow gosh time to nvidia get back for the real consumer
