@@ -2,3 +2,19 @@
 /交付给组员_制裁语料/数据/sanction_articles.jsonl
 /交付给组员_制裁语料/数据/sanction_event_article.jsonl
 /交付给组员_制裁语料/数据/sanction_events.jsonl
+
+# Local credentials, caches, and duplicate NLP working artifacts.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/NLP处理方案/data/candidates_1800.jsonl
+/NLP处理方案/data/v2/
+/NLP处理方案/交付包/data/*.jsonl
+/NLP处理方案/交付包/data/*.csv
+/NLP处理方案/交付包/data/*.json

@@ -1,0 +1,524 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "NLP事件与证据查询契约",
+    "version": "1.0.0",
+    "description": "待下游软件实现的契约；当前交付为静态文件，尚无在线服务。"
+  },
+  "paths": {
+    "/v1/graph": {
+      "get": {
+        "summary": "按国家、时间、工具和阶段查询有向图",
+        "parameters": [
+          {
+            "name": "source",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            }
+          },
+          {
+            "name": "target",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            }
+          },
+          {
+            "name": "from",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": "包含边界，按first_available_date过滤；ISO日期"
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": "包含边界，按first_available_date过滤；ISO日期"
+          },
+          {
+            "name": "phase",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "new_or_upgrade",
+                "preparation",
+                "relief"
+              ]
+            }
+          },
+          {
+            "name": "measure",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "temporal_eligible",
+            "in": "query",
+            "description": "时间分析默认仅使用时间质量通过的记录；资料浏览可取消该过滤",
+            "schema": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功；无数据返回空数组或空图，不生成风险零值",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GraphResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ID不存在"
+          }
+        }
+      }
+    },
+    "/v1/events": {
+      "get": {
+        "summary": "分页查询事件列表",
+        "parameters": [
+          {
+            "name": "source",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            }
+          },
+          {
+            "name": "target",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            }
+          },
+          {
+            "name": "from",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": "包含边界，按first_available_date过滤；ISO日期"
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": "包含边界，按first_available_date过滤；ISO日期"
+          },
+          {
+            "name": "phase",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "new_or_upgrade",
+                "preparation",
+                "relief"
+              ]
+            }
+          },
+          {
+            "name": "measure",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "temporal_eligible",
+            "in": "query",
+            "description": "时间分析默认仅使用时间质量通过的记录；资料浏览可取消该过滤",
+            "schema": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 500,
+              "default": 50
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "上一页返回的不透明游标；稳定排序为first_available_date,event_id"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功；无数据返回空数组或空图，不生成风险零值",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EventListResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ID不存在"
+          }
+        }
+      }
+    },
+    "/v1/events/{event_id}": {
+      "get": {
+        "summary": "读取事件详情及证据",
+        "parameters": [
+          {
+            "name": "event_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功；无数据返回空数组或空图，不生成风险零值",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyEvent"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ID不存在"
+          }
+        }
+      }
+    },
+    "/v1/articles/{doc_id}": {
+      "get": {
+        "summary": "读取来源元信息和完整正文",
+        "parameters": [
+          {
+            "name": "doc_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "成功；无数据返回空数组或空图，不生成风险零值",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ArticleResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ID不存在"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "PolicyEvent": {
+        "type": "object",
+        "required": [
+          "event_id",
+          "source",
+          "target",
+          "target_scope",
+          "phase",
+          "first_available_date"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          },
+          "target_scope": {
+            "enum": [
+              "country",
+              "entity_country"
+            ]
+          },
+          "phase": {
+            "enum": [
+              "new_or_upgrade",
+              "preparation",
+              "relief"
+            ]
+          },
+          "policy_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "first_available_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "measure_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EvidenceLink"
+            }
+          }
+        }
+      },
+      "Prediction": {
+        "type": "object",
+        "required": [
+          "imposer_country_iso3",
+          "target_country_iso3",
+          "as_of_date",
+          "horizon_days",
+          "risk_next30d",
+          "model_version"
+        ],
+        "properties": {
+          "imposer_country_iso3": {
+            "type": "string"
+          },
+          "target_country_iso3": {
+            "type": "string"
+          },
+          "as_of_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "horizon_days": {
+            "const": 30
+          },
+          "risk_next30d": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "model_version": {
+            "type": "string"
+          },
+          "calibration_version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "coverage_note": {
+            "type": "string"
+          }
+        }
+      },
+      "GraphNode": {
+        "type": "object",
+        "required": [
+          "id",
+          "name_zh",
+          "name_en",
+          "upstream_covered"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "name_zh": {
+            "type": "string"
+          },
+          "name_en": {
+            "type": "string"
+          },
+          "upstream_covered": {
+            "type": "boolean"
+          },
+          "has_extracted_event": {
+            "type": "boolean"
+          }
+        }
+      },
+      "EvidenceQuote": {
+        "type": "object",
+        "required": [
+          "quote",
+          "start",
+          "end",
+          "start_utf16",
+          "end_utf16"
+        ],
+        "properties": {
+          "quote": {
+            "type": "string"
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "start_utf16": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_utf16": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "EvidenceLink": {
+        "type": "object",
+        "required": [
+          "action_id",
+          "doc_id",
+          "source_url",
+          "quotes"
+        ],
+        "properties": {
+          "action_id": {
+            "type": "string"
+          },
+          "doc_id": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "quotes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EvidenceQuote"
+            }
+          }
+        }
+      },
+      "GraphResponse": {
+        "type": "object",
+        "required": [
+          "nodes",
+          "edges",
+          "coverage"
+        ],
+        "properties": {
+          "nodes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GraphNode"
+            }
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PolicyEvent"
+            }
+          },
+          "coverage": {
+            "type": "object"
+          }
+        }
+      },
+      "EventListResponse": {
+        "type": "object",
+        "required": [
+          "items",
+          "next_cursor",
+          "total"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PolicyEvent"
+            }
+          },
+          "next_cursor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "ArticleResponse": {
+        "type": "object",
+        "required": [
+          "article",
+          "text",
+          "display_text"
+        ],
+        "properties": {
+          "article": {
+            "type": "object",
+            "required": [
+              "doc_id",
+              "title",
+              "source_url",
+              "available_date"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "display_text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

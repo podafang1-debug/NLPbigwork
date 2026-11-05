@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "article_annotation.schema.json",
+  "title": "Sanctions news article annotation",
+  "type": "object",
+  "required": ["article_labels", "actions", "annotation_status"],
+  "properties": {
+    "article_labels": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"enum": ["new_policy_action", "threat_or_preparation", "relief_or_reversal", "historical_only", "unrelated", "uncertain"]}
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["action_type", "status", "imposer", "imposer_country_iso3", "target_entity", "target_entity_type", "target_entity_country_iso3", "target_country", "target_country_iso3", "measure_types", "industry_or_product", "is_new_or_upgrade", "announced_date", "effective_date", "deadline_date", "speaker", "attribution", "conditional_or_negated", "evidence", "confidence"],
+        "properties": {
+          "action_type": {"enum": ["impose_or_announce", "threaten", "propose_or_review", "investigate", "expand_or_extend", "modify_or_delay", "ease_or_exempt", "suspend_or_remove", "historical_reference", "other", "uncertain"]},
+          "status": {"enum": ["threatened", "proposed", "under_review", "investigated", "announced", "implemented", "expanded", "extended", "modified", "delayed", "exempted", "suspended", "removed", "withdrawn", "historical", "uncertain"]},
+          "imposer": {"type": ["string", "null"]},
+          "imposer_country_iso3": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+          "target_entity": {"type": ["string", "null"]},
+          "target_entity_type": {"enum": ["country", "entity_or_company", "sector", "person", "product", "mixed", "unknown"]},
+          "target_entity_country_iso3": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+          "target_country": {"type": ["string", "null"]},
+          "target_country_iso3": {"type": ["string", "null"], "pattern": "^[A-Z]{3}$"},
+          "measure_types": {"type": "array", "items": {"enum": ["trade_restriction", "tariff", "financial_or_asset_freeze", "export_control_or_entity_list", "investment", "energy_or_resources", "shipping_or_transport", "other_economic", "uncertain"]}},
+          "industry_or_product": {"type": "array", "items": {"type": "string"}},
+          "is_new_or_upgrade": {"enum": ["yes", "no", "uncertain"]},
+          "announced_date": {"type": ["string", "null"]},
+          "effective_date": {"type": ["string", "null"]},
+          "deadline_date": {"type": ["string", "null"]},
+          "date_precision": {"enum": ["day", "month", "year", "unknown"]},
+          "speaker": {"type": ["string", "null"]},
+          "attribution": {"enum": ["official", "named_report", "anonymous_report", "analyst_opinion", "media_narration", "unclear"]},
+          "conditional_or_negated": {"type": "boolean"},
+          "response_to_action_ids": {"type": "array", "items": {"type": "string"}},
+          "evidence": {"type": "array", "items": {"type": "object", "required": ["quote"], "properties": {"quote": {"type": "string", "minLength": 1}, "start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}}}},
+          "confidence": {"enum": ["high", "medium", "low"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "annotation_status": {"enum": ["complete", "needs_adjudication", "insufficient_text"]},
+    "quality_flags": {"type": "array", "items": {"type": "string"}},
+    "annotator_notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}
