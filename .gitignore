@@ -18,3 +18,7 @@ __pycache__/
 /NLP处理方案/交付包/data/*.jsonl
 /NLP处理方案/交付包/data/*.csv
 /NLP处理方案/交付包/data/*.json
+
+# Restored and intermediate files from the offline supplement.
+/NLP处理方案/全量补标/*.jsonl
+/NLP处理方案/全量补标/程序判别/

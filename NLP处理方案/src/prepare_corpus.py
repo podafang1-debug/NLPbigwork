@@ -278,7 +278,7 @@ def source_event_map(event_path: Path):
     return events_by_key, event_urls
 
 
-def merge_metadata(rows: list[dict], events_by_key, events_by_url):
+def merge_metadata(rows: list[dict], events_by_key, events_by_url, *, allow_partial=False):
     rows = sorted(rows, key=lambda a: (
         a.get("text_quality") != "full", -(len(a.get("text") or "")),
         -(int(a.get("kw_hits") or 0)), not bool((a.get("title") or "").strip()),
@@ -286,7 +286,7 @@ def merge_metadata(rows: list[dict], events_by_key, events_by_url):
     ))
     best = rows[0]
     body = best.get("text") or ""
-    if best.get("text_quality") != "full" or not body.strip():
+    if (best.get("text_quality") != "full" and not allow_partial) or not body.strip():
         return None
     merged_event = event_bucket()
     aliases, url_keys, titles = set(), set(), set()

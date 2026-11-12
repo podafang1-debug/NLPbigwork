@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "archives": {
+    "candidates_remaining_01.zip": {
+      "bytes": 5812856,
+      "sha256": "7cce2684ac211fe3e750a845f624d63b4509e2a52b0c17a9ecb05fd3b89d858a"
+    },
+    "candidates_remaining_02.zip": {
+      "bytes": 5844948,
+      "sha256": "96227e7a52a2a3f142148d186aeff464a8061cb0f630d4559b22b7cbe28244f6"
+    },
+    "candidates_remaining_03.zip": {
+      "bytes": 5947911,
+      "sha256": "87f49e10db933f34655a1d6fa867b20429bbb3b7554bcf5aef072451d2c93694"
+    },
+    "candidates_remaining_04.zip": {
+      "bytes": 5775521,
+      "sha256": "b67455d755bd4c68c617e291f0ef60b5361d3b94c9e53545b4757a09b907836b"
+    },
+    "annotations_supplement_01.zip": {
+      "bytes": 2214990,
+      "sha256": "1a610927f01345ff1c3d03738077a33ecd6d1eda748a7d0a3eccad7c7844b810"
+    },
+    "policy_actions_supplement_01.zip": {
+      "bytes": 1588236,
+      "sha256": "8cb5da27468f982aef3d0abd80cb971b9648a5bdc2a27efc455fcae7b7f52a82"
+    },
+    "source_article_coverage_01.zip": {
+      "bytes": 3561618,
+      "sha256": "0b97f32e571bc0e738c81891e2cf2dd2c50b8f152bb5c6087d60e30b355929be"
+    },
+    "source_event_coverage_01.zip": {
+      "bytes": 2302522,
+      "sha256": "f470ed998f8ddd85e5b6892d4841cd05af8ce493baf0840ee1806eacbf3174ba"
+    }
+  },
+  "files": {
+    "candidates_remaining.jsonl": {
+      "bytes": 67791708,
+      "sha256": "63580dbc60f9b34d66cbeafb47fce80be770018b51e690ae7a26185d382abedc",
+      "parts": [
+        {
+          "archive": "candidates_remaining_01.zip",
+          "member": "candidates_remaining.jsonl"
+        },
+        {
+          "archive": "candidates_remaining_02.zip",
+          "member": "candidates_remaining.jsonl"
+        },
+        {
+          "archive": "candidates_remaining_03.zip",
+          "member": "candidates_remaining.jsonl"
+        },
+        {
+          "archive": "candidates_remaining_04.zip",
+          "member": "candidates_remaining.jsonl"
+        }
+      ]
+    },
+    "程序判别/annotations_supplement.jsonl": {
+      "bytes": 13361302,
+      "sha256": "df5f539054024a234b3a2ae016d437eeb0ec733e49288f40a8ffee410cec34f1",
+      "parts": [
+        {
+          "archive": "annotations_supplement_01.zip",
+          "member": "annotations_supplement.jsonl"
+        }
+      ]
+    },
+    "程序判别/policy_actions_supplement.jsonl": {
+      "bytes": 11580250,
+      "sha256": "c33d3bbef303da2f49b4f5e98234db5da7c6642d558bbd62785f05183fb0b7ab",
+      "parts": [
+        {
+          "archive": "policy_actions_supplement_01.zip",
+          "member": "policy_actions_supplement.jsonl"
+        }
+      ]
+    },
+    "程序判别/source_article_coverage.jsonl": {
+      "bytes": 16304330,
+      "sha256": "6e01444c5a853ab36269f8d58304d6339093fa533a40f2deb92a6764976c4f95",
+      "parts": [
+        {
+          "archive": "source_article_coverage_01.zip",
+          "member": "source_article_coverage.jsonl"
+        }
+      ]
+    },
+    "程序判别/source_event_coverage.jsonl": {
+      "bytes": 21396741,
+      "sha256": "19291d455211b7e34cb555454c8ce9d663ab1d6055a318f5119aed60c2456a23",
+      "parts": [
+        {
+          "archive": "source_event_coverage_01.zip",
+          "member": "source_event_coverage.jsonl"
+        }
+      ]
+    }
+  }
+}
