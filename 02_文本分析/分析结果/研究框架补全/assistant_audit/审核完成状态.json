@@ -1,0 +1,36 @@
+{
+  "total": 456,
+  "all_tasks_reviewed": true,
+  "groups": {
+    "upstream": {
+      "no": 11,
+      "yes": 8,
+      "uncertain": 1
+    },
+    "text": {
+      "yes": 23,
+      "uncertain": 14,
+      "no": 3
+    },
+    "forecast": {
+      "reported_positive": 44,
+      "uncertain": 52
+    },
+    "topic": {
+      "partial": 91,
+      "supported": 169,
+      "unsupported": 29,
+      "unassigned": 11
+    }
+  },
+  "full_remaining_reading_packets": 93,
+  "reviewer_type": "assistant",
+  "external_model_calls": 0,
+  "human_gold_rows_created": 0,
+  "source_quotes_exact": true,
+  "independent_human_accuracy": null,
+  "real_event_probability_validated": false,
+  "boundary": "Review completed, including explicit uncertainty. News-source support is not independently established real-world truth.",
+  "original_cluster_labels_changed": false,
+  "original_human_rating_files_changed": false
+}

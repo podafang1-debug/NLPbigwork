@@ -1,0 +1,30 @@
+{
+  "python": "3.13.9",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.2.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.6",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "sentence-transformers": "5.1.1",
+    "bertopic": "0.17.4",
+    "umap-learn": "0.5.12",
+    "hdbscan": "0.8.44"
+  },
+  "git_commit": "1ec71b9b6a36ae112617723283eaa50518a3336f",
+  "analysis_source_sha256": {
+    "__init__.py": "d6a25be745968cf700f7448e76333949d8aef5c84d104180ee86b90f9673c1d9",
+    "__main__.py": "604526b391374508593babd14d209ff1c476f41186aacc19f6109e4d21d82f75",
+    "analysis.py": "1daaf2e416c9b3b07396a69caa353dba4d50eba80f162cc5310cf01d4910d6cb",
+    "common.py": "ed2f773357ce693a8ee0ab031afe99f88b708d898e1c0b9587539c19da3b9fdc",
+    "corpus.py": "35a08ecca4ba8e199c35a80c921c02339fd49b276c37b44991507932cf3352c1",
+    "experiments.py": "104b12ad09a02cf9cc9444ba65ae037917feade5351846f170eee74579be04b4",
+    "gpu.py": "4c7d2c21aa93a7c755ba98b99ad6356b0eef8f92e89934e9402fb0027409067d",
+    "models.py": "cd92f5f1c5695b5af611ee694c9a0d2c2b5948c77f9a86b92b972c6e67f899ef",
+    "review.py": "1f3d8acfd36eb641e167101dfe034e7de9bd3d178eb220f9f4558b1bfdc1334d",
+    "review_view.py": "625ff55c119c691bfdb58208b7d73bc6e7b92ee0f3ccb3647ba4172a83055405",
+    "validation.py": "fd12c7a2850b02b3c09faf395a57fd66f52ea931161e4eb4344305668efbde0c"
+  }
+}

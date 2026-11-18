@@ -1,0 +1,9 @@
+{
+  "text_tasks": 40,
+  "forecast_window_tasks": 96,
+  "text_sampling_seed": 20261109,
+  "window_sampling_seed": 20261110,
+  "text_test_independent_of_training": false,
+  "text_boundary": "Held-out human labels, retrospective pretrained model; not unseen-document generalization.",
+  "human_gold_completed": false
+}

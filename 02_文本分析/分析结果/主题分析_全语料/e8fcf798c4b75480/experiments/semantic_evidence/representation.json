@@ -1,0 +1,13 @@
+{
+  "backend": "sentence_transformers",
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "max_seq_length": 512,
+  "pooling": "token_count_weighted_chunks",
+  "device": "cuda",
+  "prompt": "none_for_symmetric_clustering",
+  "torch_dtype": "bfloat16",
+  "units": 8068,
+  "effective_batch_size": 64,
+  "unit_weighting": "per_document_total_one"
+}

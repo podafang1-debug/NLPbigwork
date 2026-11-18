@@ -1,0 +1,200 @@
+{
+  "events": 40022,
+  "event_quality": {
+    "empty": 17835,
+    "full": 20877,
+    "nav_like": 282,
+    "too_short": 827,
+    "paywall_partial": 198,
+    "error_page": 3
+  },
+  "cameo_codes": {
+    "161": 14230,
+    "162": 2489,
+    "163": 23078,
+    "1621": 158,
+    "1623": 19,
+    "1622": 48
+  },
+  "self_dyad_events": 16819,
+  "full_event_rows": 20877,
+  "nonself_full_event_rows": 12303,
+  "nonself_full_163_event_rows": 8569,
+  "full_articles": 12405,
+  "full_articles_with_nonself_gdelt_dyad": 6540,
+  "full_article_languages": {
+    "en": 12391,
+    "es": 2,
+    "nl": 1,
+    "id": 1,
+    "ru": 2,
+    "de": 4,
+    "fr": 1,
+    "hi": 1,
+    "it": 2
+  },
+  "full_article_relevance": {
+    "medium": 4598,
+    "low": 5198,
+    "high": 2609
+  },
+  "year_event_coverage": {
+    "2020": {
+      "events": 9292,
+      "full": 4044
+    },
+    "2021": {
+      "events": 6221,
+      "full": 2865
+    },
+    "2022": {
+      "events": 3992,
+      "full": 2003
+    },
+    "2023": {
+      "events": 6867,
+      "full": 3552
+    },
+    "2024": {
+      "events": 4915,
+      "full": 2899
+    },
+    "2025": {
+      "events": 5791,
+      "full": 3503
+    },
+    "2026": {
+      "events": 2944,
+      "full": 2011
+    }
+  },
+  "nonself_full_event_pairs": {
+    "CHN-USA": 5590,
+    "AUS-CAN": 87,
+    "MEX-USA": 423,
+    "JPN-KOR": 240,
+    "CAN-CHN": 869,
+    "CAN-USA": 1246,
+    "AUS-CHN": 1615,
+    "JPN-USA": 318,
+    "CHN-JPN": 729,
+    "AUS-USA": 457,
+    "CHN-KOR": 282,
+    "CAN-JPN": 38,
+    "AUS-JPN": 60,
+    "CAN-KOR": 14,
+    "KOR-USA": 163,
+    "AUS-KOR": 35,
+    "CHN-MEX": 42,
+    "CAN-MEX": 59,
+    "JPN-MEX": 7,
+    "AUS-MEX": 29
+  },
+  "exact_text_unique_full_articles": 11877,
+  "exact_duplicate_full_article_rows": 528,
+  "articles_multiple_directions": 676,
+  "full_article_missing_parsable_date": 15,
+  "full_article_date_gt_source_by_2d": 754,
+  "late_examples": [
+    {
+      "url_key": "8edc3be789b22ca9b80b1e4e23084faa093804c1",
+      "title": "الشرق الأوسط: تغطية شاملة لأخبار اليوم العربية والعالمية",
+      "article_date": "2026-10-01",
+      "first_source_ts": "20200108194500",
+      "days": 2458,
+      "url": "https://aawsat.com/english/home/article/2072936/trump-says-iran-appears-be-standing-down-after-missile-attack"
+    },
+    {
+      "url_key": "4b79e79f0d94a8bc5281ed9744d6b70ea541aad4",
+      "title": "BNN Bloomberg - Canada Business News, TSX Today, Oil and Energy Prices",
+      "article_date": "2026-09-30",
+      "first_source_ts": "20200113184500",
+      "days": 2452,
+      "url": "https://www.bnnbloomberg.ca/biden-leads-democratic-field-in-poll-of-iowa-caucus-goers-1.1373161"
+    },
+    {
+      "url_key": "1e9014687ba2cd6ffd9bff0913070302a60a753e",
+      "title": "BNN Bloomberg - Canada Business News, TSX Today, Oil and Energy Prices",
+      "article_date": "2026-09-30",
+      "first_source_ts": "20200120194500",
+      "days": 2445,
+      "url": "https://www.bnnbloomberg.ca/huawei-cfo-s-extradition-hearing-begins-in-vancouver-1.1376428"
+    },
+    {
+      "url_key": "62ea90bb64e0ac66d6d7d17c6fb01fe69ef03c67",
+      "title": "Daily Herald",
+      "article_date": "2026-09-30",
+      "first_source_ts": "20200203214500",
+      "days": 2431,
+      "url": "https://www.standard.net/news/local/snowfall-slams-much-of-utah-dozens-of-car-crashes-reported/article_3c40547a-1d22-53a0-b079-60d01ec46d2b.html"
+    },
+    {
+      "url_key": "a7048240c287139d522f8c1c25e3c4082a86a6db",
+      "title": "Footwear News",
+      "article_date": "2026-10-01",
+      "first_source_ts": "20200206164500",
+      "days": 2429,
+      "url": "https://footwearnews.com/2020/focus/news/coronavirus-impact-fashion-week-trade-shows-1202916699/"
+    },
+    {
+      "url_key": "1c6359bfbdcc4e644d3c80ab2d5a6a9bd6a029a7",
+      "title": "Trump opposes his own ban on sale of jet engines to China",
+      "article_date": "2026-09-25",
+      "first_source_ts": "20200219000000",
+      "days": 2410,
+      "url": "http://www.tnledger.com/editorial/Article.aspx?id=126184"
+    }
+  ],
+  "goldstein_by_cameo": {
+    "161": {
+      "-4.0": 14230
+    },
+    "162": {
+      "-5.6": 2489
+    },
+    "163": {
+      "-8.0": 23078
+    },
+    "1621": {
+      "-5.6": 158
+    },
+    "1623": {
+      "-5.6": 19
+    },
+    "1622": {
+      "-5.6": 48
+    }
+  },
+  "article_rows": 24046,
+  "distinct_article_url_keys": 24037,
+  "article_row_quality": {
+    "full": 12405,
+    "empty": 10855,
+    "nav_like": 154,
+    "too_short": 514,
+    "paywall_partial": 116,
+    "error_page": 2
+  },
+  "dateadded_audit": {
+    "total": 40022,
+    "dateadded_present": 40022,
+    "diff_from_sourcefile": 0
+  },
+  "notes": [
+    "date_gt_source_by_2d is a review flag, not proof of contamination",
+    "full and relevance are upstream heuristic labels, not manually verified ground truth",
+    "nonself is based on GDELT actors and may be wrong",
+    "exact_text_duplicates use lowercase + whitespace normalization",
+    "10 distinct unfetched URLs have empty url_key; their 9 repeated blank keys are not duplicate articles"
+  ],
+  "article_quality_by_distinct_url_key": {
+    "full": 12405,
+    "empty": 10846,
+    "nav_like": 154,
+    "too_short": 514,
+    "paywall_partial": 116,
+    "error_page": 2
+  },
+  "event_distinct_url_keys_including_empty": 24037,
+  "extra_rows_sharing_empty_url_key": 9
+}

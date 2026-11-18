@@ -1,0 +1,51 @@
+{
+  "release": "E:/学习内容/自然语言处理/NLPbigwork/02_文本分析/原始抽取/交付包",
+  "output": "E:/学习内容/自然语言处理/NLPbigwork/02_文本分析/分析结果/主题分析_全量",
+  "seed": 20261105,
+  "sample_size": 0,
+  "languages": [
+    "en"
+  ],
+  "scope": "related",
+  "start_date": "2020-01-01",
+  "end_date": "2026-09-30",
+  "segment_chars": 1200,
+  "evidence_context_chars": 250,
+  "near_duplicate_threshold": 0.92,
+  "k_values": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "selected_k": 6,
+  "svd_components": 50,
+  "max_features": 30000,
+  "seeds": [
+    20261105,
+    42,
+    137
+  ],
+  "min_group_size": 10,
+  "representatives": 6,
+  "bootstrap_repeats": 200,
+  "review_size": 60,
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "model_revision": null,
+  "device": "auto",
+  "batch_size": 4,
+  "max_seq_length": 512,
+  "local_files_only": true,
+  "mask_countries": false,
+  "min_cluster_size": 12,
+  "experiments": [
+    "tfidf_document",
+    "semantic_document",
+    "semantic_segments",
+    "semantic_evidence",
+    "semantic_bertopic"
+  ],
+  "robustness_refits": true,
+  "online_train_end": "2023-12-31",
+  "online_unknown_quantile": 0.05
+}

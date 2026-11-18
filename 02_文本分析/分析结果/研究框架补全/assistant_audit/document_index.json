@@ -1,0 +1,2299 @@
+[
+  {
+    "audit_doc_id": "D001",
+    "doc_id": "3d8d1c3b604ce23b5e5f4072f9579260f9677e865249395d02689c75f6f02c5a",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:6d45d36dd4869d01a92c",
+        "group": "text"
+      }
+    ],
+    "chars": 3957
+  },
+  {
+    "audit_doc_id": "D002",
+    "doc_id": "11a9141a46bb8d49c91cd6f4d26b9f2287e8b3ce1bf93d44f068d245999b22b0",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:ea507e9bcbf1caeed636",
+        "group": "text"
+      }
+    ],
+    "chars": 15582
+  },
+  {
+    "audit_doc_id": "D003",
+    "doc_id": "9e4561ed714192c37b7bab6d6226e5145b18caabe64d092cd5f2b038d1550353",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:6378713b77988284c18b",
+        "group": "text"
+      }
+    ],
+    "chars": 11551
+  },
+  {
+    "audit_doc_id": "D004",
+    "doc_id": "5ef14da29c6490187d27346bd6fdfd27f05f26b28518aaab8f19d2e74571b51f",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:a61427090ad4a4a51f58",
+        "group": "text"
+      }
+    ],
+    "chars": 1888
+  },
+  {
+    "audit_doc_id": "D005",
+    "doc_id": "cae308685718f94083e669eac6ff295cc2c723b2ea619d0829a200d558b4cd31",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:da50b1c0b3f80c7c7ec4",
+        "group": "text"
+      }
+    ],
+    "chars": 6429
+  },
+  {
+    "audit_doc_id": "D006",
+    "doc_id": "2d771538f52726a29b03e9e7490cacaa323a7cccb808980f2a8fecfec1eaa57c",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:6d06a83d233d05f1c1c3",
+        "group": "text"
+      }
+    ],
+    "chars": 892
+  },
+  {
+    "audit_doc_id": "D007",
+    "doc_id": "8793a1c73da1ecceb0d2f45c40e1fb6b830cd04ad83c423acfe9b4008b9b3922",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:6b06880a09e93bb4c985",
+        "group": "text"
+      },
+      {
+        "uid": "topic:6389c58dac2d32c2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e616e77c38422188",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:782f5534e72af7e8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:83bd2f5b82764761",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:ac054d88b1b0734d",
+        "group": "topic"
+      }
+    ],
+    "chars": 2788
+  },
+  {
+    "audit_doc_id": "D008",
+    "doc_id": "74658ae32c88c57be59d55f5fe2356ddca81d736b7e2eaa6d1eca26463f37865",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:b62c1077aaff2696f517",
+        "group": "text"
+      }
+    ],
+    "chars": 11870
+  },
+  {
+    "audit_doc_id": "D009",
+    "doc_id": "3cac1a088c7d636de3807409993248d39b97062e6030853b2996a1c53818a994",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:ce8e24c7ba6c72c63998",
+        "group": "text"
+      }
+    ],
+    "chars": 2265
+  },
+  {
+    "audit_doc_id": "D010",
+    "doc_id": "043b2372ace2834b61f33494d4c528f6b90d83db9d3d698e8af3c3bf5bd6026a",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:8f9bce47a92943454736",
+        "group": "text"
+      },
+      {
+        "uid": "topic:2a3071df794b0908",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:07277162787a0460",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8263a41961c7a499",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3970cb12f70d62f2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b19a0fd304fcbee6",
+        "group": "topic"
+      }
+    ],
+    "chars": 3784
+  },
+  {
+    "audit_doc_id": "D011",
+    "doc_id": "962f17cb1feca0691540a2ca953cb3ff0a11ba0f174ff7adcbd02523d19bd777",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:989a7b9e6179c3abf8cb",
+        "group": "text"
+      }
+    ],
+    "chars": 3043
+  },
+  {
+    "audit_doc_id": "D012",
+    "doc_id": "1f12fcc91184bb74139da34f799adfb1647c6feb88541a76ad03fa7a91b5314c",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:9aeaa917b891362b647e",
+        "group": "text"
+      }
+    ],
+    "chars": 6515
+  },
+  {
+    "audit_doc_id": "D013",
+    "doc_id": "43741cecbd145d23971fda059fd166be091ed026fce5674f2572f521393ff908",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:91f4c9ed035348e8c945",
+        "group": "text"
+      }
+    ],
+    "chars": 2526
+  },
+  {
+    "audit_doc_id": "D014",
+    "doc_id": "9ebeb2ad2c78ddbb68b0c3163919d24bf61968c90eb93254209c6492193ed6db",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:6c5ead3143e5c98934f1",
+        "group": "text"
+      }
+    ],
+    "chars": 2848
+  },
+  {
+    "audit_doc_id": "D015",
+    "doc_id": "4529779ec7669c57269751ddb609d16a6f0efda8d5759c0d952d5dddc0ce8734",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:7cd6bdcfae34f74e0d51",
+        "group": "text"
+      }
+    ],
+    "chars": 3385
+  },
+  {
+    "audit_doc_id": "D016",
+    "doc_id": "748db462a10ee080925bba62883943cd54206af5105909ff4099eed7223b488a",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:846203e49bfb216cf213",
+        "group": "text"
+      }
+    ],
+    "chars": 11050
+  },
+  {
+    "audit_doc_id": "D017",
+    "doc_id": "353ea3524164516b9ede803fe8410a8a3273ece8557f04a59975942b88d4dc1e",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:2940b79e8f90162a0d46",
+        "group": "text"
+      }
+    ],
+    "chars": 1056
+  },
+  {
+    "audit_doc_id": "D018",
+    "doc_id": "65df98278c95295f737aa2a5a659f78863f5d0d9fe444521d4ce344784100867",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:4a64a46de7e874ab0b28",
+        "group": "text"
+      }
+    ],
+    "chars": 4340
+  },
+  {
+    "audit_doc_id": "D019",
+    "doc_id": "d4cb0f1c3f68e30e9d3237e872ce26af840371f3fc2c5481ecf15cb256efed24",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:f4113dc6a8bf1bea1281",
+        "group": "text"
+      }
+    ],
+    "chars": 5497
+  },
+  {
+    "audit_doc_id": "D020",
+    "doc_id": "620d233da15beb1195968662204faa659d01a038fdd8441ac6c53a98e8188388",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:31771d3ec69b566461a2",
+        "group": "text"
+      }
+    ],
+    "chars": 5858
+  },
+  {
+    "audit_doc_id": "D021",
+    "doc_id": "2e5f0d78dd4c905ee5d4e8e52eb004a6e3a372c4980b81a0758f852e0e024a68",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:364843a421d5d9d91547",
+        "group": "text"
+      }
+    ],
+    "chars": 11552
+  },
+  {
+    "audit_doc_id": "D022",
+    "doc_id": "aea9a9c99e60ceea8e8baaf3f05507c2c82b6ebd196be8acb99ff59cc71751b3",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:fd08c748ebd497fe1eaf",
+        "group": "text"
+      }
+    ],
+    "chars": 1954
+  },
+  {
+    "audit_doc_id": "D023",
+    "doc_id": "386c86c968b4cecf29840299f732e91d57e93849756fb7ab564d4499c009acd8",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:e11642fd75e4fa794be2",
+        "group": "text"
+      }
+    ],
+    "chars": 829
+  },
+  {
+    "audit_doc_id": "D024",
+    "doc_id": "66b86ecd2016b4f4a5fa92cd956e8c69376f16af26780420ae5385cd1a50457c",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:ffa0f1a7aa59b37571f5",
+        "group": "text"
+      },
+      {
+        "uid": "topic:d99d0aa68704497e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:54b261927ace6e21",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e5757289c4276491",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4b9cffc8e2b6f16f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:97cceeab4032ab4e",
+        "group": "topic"
+      }
+    ],
+    "chars": 5392
+  },
+  {
+    "audit_doc_id": "D025",
+    "doc_id": "d659b78feff0ca96cf4aa6e49c49d17782288743a07d18ee45c2030d8e7ea26b",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:5d969119e5746278addf",
+        "group": "text"
+      }
+    ],
+    "chars": 5727
+  },
+  {
+    "audit_doc_id": "D026",
+    "doc_id": "1ba5cd2333c960d05555d84e3cde188d39537b19db7732db029bc098bc5f7ef6",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:a08dd9f64a0369cd6abc",
+        "group": "text"
+      },
+      {
+        "uid": "topic:b301354ef66ef6f2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:33c74c83c93c7772",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b289343bacd87a82",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e207c517050afb64",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:02d85b2475c5fc7b",
+        "group": "topic"
+      }
+    ],
+    "chars": 19005
+  },
+  {
+    "audit_doc_id": "D027",
+    "doc_id": "155aa525e7b06a9d677c396c7db67660673fe0b3b295551cc0a5169ed0b9b879",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:9cbd0da26db3172fe7b7",
+        "group": "text"
+      },
+      {
+        "uid": "topic:4641113d35037972",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:82c774d6d65c6df3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:f6f274980576e6c7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d36eed792b640b40",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:dd6119b3931f6cb1",
+        "group": "topic"
+      }
+    ],
+    "chars": 7775
+  },
+  {
+    "audit_doc_id": "D028",
+    "doc_id": "2f16c173cb16840bd76569736e88138b1478069ea2ca9847a0c7ec7b237f6a9e",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:01ee9a7d4172cdd09df9",
+        "group": "text"
+      }
+    ],
+    "chars": 1973
+  },
+  {
+    "audit_doc_id": "D029",
+    "doc_id": "c206096a04ec9f8e99c21cc8adcbae49fe4d8a3153d998034544ce0abf5d3795",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:4e826861086d2be48e03",
+        "group": "text"
+      }
+    ],
+    "chars": 5494
+  },
+  {
+    "audit_doc_id": "D030",
+    "doc_id": "d376ac0398e0c3921d51706cd053221ca3f23d4a4cda6a0df4c13719b9e539e2",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:3e3e212ba81509766ab6",
+        "group": "text"
+      }
+    ],
+    "chars": 430
+  },
+  {
+    "audit_doc_id": "D031",
+    "doc_id": "489d592a51e7cbdaa53ebf216dc7da2371f95b8791d16dea6e2bc66df3b767b6",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:4ef5d3aaad115f59aeab",
+        "group": "text"
+      }
+    ],
+    "chars": 3167
+  },
+  {
+    "audit_doc_id": "D032",
+    "doc_id": "156ae51a3e79af6b189140225dbb7c02784c9e18a7226da8087775987dcb876d",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:a4bc19adf1b9979be04c",
+        "group": "text"
+      }
+    ],
+    "chars": 1976
+  },
+  {
+    "audit_doc_id": "D033",
+    "doc_id": "75d50efaf831a8ce9a84f57c23d59331a971786f2384ec3c8bc035c9a719ffd6",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:3889b1ed091c0f5d8d20",
+        "group": "text"
+      },
+      {
+        "uid": "topic:fddf6ee0573190c5",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1edfd13c80ec1b7b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c9f2bc88e7012a1a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:10a180ff793dc07e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:aeca5a5ca1cdedc3",
+        "group": "topic"
+      }
+    ],
+    "chars": 4445
+  },
+  {
+    "audit_doc_id": "D034",
+    "doc_id": "5007952a1786d1c8391e0211cee0ac4cf6ac25a56eb1665fef7c461afb12fc42",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:14f8ab467fb8169b2955",
+        "group": "text"
+      }
+    ],
+    "chars": 3719
+  },
+  {
+    "audit_doc_id": "D035",
+    "doc_id": "49a05ebe407a6417127cfe573ffe1d64a158474dd501e536b5b4d9ff84ce46ac",
+    "groups": [
+      "text",
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "text:d27a550e83aea709f62e",
+        "group": "text"
+      },
+      {
+        "uid": "topic:c905045cd0e9610f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:480aa2b5baf2b4b9",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:838562081af6c5d7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3337820090045f19",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7b50ade986f7cb58",
+        "group": "topic"
+      }
+    ],
+    "chars": 2090
+  },
+  {
+    "audit_doc_id": "D036",
+    "doc_id": "5d98657ceb567df0086a86bf2234eced45689ed1d5eb75d203976a6541914622",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:33c1a3bcc33ab7eb8183",
+        "group": "text"
+      }
+    ],
+    "chars": 6032
+  },
+  {
+    "audit_doc_id": "D037",
+    "doc_id": "ae1197e31662fb8dc61afb97cb661d94a1d5bbcfdf15d91c876f97ade9d71c16",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:93b2d3ff2caf5accaa27",
+        "group": "text"
+      }
+    ],
+    "chars": 2093
+  },
+  {
+    "audit_doc_id": "D038",
+    "doc_id": "c321ca2c33f5d174d1fce0cb9da9a2d9b224cc001601c927452f7736eb846886",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:1178ed74788f7cce52c3",
+        "group": "text"
+      }
+    ],
+    "chars": 2951
+  },
+  {
+    "audit_doc_id": "D039",
+    "doc_id": "2f85cb8bf28812a867a91f3dab0d1e0b159d2df445e6cb46fdcdcec197821beb",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:f3c0d7d7e5124cf76433",
+        "group": "text"
+      }
+    ],
+    "chars": 5347
+  },
+  {
+    "audit_doc_id": "D040",
+    "doc_id": "cccb6fd244562198ebf6e0459146e4f00a15e92dc5b809ddfc8b3cecf4d4928a",
+    "groups": [
+      "text"
+    ],
+    "tasks": [
+      {
+        "uid": "text:101fd4189bc6adbbaa86",
+        "group": "text"
+      }
+    ],
+    "chars": 2002
+  },
+  {
+    "audit_doc_id": "D041",
+    "doc_id": "2d70f37f407f09abdb7f6ea34c1d9176546db8cfdf28502f6fcfdb721bff534e",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:d6f4ee8e31aab0c3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8d3de4e012260ee3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:dac150c0ad09d83f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6048412b632b4b78",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:57a3498efa3a40cf",
+        "group": "topic"
+      }
+    ],
+    "chars": 4536
+  },
+  {
+    "audit_doc_id": "D042",
+    "doc_id": "7e647135b603d46ac4bc2289d67e09804595affdb0ef9468315f0c790b5f256d",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:02c6b8af6eb0620a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e564be1573250567",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8fa1b038d4343e8d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8e65b28da25ad070",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:15a6ac06eb2b8968",
+        "group": "topic"
+      }
+    ],
+    "chars": 5204
+  },
+  {
+    "audit_doc_id": "D043",
+    "doc_id": "49d08d7bef92875ddaa951468245d1fbb9b54feced76369532f290fdac9c3808",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:8d38bdf8e12ca5a3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3ecdc1ebe043c80d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:61f611b7dde0053d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:137432e77f509fe0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:60b2b52032092408",
+        "group": "topic"
+      }
+    ],
+    "chars": 6673
+  },
+  {
+    "audit_doc_id": "D044",
+    "doc_id": "8da3e5a07ce42f73beea9cc7ac0bd843075218105f9e6f7cce7ebc576c8ff7e7",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:e09309cd4d117e3d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b57564ae38117ff3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:514cb5124df64d95",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:5ca43b3dd55c74c0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:97ae721f90b4bf0d",
+        "group": "topic"
+      }
+    ],
+    "chars": 2053
+  },
+  {
+    "audit_doc_id": "D045",
+    "doc_id": "da48c7790d033f8638cdf4ade2c36e64826c3a8bfdd9fd40bf9090030d3a4a37",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:cde6144b24a28ff7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b4d569c4290d5044",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:013c17af86e47736",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:068b2549e5c5f303",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d1bff18a3829c023",
+        "group": "topic"
+      }
+    ],
+    "chars": 4171
+  },
+  {
+    "audit_doc_id": "D046",
+    "doc_id": "810af02089d0e8cdf0787fe3211fc2bea1be0b69ce2ac59c9fa6357d738236e9",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:fc1bba9ba2eb30e8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4cd071c5ff298117",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:515e23484fe3b8ef",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:981bc8de52e6fbdb",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:eb4b933221b787dc",
+        "group": "topic"
+      }
+    ],
+    "chars": 1248
+  },
+  {
+    "audit_doc_id": "D047",
+    "doc_id": "721e90d35de4a6bfbe77a9dff1c9552a1144643f3842f96858af0b918546d88a",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:71df18c491197d98",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7ec43fe5d4f7f8b0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:aefd2cb1a0b2dfbd",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:37ab7626cfd56baa",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:66c410cea5424c8e",
+        "group": "topic"
+      }
+    ],
+    "chars": 8192
+  },
+  {
+    "audit_doc_id": "D048",
+    "doc_id": "240e0d5350e7fc7c8c965b079d305cbdaaf97f758b2e4a6bdcbb716088a4355e",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:2b762413ab89e91e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:9637798f87c4d07a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:df5c76052abf396a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a9701c97f1015041",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:de53e6ef03531097",
+        "group": "topic"
+      }
+    ],
+    "chars": 2846
+  },
+  {
+    "audit_doc_id": "D049",
+    "doc_id": "b3537c97f66dd99d6ca7c5178ceea109bd27af9cfdb53b4b7f09f71be809a331",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:c6034fc8df610771",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6bf7e5c4142b1333",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:adc108d3066f8bb0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:691a2a92a24a4e0f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d32f7908eb5dfd24",
+        "group": "topic"
+      }
+    ],
+    "chars": 2311
+  },
+  {
+    "audit_doc_id": "D050",
+    "doc_id": "5c456f21554402736143dba9d5aec1a056c0b4b83e680a3308c43f3a93c82fb2",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:9c637b1d1218ad45",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:33def0d58ebee5f8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:ef7a3196a96a7d06",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:25e1a59f8ed95555",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:adefe70f848f6ea6",
+        "group": "topic"
+      }
+    ],
+    "chars": 4181
+  },
+  {
+    "audit_doc_id": "D051",
+    "doc_id": "dbf25230950a78153b7b4ba28f6fdb8aec67a83ce27419d69ffab300ad8e4c8a",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:a5f29ca00260c061",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2111304c2e0d1ec3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:344b8fe554af5b80",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8a91b8e1004c0570",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:cd221d0fd1e527e8",
+        "group": "topic"
+      }
+    ],
+    "chars": 1445
+  },
+  {
+    "audit_doc_id": "D052",
+    "doc_id": "1a23a8edec56c9980b2f6c87d55f3aab204431960837f6402ef91752158bc7bc",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:3a6366ac00fcf0b0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:dc15250eb6427941",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:0db071f68b36debb",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c9e269a3b39fd20d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:f1e6ec0682d2c061",
+        "group": "topic"
+      }
+    ],
+    "chars": 1827
+  },
+  {
+    "audit_doc_id": "D053",
+    "doc_id": "231a20cd52bbb53c879a413bf0b30a3bdfa0e5d3d0129dd233f0242baf718c02",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:28ed02eccc84df40",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4d1fa1cf12211391",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:aec1e9dd05a5616f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:562481e355dc5f15",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:df88ab7256678e6e",
+        "group": "topic"
+      }
+    ],
+    "chars": 8949
+  },
+  {
+    "audit_doc_id": "D054",
+    "doc_id": "d6223b93d21dc0b274da57e5c4f142292456d3d90a032442adaededad707cdac",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:1c0223af9caaff43",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:5cf9fc9c348efbfe",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:0dc46f6b94614e56",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:21b0387065a493ba",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:784402148b7f42a6",
+        "group": "topic"
+      }
+    ],
+    "chars": 912
+  },
+  {
+    "audit_doc_id": "D055",
+    "doc_id": "e38ed75dfa9d4d6b4b186901f2377d9dd04090e6879d51d97c81b8deaee0de17",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:d30e7ed002fac54e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:22ab72f72716da4b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:89d4bf73dfa441c2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:90b322cdc402468f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:344feac0c1488f72",
+        "group": "topic"
+      }
+    ],
+    "chars": 4495
+  },
+  {
+    "audit_doc_id": "D056",
+    "doc_id": "beff9973dee8e4f39442ed1fe23237fdf1bb548ed0ccad1a64050aaa63a08f93",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:a720248e73640187",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:980b946f50ff8027",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:9bfe5aa59d778813",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e2039a75889fe59f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:595d4a9703dcf7ba",
+        "group": "topic"
+      }
+    ],
+    "chars": 5884
+  },
+  {
+    "audit_doc_id": "D057",
+    "doc_id": "810113dd1c718a99523a7aaa7b69749825dc59da7a9b17aff5a914d7cd1d5b72",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:57450d48a0e576b5",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:34b0cd8456e016cc",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:ba6f62ac74110262",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1bdd1cab97a58fad",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7e95828b0ea4938e",
+        "group": "topic"
+      }
+    ],
+    "chars": 2060
+  },
+  {
+    "audit_doc_id": "D058",
+    "doc_id": "f71be9113e2bcc74a1a7a4e83b51dd5c3908d621808cd1f28f58bc35dcaa39bf",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:23c03304aa2e85fb",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:47cadff7de1a82e6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8578a333c4e30485",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:89b2976c6670d44d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7c91d3eb7e6bddc2",
+        "group": "topic"
+      }
+    ],
+    "chars": 2927
+  },
+  {
+    "audit_doc_id": "D059",
+    "doc_id": "92e9ce861f27d62bd22d2bf64f2e85e71c9fbe1bf7483bb45b592a0e10c2c5c9",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:353d5bc80b146e75",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a91f07d01eaa6ad7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d1400b65936a14f8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:fa367dd34e0648cd",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:166d1635b0f77bb2",
+        "group": "topic"
+      }
+    ],
+    "chars": 1892
+  },
+  {
+    "audit_doc_id": "D060",
+    "doc_id": "c48b76fdcfbea01169befd5262313ec26efa88cdb55177a389a88ebc92252ace",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:94cb36ab8f500928",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a5077def7548186e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:62c0b33a2f2c3c33",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1d20ba9126e8c274",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d5d264008111afdb",
+        "group": "topic"
+      }
+    ],
+    "chars": 5395
+  },
+  {
+    "audit_doc_id": "D061",
+    "doc_id": "73e4e49d830035509a2335667b83669b55edcf83bedd91a3bc16b155d8624c79",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:ef12a0fa1d452a77",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a4b69d625182051e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e33721db80733b43",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2a393a8add242b71",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2251499ea6d379a5",
+        "group": "topic"
+      }
+    ],
+    "chars": 6298
+  },
+  {
+    "audit_doc_id": "D062",
+    "doc_id": "34c424d414a110bfe6996b0a44c3bc900ebdc6ade2f2feda4a13068613722f6b",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:45db276ac27f917f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:33827de7c141c41e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d74b88216e6913df",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a4e13347d92a4417",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:825e02f055fa4c1f",
+        "group": "topic"
+      }
+    ],
+    "chars": 11688
+  },
+  {
+    "audit_doc_id": "D063",
+    "doc_id": "873457af1db97f65960fc08fb5ae7db74aa135e9bbb82e5dda21934592e210c3",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:942509d3e0ca6678",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:56ee36cdd8899c34",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a4652c4eb216b638",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6f7fe3901e43fb21",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1b8c26cd5cddbd89",
+        "group": "topic"
+      }
+    ],
+    "chars": 4265
+  },
+  {
+    "audit_doc_id": "D064",
+    "doc_id": "3541215033f5514cf14b9cbc3ed531d813b14b99f124ba44f3416192f2d12f71",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:44958737e69adcb1",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:52d1e11634e0fdbc",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7f57f7e4082f3c2a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e75f8e24427d86f6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b4725ded2dac0f1f",
+        "group": "topic"
+      }
+    ],
+    "chars": 2189
+  },
+  {
+    "audit_doc_id": "D065",
+    "doc_id": "e0df7661882ddd84b72cc72c13b96a69443a2a02a6a863d98b84ae88858a435f",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:96044b19fb7fb31c",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:38b9da6cf8df0155",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8fee75c7e22e745b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:bc46b03b9747b4ed",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:79d9d54667b94786",
+        "group": "topic"
+      }
+    ],
+    "chars": 5112
+  },
+  {
+    "audit_doc_id": "D066",
+    "doc_id": "d6448eca8348578f53c43a45f31ef1c89ca653279bfad084f31f949ae3f97e19",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:8a8c5bcbf6f255ef",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a182850757fafc9b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:044f75faecb6e22e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e98d5226c63b8d51",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:79195fd602956435",
+        "group": "topic"
+      }
+    ],
+    "chars": 1681
+  },
+  {
+    "audit_doc_id": "D067",
+    "doc_id": "3d69bf7bb6be5db03e34986ea3b97de0b78e4070c2edf5986fd07c0d96b38909",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:ad8a1e3965b0d047",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2d87315a410a6651",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:5931f0110adee570",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e0e3037e5937b993",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8d41ee1bd4b2b354",
+        "group": "topic"
+      }
+    ],
+    "chars": 2936
+  },
+  {
+    "audit_doc_id": "D068",
+    "doc_id": "ff4dcfb473502fa237d3096930f127156aad446b0f5ff3bed75e28680f035373",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:0009054728812036",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:86163d622b1fe54f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:9ae6a713cb2b7a29",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:5824e0400cf05de6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b93ceea65c002cba",
+        "group": "topic"
+      }
+    ],
+    "chars": 1555
+  },
+  {
+    "audit_doc_id": "D069",
+    "doc_id": "14bc2d3a97610d28812d15ee03ee1016b39d37c5e007ce953ea4a763b89a602e",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:f61f9726b39e9940",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7b78149f41b9b27a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c7a8c420026531b2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:605b55cdce262e7c",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4cbb0b39ed539de2",
+        "group": "topic"
+      }
+    ],
+    "chars": 2417
+  },
+  {
+    "audit_doc_id": "D070",
+    "doc_id": "4126fc9ebe3b640ea25793791f81d125f17bd5d4a8574ea56deb9d9acf74235b",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:a4b35ce3c1bc60ff",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1a3b33d2e409de0f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4034bcaf8dcd09d6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:dca98880d3382ca3",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e1a6dc6b5b460cb6",
+        "group": "topic"
+      }
+    ],
+    "chars": 11161
+  },
+  {
+    "audit_doc_id": "D071",
+    "doc_id": "58af5fd160362318359a5785cf09e1a0a766d3af573164527eef44ea08c09593",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:1f5ed7709056dfd9",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:34bd6abe776fbc61",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:68180fabcaf2fa55",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2a936cb1fc7adf03",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:f3a817bdd72d42a3",
+        "group": "topic"
+      }
+    ],
+    "chars": 4111
+  },
+  {
+    "audit_doc_id": "D072",
+    "doc_id": "ddd2bc704b73be1506ac17e1862a5cec02a7248825cdb78bcfeafeb109de876a",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:99277083e55fe564",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7c6b7886ac6eacfa",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:66f6e517d431a306",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c0aee299896dd376",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7c8af8f3e65f6945",
+        "group": "topic"
+      }
+    ],
+    "chars": 1789
+  },
+  {
+    "audit_doc_id": "D073",
+    "doc_id": "5e79af47b15f39f29eb4e35a41a9041c197dba302dc9472f68b9c86b0e3b91bd",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:ace73ab90f32cba5",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:0799a072b4e74ce2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b3bcaffbedf2aa9a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c301c713b625dc13",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:f61cd46933b0ac2e",
+        "group": "topic"
+      }
+    ],
+    "chars": 987
+  },
+  {
+    "audit_doc_id": "D074",
+    "doc_id": "2bdeb301030d38a659821ea3bcda5a4798688ef83b07d719a75d9546c48bf3bd",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:a1360d6c5812b6b7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2daae6f4a5b852c9",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:96794d276ecfd6df",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:9f06c11944e0bbde",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:035f2ce16fc53c1b",
+        "group": "topic"
+      }
+    ],
+    "chars": 1851
+  },
+  {
+    "audit_doc_id": "D075",
+    "doc_id": "30b66b85df9e6f417acf9dc28ca133a89ec8bb52016f18b228fecde606f4522c",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:0a7cd9eb6fc907c8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b60b9ae7b0d684a6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6911d2b634bdba7a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:bf8034b6f3db66b5",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b64a84476186fe11",
+        "group": "topic"
+      }
+    ],
+    "chars": 2848
+  },
+  {
+    "audit_doc_id": "D076",
+    "doc_id": "6733c19efa6643f24e80de6945a1ec4dbc5fe59ef8056030d65c2f3f089219a6",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:3115c14c23396cb9",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6dfacc7fbc2fbd5d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:9487bd7ac603669e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:795ea65df32f187a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:0e7b5dd786526254",
+        "group": "topic"
+      }
+    ],
+    "chars": 2870
+  },
+  {
+    "audit_doc_id": "D077",
+    "doc_id": "40b5065d40d22bcf77817388ee8ff1ca1419893246da464a2a143622331e58a0",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:9ba89cf1d8d99bf8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:ce0d6cc85e4fd255",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d6e24a3bbae184a1",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4b559e7dd3f67ffa",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:37f5c7cfa976e98a",
+        "group": "topic"
+      }
+    ],
+    "chars": 2619
+  },
+  {
+    "audit_doc_id": "D078",
+    "doc_id": "f725fffcbdfb7e8cd6ea83132612a26d95165521d0c76cbd4cc5d674e8c5b75b",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:bf89c76cbd2abd25",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b373496e59dcc8da",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1ad36913e9040ff8",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1b263059c306933b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a78b15a73406ff87",
+        "group": "topic"
+      }
+    ],
+    "chars": 5340
+  },
+  {
+    "audit_doc_id": "D079",
+    "doc_id": "821df4853fe8c7d4b8571c4cce00f13ff718285130cd25dc65453e747936bdd6",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:b085ba797d915320",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:94ec267d948bc00f",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:57975ca1b2c64110",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:286428af6c118513",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:dfa1844618ed5e53",
+        "group": "topic"
+      }
+    ],
+    "chars": 2538
+  },
+  {
+    "audit_doc_id": "D080",
+    "doc_id": "7926227f16bfa50451df98f1abfcdc983480b690c5323df766744e8c95e50286",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:6eb8a21a1c5d52d7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4632a561eb860307",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:fb31506db3acb1a7",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:4c0007f7b7d99cdb",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a317bccae3cdad53",
+        "group": "topic"
+      }
+    ],
+    "chars": 2267
+  },
+  {
+    "audit_doc_id": "D081",
+    "doc_id": "46dcf43d6afe134aa0e9bde5b77d66a7f70ba7ad75dc8a08d88caf180ca5ab1c",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:9eb1a977963dafbf",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3b06f53093549ee0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e07e0411e3e93780",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2596da5dc00984c1",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:f502c44a852dcfb8",
+        "group": "topic"
+      }
+    ],
+    "chars": 2195
+  },
+  {
+    "audit_doc_id": "D082",
+    "doc_id": "107384aa786132607c3de169d6793d99faf5fb8c7cd5bbaf9d4f9dc8eb77272a",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:9d8405698e438238",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:5ab8e76887370b86",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:72080299603a7db9",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:00cee011f45e540c",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:427a983e0b44e947",
+        "group": "topic"
+      }
+    ],
+    "chars": 931
+  },
+  {
+    "audit_doc_id": "D083",
+    "doc_id": "5c5f33374a99433a2fe8e6539c017a14cb1954792a038ba5e348d87131b4ffed",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:ecf15a01135e2344",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:ef4b54dc96fd97de",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d52d6867b972082b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:50e81cd8bb843498",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2658359d1b4508f0",
+        "group": "topic"
+      }
+    ],
+    "chars": 1685
+  },
+  {
+    "audit_doc_id": "D084",
+    "doc_id": "54ae7030ffb1051160c76a6d885e66e8c14b6f95f1a6d2f4ac8d7f1b088ac1c3",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:607049dad6b609af",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b9628fc500806ce0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b94febe59a876588",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:e7165f8239640554",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3c37e6483310ffd7",
+        "group": "topic"
+      }
+    ],
+    "chars": 5424
+  },
+  {
+    "audit_doc_id": "D085",
+    "doc_id": "ac1a2a320d8434d9b5180f2861661ff78dd42a92a775b76b293019c607eccec3",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:cd8637ef99d43657",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2490a73a64391e86",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8d22c1dc54ffb349",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:085ca87d9df5cbc4",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:672208abecbe8e05",
+        "group": "topic"
+      }
+    ],
+    "chars": 691
+  },
+  {
+    "audit_doc_id": "D086",
+    "doc_id": "229700abc0bced7e5e909885242b84e23007f11befc6ca77e472fcc00cafe6b5",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:e6922fa77dae829e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c20be823b9ba1dda",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6855d9a34e478cc6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8d3acff2a112b3c2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c87634063742a409",
+        "group": "topic"
+      }
+    ],
+    "chars": 4504
+  },
+  {
+    "audit_doc_id": "D087",
+    "doc_id": "06eef90256a72235f3c530b6daac8cc400ba8883973250591385f5e9deda7773",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:b2b5b9d723bd2b71",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:cf5c0c212640ee30",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d027ee7c77df1b8a",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:2a629b89a5b88031",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b3b40257d0e6cc2c",
+        "group": "topic"
+      }
+    ],
+    "chars": 2146
+  },
+  {
+    "audit_doc_id": "D088",
+    "doc_id": "6603885dc2c2b92df3a308d637b1afbe76a7d703d261e9780847954b416b8092",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:585c186ad498e54e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:08443c289410d90e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:149ed975ccdbad1b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:df36164b9d685a6d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:cb31e8fc66df43ef",
+        "group": "topic"
+      }
+    ],
+    "chars": 2821
+  },
+  {
+    "audit_doc_id": "D089",
+    "doc_id": "be953607b43a07e777e21b25a400bb77bdf8f2f7d85ef948069ce453a5361205",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:fa454a596f97109e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:443533cd2ef9815c",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:140c3f17f7a3b25d",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3a2f8d8b546f5842",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:d98bc7b88d69b7df",
+        "group": "topic"
+      }
+    ],
+    "chars": 1247
+  },
+  {
+    "audit_doc_id": "D090",
+    "doc_id": "f90f65f669f44478a78537284d4e0bfc0d04dcb4d5568ce9a9182f1e5c998fef",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:fc96229f52471bf0",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:8fb8fb718991f4a4",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:40f266a62896a46b",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:a8ed9638534e1d7e",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:6d81dc5d526187e9",
+        "group": "topic"
+      }
+    ],
+    "chars": 12267
+  },
+  {
+    "audit_doc_id": "D091",
+    "doc_id": "7ba4957449d14f350f9221babe46629b12f2a30271d263ae8e72e972bddb9044",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:669ec239e5ff75ed",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b527f7bb9beedbe5",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:b9e97d01668de2d4",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:c32f76c9856bf2f6",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:12b6b5bbc2deea9c",
+        "group": "topic"
+      }
+    ],
+    "chars": 4026
+  },
+  {
+    "audit_doc_id": "D092",
+    "doc_id": "90c97361d357a43dc01247f831ebd3cac959df5dc1d67f855b365b5d40e514c2",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:10e2307e1b3608cf",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:fbcef19fa38d923c",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:63871bfefdeaa6b2",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:1a8772c722ab0aa9",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:7f4fdb1e97299332",
+        "group": "topic"
+      }
+    ],
+    "chars": 1180
+  },
+  {
+    "audit_doc_id": "D093",
+    "doc_id": "89653d283cb610853cca63801676f96c2ea84791f286c4cc68c0abed936c9085",
+    "groups": [
+      "topic"
+    ],
+    "tasks": [
+      {
+        "uid": "topic:8398629dee7d9fd4",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:ba8a5d1965cdf4c1",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:5a741fd1214f0e91",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:3270e662d408363c",
+        "group": "topic"
+      },
+      {
+        "uid": "topic:55b1ad1991f0fa88",
+        "group": "topic"
+      }
+    ],
+    "chars": 6456
+  }
+]

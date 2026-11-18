@@ -1,0 +1,10 @@
+﻿phase,split,trailing_90d_mae,llm_signals_mae,llm_relative_to_trailing_pct,lowest_mae_method,minimum_mae,interpretation
+new_or_upgrade,validation,0.06646825491319444,0.11263162898683274,-69.45176179805877,trailing_90d,0.06646825491319444,Descriptive comparison; no post-test method selection or tuning.
+new_or_upgrade,historical_test,0.18701870274760332,0.2266867798731617,-21.210754081153908,trailing_90d,0.18701870274760332,Descriptive comparison; no post-test method selection or tuning.
+new_or_upgrade,latest_period_diagnostic,0.1433106584739229,0.19545824796678657,-36.38779561001915,trailing_90d,0.1433106584739229,Descriptive comparison; no post-test method selection or tuning.
+preparation,validation,0.023478836946593914,0.02880664115309684,-22.691942614626974,trailing_90d,0.023478836946593914,Descriptive comparison; no post-test method selection or tuning.
+preparation,historical_test,0.0484834207120855,0.04857286623830154,-0.1844868305543061,poisson_news,0.04760544939161974,Descriptive comparison; no post-test method selection or tuning.
+preparation,latest_period_diagnostic,0.044671202769841274,0.05100634311370359,-14.181709806433373,trailing_90d,0.044671202769841274,Descriptive comparison; no post-test method selection or tuning.
+relief,validation,0.035548942750330687,0.043304126003645256,-21.815510260828862,trailing_90d,0.035548942750330687,Descriptive comparison; no post-test method selection or tuning.
+relief,historical_test,0.088794594658573,0.3079845757683886,-246.85059034576392,training_mean,0.08513999659269647,Descriptive comparison; no post-test method selection or tuning.
+relief,latest_period_diagnostic,0.10907029569818594,0.10510930142893583,3.6315976260033036,training_mean,0.08053346165095719,Descriptive comparison; no post-test method selection or tuning.

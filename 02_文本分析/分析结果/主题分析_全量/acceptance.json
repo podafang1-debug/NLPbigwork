@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "experiments_checked": {
+    "tfidf_document": {
+      "units": 1233,
+      "articles": 1233
+    },
+    "semantic_document": {
+      "units": 1233,
+      "articles": 1233
+    },
+    "semantic_segments": {
+      "units": 5126,
+      "articles": 1233
+    },
+    "semantic_evidence": {
+      "units": 2099,
+      "articles": 1233
+    },
+    "semantic_bertopic": {
+      "units": 1233,
+      "articles": 1233
+    }
+  },
+  "boundary": "Integrity checks only, not semantic accuracy or human review."
+}

@@ -1,0 +1,25 @@
+{
+  "completed": true,
+  "completed_at": "2026-11-14T20:31:59.278604+08:00",
+  "data_version": "f29011f3260abc5c",
+  "input_counts": {
+    "articles": 12243,
+    "actions": 10849,
+    "events": 743,
+    "features": 14784,
+    "changed_actions": 8047,
+    "modified_existing_actions": 56,
+    "added_actions": 7991,
+    "supplement_actions": 7988,
+    "strict_positive_events": 214
+  },
+  "count_comparisons": 45,
+  "ranking_folds": 3,
+  "regression_tests_passed": 78,
+  "http_passed": true,
+  "browser_passed": true,
+  "count_feature_sha256": "6a9d1d3381d6b5bd460b8b43ee4ab1aed85e632ef50169870509235b5040e506",
+  "ranking_feature_sha256": "6a9d1d3381d6b5bd460b8b43ee4ab1aed85e632ef50169870509235b5040e506",
+  "report": "E:\\学习内容\\自然语言处理\\NLPbigwork\\03_预测与展示\\运行结果\\f29011f3260abc5c\\第三步运行结果.md",
+  "persistent_server_required": false
+}

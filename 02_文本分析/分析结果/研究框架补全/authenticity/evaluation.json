@@ -1,0 +1,110 @@
+{
+  "metrics": [
+    {
+      "split": "validation",
+      "method": "kw_hits_at_least1",
+      "n_train": 710,
+      "n_test": 281,
+      "fit_cutoff": "2023-01-02",
+      "train_available_date_max": "2022-12-30",
+      "machine_reference_precision": 0.7434782608695653,
+      "machine_reference_recall": 0.9395604395604396,
+      "machine_reference_f1": 0.8300970873786407
+    },
+    {
+      "split": "validation",
+      "method": "kw_hits_at_least3",
+      "n_train": 710,
+      "n_test": 281,
+      "fit_cutoff": "2023-01-02",
+      "train_available_date_max": "2022-12-30",
+      "machine_reference_precision": 0.9014084507042254,
+      "machine_reference_recall": 0.3516483516483517,
+      "machine_reference_f1": 0.5059288537549407
+    },
+    {
+      "split": "validation",
+      "method": "tfidf_logistic",
+      "n_train": 710,
+      "n_test": 281,
+      "fit_cutoff": "2023-01-02",
+      "train_available_date_max": "2022-12-30",
+      "machine_reference_precision": 0.8875739644970414,
+      "machine_reference_recall": 0.8241758241758241,
+      "machine_reference_f1": 0.8547008547008547
+    },
+    {
+      "split": "historical_test",
+      "method": "kw_hits_at_least1",
+      "n_train": 991,
+      "n_test": 545,
+      "fit_cutoff": "2024-01-02",
+      "train_available_date_max": "2023-12-30",
+      "machine_reference_precision": 0.7746781115879828,
+      "machine_reference_recall": 0.955026455026455,
+      "machine_reference_f1": 0.8554502369668247
+    },
+    {
+      "split": "historical_test",
+      "method": "kw_hits_at_least3",
+      "n_train": 991,
+      "n_test": 545,
+      "fit_cutoff": "2024-01-02",
+      "train_available_date_max": "2023-12-30",
+      "machine_reference_precision": 0.8802083333333334,
+      "machine_reference_recall": 0.4470899470899471,
+      "machine_reference_f1": 0.5929824561403508
+    },
+    {
+      "split": "historical_test",
+      "method": "tfidf_logistic",
+      "n_train": 991,
+      "n_test": 545,
+      "fit_cutoff": "2024-01-02",
+      "train_available_date_max": "2023-12-30",
+      "machine_reference_precision": 0.8970588235294118,
+      "machine_reference_recall": 0.8068783068783069,
+      "machine_reference_f1": 0.8495821727019499
+    },
+    {
+      "split": "latest_period_diagnostic",
+      "method": "kw_hits_at_least1",
+      "n_train": 1536,
+      "n_test": 180,
+      "fit_cutoff": "2026-01-05",
+      "train_available_date_max": "2025-12-30",
+      "machine_reference_precision": 0.7888198757763976,
+      "machine_reference_recall": 0.9621212121212122,
+      "machine_reference_f1": 0.8668941979522184
+    },
+    {
+      "split": "latest_period_diagnostic",
+      "method": "kw_hits_at_least3",
+      "n_train": 1536,
+      "n_test": 180,
+      "fit_cutoff": "2026-01-05",
+      "train_available_date_max": "2025-12-30",
+      "machine_reference_precision": 0.9322033898305084,
+      "machine_reference_recall": 0.4166666666666667,
+      "machine_reference_f1": 0.5759162303664922
+    },
+    {
+      "split": "latest_period_diagnostic",
+      "method": "tfidf_logistic",
+      "n_train": 1536,
+      "n_test": 180,
+      "fit_cutoff": "2026-01-05",
+      "train_available_date_max": "2025-12-30",
+      "machine_reference_precision": 0.9137931034482759,
+      "machine_reference_recall": 0.803030303030303,
+      "machine_reference_f1": 0.8548387096774194
+    }
+  ],
+  "machine_label_counts": {
+    "true": 1238,
+    "false": 562
+  },
+  "human_gold_accuracy": null,
+  "reference": "Any retained government economic action, including historical and out-of-core actions.",
+  "boundary": "Temporal agreement with existing machine action annotations. Does not measure factual accuracy or core7 policy occurrence."
+}

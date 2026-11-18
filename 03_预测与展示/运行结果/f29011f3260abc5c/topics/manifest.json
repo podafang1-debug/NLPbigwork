@@ -1,0 +1,21 @@
+{
+  "data_version": "f29011f3260abc5c",
+  "content_articles": 11852,
+  "topic_coordinates_reused": true,
+  "action_links_refreshed_from_current_evidence": true,
+  "reason": "Source text and model parameters unchanged; source-span action links, action-attribution and time tables recomputed.",
+  "source_assignments_sha256": {
+    "tfidf_document": "bd589bad1b5aed703be202fc85b405d6b17fec1b952c327f1bc6deea6aedc232",
+    "semantic_document": "41afccf1c228af6707b8b552499a382b3bb6606fe52febd18cb67c19ed87e660",
+    "semantic_segments": "d246d4033340cc86033d1009d6521c5fd50bc81d39a5ffd6136215415c94e056",
+    "semantic_evidence": "d7f5b341fc34d846b15b76799df8b54abe5166677e858ad31e600d0ebc6dee85",
+    "semantic_bertopic": "b8ade31452f1bef0a7a9b1fa9069b32a57bc9e494db744ef7d051102f37cfd75"
+  },
+  "reviewed_display_assessments": {
+    "partial": 91,
+    "supported": 169,
+    "unsupported": 29,
+    "unassigned": 11
+  },
+  "unreviewed_documents_not_assumed_correct": true
+}

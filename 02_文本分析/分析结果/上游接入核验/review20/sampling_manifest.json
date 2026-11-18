@@ -1,0 +1,30 @@
+{
+  "seed": 20261108,
+  "population": 12372,
+  "unit": "canonical URL with at least one full upstream version",
+  "sample_ids": [
+    "6a8250189380696e",
+    "e0261dc928be516a",
+    "e08d720adb49bd66",
+    "b5b5d4a9448fc694",
+    "73d2960d4ff179eb",
+    "e508b0185b6ab9ff",
+    "131009d85c3321c9",
+    "c66f00f6df670894",
+    "23ea08738bf89310",
+    "453d5629c4ff7709",
+    "1ede002365520f03",
+    "156a8549170d938d",
+    "272b687b381cb0be",
+    "44d074228b221e2a",
+    "4ac43c0c4d54fb38",
+    "8db5b02842c12e48",
+    "9a0a7f95f53712a8",
+    "b0e774d52c85cc3d",
+    "47146de1e578969e",
+    "b8df1d014763a024"
+  ],
+  "population_sha256": "3dd0dc14a654cc66be5be3f664194959b19adc5fd857e9bd497be4715ceef501",
+  "human_reviewed": 0,
+  "not_policy_accuracy_estimate": true
+}

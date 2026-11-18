@@ -1,0 +1,530 @@
+[
+  {
+    "topic": 0,
+    "label": "canada / trump / said",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "canada",
+      "trump",
+      "said",
+      "canadian",
+      "tariffs",
+      "president",
+      "trade",
+      "new",
+      "year",
+      "american",
+      "fentanyl",
+      "products",
+      "states",
+      "mexico",
+      "united"
+    ],
+    "n_units": 1038,
+    "n_articles": 404,
+    "representatives": [
+      {
+        "unit_id": "cf0684c48fc076cdae5fdab9",
+        "doc_id": "806fa03ef83534b2d8708cd90692ac44815cd66bdf85da2dd285d630f07b0262",
+        "start": 0,
+        "end": 1080,
+        "text": "The Trump administration is expected to impose tariffs on a group of countries known as the \"dirty 15\" on April 2.\nPresident Donald Trump has called April 2 \"Liberation Day,\" when the White House will impose what he calls reciprocal tariffs on countries that charge the United States import duties.\nTrump has already put tariffs on Canada, Mexico and China, including a 25 percent tariff on Canadian imports and a 10 percent tariff on Canadian energy imports.\nHe sees tariffs as a way of protecting the domestic economy from unfair global competition and a bargaining chip for better terms for the U.S. He has said they will remain in place until Mexico and Canada clamp down on fentanyl smuggling and illegal immigration across the borders.\nHowever, concerns about a trade war are unsettling markets and creating fears of a recession in the U.S. Canada has implemented its own retaliatory tariffs in response. Some Canadian customers are boycotting American products.\nTreasury Secretary Scott Bessent has called the 15 percent of nations that have trade imbalances with the U.S. ",
+        "action_ids": [
+          "act_6894e3351abb622314d7",
+          "act_6e8eb92564e4e795d086",
+          "act_e074d904e6e87872772e",
+          "act_e859b8f230c647a27af0",
+          "act_eaaf4cab36aea4934a5a",
+          "act_f955279c471e234c92ce"
+        ]
+      },
+      {
+        "unit_id": "8034249d57ac701bc5e40ea7",
+        "doc_id": "7d0f38953ebb04f7f1956cc7049bff6ee6d0d60683ae46c0539921ca66d72b14",
+        "start": 4262,
+        "end": 5443,
+        "text": "Lilly added that, because a big chunk of their business is Canadian, they risk \"no reputational penalty in the US\" for deciding to move their production.\nThe decision to pull American liquor off the shelves by some premiers was \"a heat of the moment\" response, she said, that in this case brought an accidental positive - bringing more production to Canada.\n\"I don't think it was envisioned that (the boycott) would be in place as long as it has been,\" Lilly said.\nBut whether the boycott will help Canada at the negotiating table is unclear.\nUS commerce secretary Howard Lutnick called it \"outrageous\", \"insulting\" and \"disrespectful\".\nLilly also cautioned that the decision to return US alcohol back on the shelves ultimately rests with the provinces, not the Carney government, making it an unpredictable bargaining chip.\nCanada's federal government has retaliated against US liquor in the past during Trump's first term, when former Prime Minister Justin Trudeau imposed tariffs on Kentucky bourbon as a way to put pressure on Republican states after Trump slapped levies on Canadian steel.\nThose tariffs were lifted less than a year later after both countries reached a deal.\n",
+        "action_ids": [
+          "act_30bc2dc7770d3345c1a8",
+          "act_476b252cbe026a287021"
+        ]
+      },
+      {
+        "unit_id": "50a26f12d254f7cdffb6fc53",
+        "doc_id": "30b66b85df9e6f417acf9dc28ca133a89ec8bb52016f18b228fecde606f4522c",
+        "start": 2261,
+        "end": 2848,
+        "text": "Chapple believes much of the dip in travel is an extension of Canadians boycotting American goods. It has been more than a full year since President Donald Trump imposed a raft of global tariffs, including a 25% tax on most Canadian imports. The levies, as well as Trump's assertions that Canada should be a 51st state, have correlated with Canadians souring on their southern neighbors. A Politico poll of 2,000 Canadian adults conducted in February found 58% believed the U.S. was not a reliable ally. Nearly 80% said Trump has made the relationship between Canada and the U.S. weaker.",
+        "action_ids": [
+          "act_52af7f389fb8847d11aa"
+        ]
+      },
+      {
+        "unit_id": "e47e228b4ae318da68a72589",
+        "doc_id": "a47ecac76024afc55694530b6d63133738ac54b15427591344a4d93cd4c16eba",
+        "start": 3309,
+        "end": 3974,
+        "text": "The Canadian dollar earlier soared after slumping to its lowest in more than two decades. The news also gave US stock index futures a lift after a day of losses on Wall Street, and sent oil prices lower.\nTrump suggested on Sunday the 27-nation European Union would be his next target, but did not say when.\nEU leaders at an informal summit in Brussels on Monday said Europe would be prepared to fight back if the US imposes tariffs, but also called for reason and negotiation. The US is the EU's largest trade and investment partner.\nTrump acknowledged over the weekend that his tariffs could cause some short-term pain for US consumers.\nAustralian Associated Press",
+        "action_ids": []
+      },
+      {
+        "unit_id": "0396ff2d3ba607db349d0d8f",
+        "doc_id": "14c1e26d338363e312f445d4a571ecb86d9490e589bd5f74b0be08549881908b",
+        "start": 2268,
+        "end": 2727,
+        "text": "In the Canadian providence of British Columbia, an outright ban was already placed on all alcohol imports from Republican dominant states, placing a direct consequence of a potential trade war in Southcentral Kentucky’s backyard.\nPresident Trump acknowledged that there could be some pain for Americans in a post on the social media platform Truth Social but claimed it would all be worth the price that must be paid.\nCopyright 2025 WBKO. All rights reserved.",
+        "action_ids": [
+          "act_b7f9894a5394c69b23e6"
+        ]
+      },
+      {
+        "unit_id": "cb9ee29e0a582745ce2fb1c7",
+        "doc_id": "2b8941c0deebd72231aa2eed8aeea70e4d3fd4425ea987b3319c42e8df987314",
+        "start": 2216,
+        "end": 3375,
+        "text": "Experts say most American drinkers are unlikely to notice right away because distributors stockpiled Canadian liquor before Trump's deadline\nTrump brushed off the concerns hours before the ban took effect by insisting the Canadians 'call us all the time' and would offer to scrap all their tariffs within weeks. Canada's Prime Minister Mark Carney has not issued a statement relenting to Trump's demands.\nThe trade war started back in March last year after some Canadian provinces began stripping American wine and spirits from store shelves in retaliation for Trump's threatened tariffs, sending US spirits exports to Canada plunging 70 percent.\nTrump responded to the ban on September 8 amid growing trade tensions with Canada by signing five proclamations that banned Canadian alcohol, dairy products and motorcycles on September 29.\nThe ban occurred on the same day Canada's retaliatory tariffs on $27.6 billion worth of American goods took effect.\nThe White House accused Canada of discriminating against American commerce and turned to a Depression-era trade law to justify the ban, which replaces the 50 percent tariffs already slapped on those goods.\n",
+        "action_ids": [
+          "act_3a9b60bbc25d0476818e",
+          "act_74ddf1b9b0562f1f95fa",
+          "act_a9b88b3e53f471569a0a"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 1,
+    "label": "china / hong / kong",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "hong",
+      "kong",
+      "hong kong",
+      "chinese",
+      "xinjiang",
+      "sanctions",
+      "rights",
+      "human",
+      "said",
+      "human rights",
+      "officials",
+      "beijing",
+      "government",
+      "law"
+    ],
+    "n_units": 772,
+    "n_articles": 322,
+    "representatives": [
+      {
+        "unit_id": "e1f2465384fa304b0c205352",
+        "doc_id": "aec9f54ee3b2119bce94fddc677992ff49b795b996aa64ddd84e344b3e41b3e4",
+        "start": 2163,
+        "end": 3224,
+        "text": "China took the action after the UK, the United States, the European Union and Canada imposed parallel sanctions on senior Chinese officials accused of the mass internment of Uighurs in Xinjiang.\nTim Loughton, a Conservative politician targeted by the sanctions, welcomed the decision to bar the ambassador from the event.\nHe said China could not think \"they can shut down free speech by parliamentarians in a democracy\".\nAt the time the sanctions were imposed, the UK condemned the move as an attempt by China to stifle criticism.\nOfficials in London and Beijing have been trading angry words over a range of issues, including China's reforms in former British colony Hong Kong and China's trade policy.\nActivists and UN rights experts say at least a million Muslims have been detained in camps in Xinjiang.\nThe activists and some foreign politicians accuse China of using torture, forced labour and sterilisations.\nChina's government has repeatedly denied all accusations of abuse and says its camps offer vocational training and are needed to fight extremism.",
+        "action_ids": [
+          "act_ecb1495763f2fc1eca8a"
+        ]
+      },
+      {
+        "unit_id": "79fc57b4455ce2630e75b967",
+        "doc_id": "e358ce033a897d95640a9403f151d5597b48713b0e8980061b20a33c36b53f93",
+        "start": 0,
+        "end": 694,
+        "text": "The United States imposed a series of sanctions on China in 2020 over human rights concerns. The US imposed visa restrictions and sanctions on Chinese officials and businesses, citing repression of Uygurs and other ethnic minorities in Xinjiang and Beijing's militarisation of its claims in the South China Sea. The US also sanctioned Hong Kong and mainland Chinese officials deemed responsible for undermining Hong Kong's autonomy and freedoms. Beijing responded by banning a slew of US officials from entering China or doing business in China. US President Joe Biden's administration has signalled that human rights concerns will be a priority, and it could impose further sanctions on China.",
+        "action_ids": [
+          "act_0cdbaa877bc58943b4aa",
+          "act_a346ec617bd83c9f0c05",
+          "act_d11c13762ee5fafa8daf",
+          "act_f12e3894b79a648ea8b6",
+          "act_f1472f05d49679cc66e9"
+        ]
+      },
+      {
+        "unit_id": "ee4f6bb94d70cc94f9b4a09b",
+        "doc_id": "eb7d4bbe7884a4e7e6759a4e718da9767a03bace718dc25ec5611f7a1b0dea91",
+        "start": 0,
+        "end": 890,
+        "text": "China on Wednesday urged the U.S. to immediately stop smearing China, revoke the illegal unilateral sanctions against Chinese companies, stop interfering in China's internal affairs under the guise of human rights and harming China's interests and development, after the U.S. added additional three Chinese companies to a list that bars imports from firms allegedly associated with the so-called forced labor in China's Xinjiang region.\nThe U.S. has once again concocted false narratives about Xinjiang and imposed illegal sanctions on Chinese companies under the pretext of human rights, which China firmly opposes and strongly condemns, Lin Jian, a Chinese Foreign Ministry spokesperson, told a regular press conference on Wednesday.\nLin said the development of Xinjiang is there for all to see. The central government's governance policy in Xinjiang is deeply supported by local people. ",
+        "action_ids": []
+      },
+      {
+        "unit_id": "b04dcd1e63a6f681e7e8532d",
+        "doc_id": "73644d46cbe1bfac58390e3722344ba033bcd6dbef7f4ed36e90e1eaeea901e7",
+        "start": 0,
+        "end": 1054,
+        "text": "The United States has unveiled a raft of new sanctions and visa bans on senior officials and entities in eight countries, including a Chinese firm specialising in facial recognition technology and a giant cartoon studio in North Korea.\nSupported in part by Britain and Canada, Friday's sanctions took aim at officials accused of abetting the crackdown on anti-coup protestors in Myanmar, the oppression of Muslim Uighurs in China's Xinjiang Uighur Autonomous Region and political violence in Bangladesh under the guise of a war on drugs.\n\"Our actions today, particularly those in partnership with the United Kingdom and Canada, send a message that democracies around the world will act against those who abuse the power of the state to inflict suffering and repression,\" the US Treasury Department said.\n\"The mass detention of Uighurs is part of an effort by (Chinese) authorities to use detentions and data-driven surveillance to create a police state in the Xinjiang region,\" the Treasury added while stressing the reasons for sanctions towards China.\n",
+        "action_ids": [
+          "act_6ff91ef6d3c98e37a7d8"
+        ]
+      },
+      {
+        "unit_id": "2ce0edbb473cea715927e32f",
+        "doc_id": "82f2bc68645a3b2f7a81d2952915fcdacb32c91d284c1f844f81f7c15db311a5",
+        "start": 0,
+        "end": 973,
+        "text": "The United States on Friday imposed sanctions on a powerful Chinese company in the Xinjiang province and two officials for what it said were human rights abuses against Uighurs and other ethnic minorities.\nThe move, the latest blow to U.S.-China relations, came a week after U.S. President Donald Trump closed the Chinese consulate in Houston, prompting Beijing to shutter the U.S. consulate in Chengdu.\nThe U.S. Treasury Department said in a statement it blacklisted the Xinjiang Production and Construction Corps, also known as XPCC, along with Sun Jinlong, former party secretary of the XPCC, and Peng Jiarui, deputy party secretary and commander of the XPCC, over accusations they are connected to serious human rights abuse against ethnic minorities in Xinjiang.\n\"The Chinese Communist Party's human rights abuses in Xinjiang, China against Uyghurs and other Muslim minorities rank as the stain of the century,\" U.S. Secretary of State Mike Pompeo said in a statement.",
+        "action_ids": [
+          "act_68cbe23f1224374a26a9",
+          "act_9f4e701140e75a1615a5",
+          "act_f296da32076d23ba7757"
+        ]
+      },
+      {
+        "unit_id": "21fd9ef42d4e0796f79b3bde",
+        "doc_id": "0377bcfd340887a207f0fa2d3aa980b3e559cbfec5d12c9c533cad94d921e6e6",
+        "start": 0,
+        "end": 1162,
+        "text": "The United States, the United Kingdom, the European Union, and Canada have engaged in political manipulation to destabilise China, a spokesperson for the regional government of China's Xinjiang region said.\nDeputy head of the Publicity Department of the Xinjiang Regional Committee of the Communist Party of China, Xu Guixiang, slammed the policy of the US and its allies on Monday, as well as the sanctions announced by the Western nations over the alleged human rights abuses in Xinjiang. Xu Guixiang rejected accusations of “genocide” in the region.\n\"They have lost their minds and their conscience, they are enthusiastic about political manipulation and the abuse of sanctions, to a level that is hysterical,\" said Xu at a press briefing on Xinjiang-related issues held by China's Foreign Ministry.\nThe US, European Union, UK, and Canada announced sanctions on several Chinese officials on 22 March over the situation in Xinjiang. The sanctions followed allegations of human rights violations against the region’s Uyghur Muslims, with purported abuses ranging from forced labour to mass detention in internment camps, and restrictions on religious freedoms.\n",
+        "action_ids": [
+          "act_c8eeff317c43e097d04a"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "label": "china / chinese / taiwan",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "chinese",
+      "taiwan",
+      "beijing",
+      "said",
+      "military",
+      "south",
+      "trade",
+      "united",
+      "states",
+      "president",
+      "united states",
+      "economic",
+      "japan",
+      "countries"
+    ],
+    "n_units": 1219,
+    "n_articles": 405,
+    "representatives": [
+      {
+        "unit_id": "ff07df3a28e1f51524220085",
+        "doc_id": "e5563ef532183aff67f499395cf9184db06f19744bf757bdcc833e08b82473ad",
+        "start": 853,
+        "end": 1785,
+        "text": "It has therefore opened fire on almost all fronts against China, including human rights issues in the Xinjiang Uygur autonomous region and Hong Kong Special Administrative Region, trade and tariff war against Beijing, tech and financial war with Chinese entities, media and students war due to the so-called \"Chinese agents\", and challenging China's sovereignty rights in South China Sea, not to mention raising tensions across the Taiwan Straits.\nRecently, US Secretary of State Mike Pompeo made his \"iron curtain\" speech, labeling China as an \"abnormal country\"－and claiming its root cause lies with the top echelon of the Communist Party of China. Most strikingly, he has openly called for a change in Chinese leadership.\nThe US seems intent on triggering a new \"Cold War\", this time with China. Which is against the momentum of international relations, building trust and engagement to attain common development and prosperity.\n",
+        "action_ids": [
+          "act_cef83b68d74d1aca23a5",
+          "act_e31b5d3573d283653e0c"
+        ]
+      },
+      {
+        "unit_id": "75957d2ad6896b08bad898ac",
+        "doc_id": "ee2ff097142854e30d1dde7575ca14d4c63c288cf7eb0bc137c2e4ae466ed47d",
+        "start": 1073,
+        "end": 1502,
+        "text": "Beijing is seen in the West as Russia's staunchest ally, offering support on the international stage while remaining ostensibly neutral.\nThe US has imposed sanctions on a number of Chinese companies for supplying Russia with technology for manufacturing arms.\nLin called on the \"relevant parties\" to stop deflecting the blame and fuelling the flames and to take concrete actions to promote the political settlement of the crisis.",
+        "action_ids": [
+          "act_1e59dba50ccd6a8101b4"
+        ]
+      },
+      {
+        "unit_id": "6c42b4c95209b2ba9701b3ce",
+        "doc_id": "2aa79a465016253920d5e7009a591bb70d847e2ac87e8cac1b6df8984a559796",
+        "start": 1144,
+        "end": 2187,
+        "text": "The sanctions imposed on Tuesday come as the latest fallout of the controversial trip by Pelosi, who is third in the line of succession to the US presidency, to Chinese Taipei.\nChina has long opposed US interference in the self-ruled island as well as regular visits to the territory by US officials despite Washington's formal recognition of the “one-China” policy.\nUnder the internationally-recognized “one-China” policy, nearly all countries recognize Beijing’s sovereignty over Taiwan, including the United States.\nHowever, in violation of its own stated policy and in an attempt to irritate Beijing, Washington continues to court the secessionist government in Taipei, supporting its anti-China stance and supplying it with massive caches of armament.\nIn response to Pelosi's visit, China held unprecedented military drills around the island and suspended some lines of dialogue with Washington.\nBeijing has previously hit Taiwan Premier Su Tseng-chang, Foreign Minister Joseph Wu and parliament Speaker You Si-kun with punitive measures.",
+        "action_ids": [
+          "act_d8a4b1f794be767aa197"
+        ]
+      },
+      {
+        "unit_id": "2231339f2cdb22ca8d3ddc34",
+        "doc_id": "89653d283cb610853cca63801676f96c2ea84791f286c4cc68c0abed936c9085",
+        "start": 2990,
+        "end": 4112,
+        "text": "During a five-and-a-half hour meeting with Chinese Foreign Minister Wang Yi on Friday, Blinken raised concerns, including the importance of maintaining peace and stability in the Taiwan Strait, Chinese activities in the disputed South China Sea, and the need to avoid further escalation in the Middle East and on the Korean Peninsula, according to a U.S. readout.\nChina accuses the United States of inappropriately trying to contain its economic and military power. Following his meeting with Blinken, Wang said China-U.S. ties are “beginning to stabilize” but asserted that negative factors are “increasing and building,” warning that the relationship faces “all kinds of disruptions.”\n“Should China and the United States keep to the right direction of moving forward with stability or return to a downward spiral?” Wang asked. “This is a major question before our two countries.”\nBig challenges\nAnalysts say any U.S. decision to impose sanctions over China’s provision of dual-use equipment to Russia would face significant challenges.\nIf the Biden administration were to cut off major Chinese banks’ access to the U.S. ",
+        "action_ids": []
+      },
+      {
+        "unit_id": "d201b3eae528b48a81b358b9",
+        "doc_id": "6877bee1e47a861ddc88ba3579b7212c6284ee8af227754810482c4bdb6bc218",
+        "start": 3481,
+        "end": 4618,
+        "text": "China, which eschews hegemony, now has a big boat, and that boat is portrayed as a threat to the US. The US hegemon prides itself on being exceptional, indispensable, and craving full-spectrum dominance. Yet fear of the China threat caused former US president Barack Obama to exclude China from negotiations on the Trans-Pacific Partnership, which was to comprise the largest free-trade region in history and include forty percent of world trade. Obama’s successor Donald Trump scuttled that deal, but he enacted various sanctions and tariffs against China. Fast forward to Joe Biden and the anti-China rhetoric continues unabated. Biden’s disdain for free trade is revealed by the continuation of sanctions against China, depicting it as a security threat, and never producing any credible evidence to support his assertion. In particular, Biden has sought to squeeze China out from access to chip technology and from the purchase of lithography machines to produce the chips. It has sought to cajole or coerce myriad countries such as Japan, South Korea, Netherlands, and the Chinese province of Taiwan to join in the denial of trade. ",
+        "action_ids": [
+          "act_68268cc82f29f10b23c8"
+        ]
+      },
+      {
+        "unit_id": "cd237a7049edde56225c28c2",
+        "doc_id": "49366510ca7218f125105c5c0c12901a5dd0d231a1e4508cf876c6c21f078ecf",
+        "start": 2092,
+        "end": 3240,
+        "text": "At the G7 Summit in Cornwall, Britain, in late June, 2021, Biden announced the \"Build Back Better World Initiative\" to counter the China-proposed Belt and Road Initiative, with the EU-US Summit that followed establishing the Trade and Technology Council to check China's trade and technological development by aligning the two economies' supply chains of semiconductor chips and other leading technologies with countries \"sharing the same values\".\nAnd recently, US Commerce Secretary Gina Raimondo toured Southeast Asia to strengthen the Indo-Pacific economic framework, in order to contain China.\nGlobal trade has been increasingly hijacked by the Western powers' political and ideological motives. The US Senate passed an act to ban imports from China's Xinjiang Uygur autonomous region on its fabricated rumor pretext that China uses \"forced labor\" in the region to produce goods.\nUS actions have worsened relations\nThese developments that have worsened China-US ties reveal two distinguishing features of the Biden administration's China trade policy. The US' trade policy is guided by its stated core values of \"democracy\" and \"human rights\". ",
+        "action_ids": [
+          "act_3a4b9a7087ebede9dee2"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "label": "sanctions / iran / russia",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "sanctions",
+      "iran",
+      "russia",
+      "oil",
+      "said",
+      "russian",
+      "iranian",
+      "united",
+      "treasury",
+      "states",
+      "imposed",
+      "united states",
+      "ukraine",
+      "war",
+      "department"
+    ],
+    "n_units": 1017,
+    "n_articles": 410,
+    "representatives": [
+      {
+        "unit_id": "53369fad8c937a8d867c5ba0",
+        "doc_id": "ccb48c54fc11cbffbfc5097157d0138681da74d4a34053a1d67612ab825517a5",
+        "start": 0,
+        "end": 1063,
+        "text": "Up to ₹50 lakhs | Starts at 9.99%\nThe United States imposed sanctions on roughly 100 individuals, entities, and vessels, including a Chinese independent refinery and terminal that facilitated Iran's oil and petrochemical trade, the administration of President Donald Trump announced on Thursday.\nThe Treasury Department targeted the Shandong Jincheng Petrochemical Group, described as an independent teapot refinery in Shandong Province that has purchased millions of barrels of Iranian oil since 2023.\nAlso sanctioned was the China-based Rizhao Shihua Crude Oil Terminal, which operates at Lanshan Port. Treasury said the terminal has accepted more than a dozen vessels from Iran’s so-called shadow fleet, which evade sanctions. These tankers included Kongm, Big Mag, and Voy, which transported several million barrels of Iranian oil to Rizhao.\nThe U.S. maintains that Iran’s oil networks finance Tehran’s nuclear and missile programs and support militant proxies across the Middle East, while Iran asserts its nuclear programme is solely for peaceful purposes.\n",
+        "action_ids": [
+          "act_30018edd8fc13c5dbdb3",
+          "act_562888ddff519b9bfd0f",
+          "act_f91217f88586ab4c77c2"
+        ]
+      },
+      {
+        "unit_id": "93024acd942b98f39fe372b1",
+        "doc_id": "f90ef134f9b8f70c26117c5fcab84374d654bf208bdfaaa17bfacf0f35d2f0a9",
+        "start": 4456,
+        "end": 5655,
+        "text": "The United States also imposed sanctions on entities based in China, Turkey, the United Arab Emirates, Kazakhstan and Liechtenstein over the evasion of Western sanctions on Russia and backfilling.\nThe action comes as Washington has increasingly sought to crack down on Russia's circumvention of its measures.\nThe move also targeted a network through which Russia, in cooperation with Iran, has acquired and produced drones.\nThe Biden administration also imposed new trade restrictions on 93 entities from Russia, China, Turkey, the United Arab Emirates and elsewhere for supporting Russia's war effort in Ukraine.\nNavalny's death\nThe State Department on Friday also targeted three Russian Federal Penitentiary Service officials it accused of being connected to Navalny's death, including its deputy director who it said reportedly instructed prison staff to exert harsher treatment on Navalny.\nNavalny, 47, fell unconscious and died suddenly last week at the penal colony above the Arctic Circle, the prison service said.\nBiden, who has directly blamed Putin for Navalny's death, met the opposition leader's widow and daughter in California on Thursday and called him \"a man of incredible courage.\"\n",
+        "action_ids": [
+          "act_28344675c7d9fff7ef44",
+          "act_8f56a303dc9ee1eca0eb",
+          "act_af7d0e13bdf7a1230011",
+          "act_fd4f31e4f346bbb3a100"
+        ]
+      },
+      {
+        "unit_id": "db88005d410f4c5b23e2bd06",
+        "doc_id": "33f4de9f34da5aa29104efa127f719c9999ea1046d675276435ba71760e4fc9f",
+        "start": 0,
+        "end": 855,
+        "text": "US Secretary of State Mike Pompeo announced that Washington would impose sanctions on 13 entities in Russia, China, Iraq, and Turkey, for \"supporting Iran's missile programme\".\nPompeo, a Trump appointee, further added that sanctions against individuals and entities in those countries were \"consistent with our efforts to use all available measures\" to slow the development and eventual deployment of Iranian missiles.\nIn particular, five Chinese and Turkish entities and individuals were included in the sanctions list.\nThe decision was made in accordance with the Iran, North Korea, and Syria Non-Proliferation Act, which provides for sanctions for \"the transfer of equipment or technology having the potential to make a material contribution to the development of weapons of mass destruction or cruise or ballistic missile systems\" to those countries.\n",
+        "action_ids": [
+          "act_f57135086ed1eb6f9c12"
+        ]
+      },
+      {
+        "unit_id": "b7bb72c0b4c1623def5ef015",
+        "doc_id": "4558adf0bc5eee388c015482336a30a58309454a2495d3ce3af463536f639d2c",
+        "start": 2165,
+        "end": 2753,
+        "text": "The new sanctions were announced the same day that Iran confirmed that the next round of talks with the U.S. on Tehran's nuclear program will be held in Rome.\nResponding to the sanctions announcement, Liu Pengyu, a spokesperson for China's embassy in Washington, said the use of the sanctions \"undermines international trade order and rules, disrupts normal economic and trade exchanges, and infringes upon the legitimate rights and interests of Chinese companies and individuals.\"\nA spokesperson for Iran's U.N. mission did not immediately respond to a message seeking comment Wednesday.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "69954a96828132c079f4b3e6",
+        "doc_id": "d296d2238350ff12b0b73b989c919d9b1e54f14effdf930766f3d69c48da1d71",
+        "start": 3491,
+        "end": 4440,
+        "text": "This is the fifth round of sanctions by the US since the October 7 terrorist attack. Today's action targets Hamas-affiliated financial exchange networks in Gaza, their owners, and associates,\" US State Department spokesperson Mathew Miller posted on X.\nAccording to the State Department, the US action targets networks of Hamas-affiliated financial exchanges in Gaza, their owners, and associates.\nIn another major development, the US also designated Iraqi airline Fly Baghdad and its CEO for allegedly supporting the Islamic Revolutionary Guard Corps-Qods Force (IRGC-QF) and \"Iran-aligned militia groups\" in Iraq, Syria, and Lebanon.\n\"We are designating an Iraqi airline, its CEO, three individuals, and a business that support Kata'ib Hizballah. We are committed to exposing and taking actions against those who abuse their economies and engage in illegal activities to support groups destabilizing the region,\" Miller said in a subsequent post.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "ce08ed18c45a6563a86cdcfc",
+        "doc_id": "13e4222cc9471152bb8f1257c2d84b2374e6b57704d39e1133c230377778f730",
+        "start": 0,
+        "end": 1135,
+        "text": "It is the first time Japan has imposed sanctions on China-based companies in connection with the war in Ukraine, the Japanese Foreign Ministry said.\nAmong the companies targeted are Hong Kong-based Asia Pacific Links Ltd, which has supplied chips for Russian drones, and China-based Yilufa Electronics Limited.\nThe new sanctions also target companies in India, Kazakhstan and Uzbekistan.\nThe sanctions prohibit Japanese companies from exporting to the targeted companies.\nUS officials have said that China is supporting Russia's war efforts in Ukraine by providing drone and missile technology for Moscow's largest military buildup since Soviet times.\nCiting diplomats, Reuters also reports that the European Union (EU) on Thursday agreed on a 14th package of sanctions against Russia over its war in Ukraine, including the first restrictions on Russian gas, which ban the re-export of Russian liquefied natural gas (LNG) into EU waters but do not ban imports.\nHowever, experts believe that the impact of the sanctions will be minimal as Russian LNG transhipments through EU ports to Asia account for only around 10% of total exports.\n",
+        "action_ids": [
+          "act_42c466d6da571a945b14",
+          "act_f837246f95a704c97b1f"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "label": "australia / australian / china",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "australia",
+      "australian",
+      "china",
+      "trade",
+      "said",
+      "chinese",
+      "minister",
+      "government",
+      "wine",
+      "beijing",
+      "barley",
+      "coal",
+      "mr",
+      "albanese",
+      "beef"
+    ],
+    "n_units": 511,
+    "n_articles": 157,
+    "representatives": [
+      {
+        "unit_id": "52613f6a2e8f1e7a3b82b0cb",
+        "doc_id": "b769449faf343213ceab4bf2d974309133b87111700591cd17c2b0486ef386b2",
+        "start": 4399,
+        "end": 5528,
+        "text": "Australia was the first nation to call for an independent inquiry into the coronavirus pandemic, angering China, and prompting trade threats from China's Ambassador to Australia Cheng Jingye (pictured)\nOne third of Australia's exports - including iron ore, gas, coal and food - go to China, bringing in around $135billion per year.\nBeijing has a track record of using putting pressure on exporters during political disagreements.\nIt includes encouraging a boycott of South Korean cars after the country deployed a US missile shield in 2017 and a ban on Norwegian salmon after Chinese rebel Liu Xiaobo won the Nobel Peace Prize in Oslo that same year.\nAustralia and China have had a free trade agreement since 2015 but some exporters have still run into difficulties as relations have soured.\nIn 2018 Beijing imposed new customs regulations on Australian wine resulting in shipments being held up in Shanghai.\nAnd last year - after Canberra stripped Chinese businessman Xiangmo Huang of his visa - major ports prolonged clearing times for Australian coal to at least 40 days, claiming the delay was due to 'normal' safety checks.\n",
+        "action_ids": [
+          "act_00b596a679d35c7a177a",
+          "act_85bf1585df9661b129c6"
+        ]
+      },
+      {
+        "unit_id": "104f74de106adb17cf441360",
+        "doc_id": "e4471470237e631a38b5a25a7be73c6e58d51a885e99b3111ee9554f8611e7e5",
+        "start": 2180,
+        "end": 3233,
+        "text": "The trade barriers were widely regarded as punishment for the previous Australian government passing laws that ban covert foreign interference in domestic politics, for barring Chinese-owned telecommunications giant Huawei from rolling out Australia’s 5G network due to security concerns and for calling for an independent investigation of the Covid-19 pandemic.\nChina was also angered by Australia’s deepening security ties with the United States, notably the AUKUS agreement that also includes Britain and will provide Australia with submarines powered by U.S. nuclear technology.\nMost of the tariffs have since been lifted as the relationship thawed. Relations have steadily improved after the change in the Australian government, with Albanese visiting Beijing last November.\nIn April, Australia suspended a complaint to the WTO in a bid to reopen the Chinese market to Australian barley, which was one of the products targeted by the tariffs, in what was widely seen as an attempt by the new Australian government to repair relations with Beijing.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "07a212e5c8488aaf6862c621",
+        "doc_id": "91dbcf19d221a09475eb8aa6c272e9de74252e39c948396e6c517fa3b40f015e",
+        "start": 3483,
+        "end": 4669,
+        "text": "Until recently, China-Australia relations were tentatively positive. In 2012, the then Labour prime minister Julia Gillard launched a White Paper, ‘Australia in the Asian Century’, which sought to balance its historically close relationship with the US since the Pacific war with a similarly close relationship with China. The balancing act was continued by her conservative successor Tony Abbott who gave Xi the rare honour of addressing both houses of parliament. ‘We have every reason to go beyond a commercial partnership to become strategic partners who have a shared vision,’ Xi declared. Australian perceptions changed when China’s increasingly aggressive strategy to control the South China Sea became clear. Canberra’s call for an international independent investigation into the origins of the Covid pandemic infuriated the Chinese Communist party. Subsequent cyber-attacks on parliament and Australian Chinese language media have been traced to China. In response to increased political hostility to China, the CCP imposed sanctions on a range of Australian exports, including coal, barley, beef, wine, cotton, lobsters and timber. About $20 billion of exports are affected. ",
+        "action_ids": [
+          "act_a37fac778227f9d935b7"
+        ]
+      },
+      {
+        "unit_id": "9c9fe753f0dc2f8f803b1b6f",
+        "doc_id": "2ee1f43629b27f49f5718a790c8b2ffc8420ea110690326a6a9d2f7d02924266",
+        "start": 1117,
+        "end": 2227,
+        "text": "China imposed multiple trade sanctions on Australia during a diplomatic deep freeze, including on goods such as barley, coal, and wine.\nSenator Wong and Mr Wang's meeting was the first time face-to-face talks have been held between the two countries' foreign ministers since 2019.\nChinese state newspaper The Global Times said after the meeting that while Australia had shown intentions to ease ties with China, there were still \"minefields\" in the bilateral relationship.\nMr Albanese said there was no reason for the trade sanctions to be in place, given a free-trade agreement between Australia and China was already set up,\n\"(The sanctions) are also hurting China, Australian produce like meat and wine and seafood is the best in the world, and what they should be doing is welcoming that trade, rather than having these ongoing sanctions against it,\" he said.\n\"China needs to acknowledge that there's no justification for this, and remove it.\"\nFollowing the talks with China, the prime minister indicated there would be a slow change to the relationship, with the ministerial meetings just a step forward.\n",
+        "action_ids": [
+          "act_70beceb6dc480e52bc23"
+        ]
+      },
+      {
+        "unit_id": "04a06e83edfe01eb886956e7",
+        "doc_id": "e34374e7813925e0c8c4e099b4c419cfc59d608a9884865091cd63677e925bad",
+        "start": 19736,
+        "end": 20731,
+        "text": "China's foreign ministry said that some Australian politicians and think tanks had for some time been \"spreading rumors to discredit China and severely poisoning the atmosphere of bilateral relations.\"\nAustralia has pushed back against Chinese diplomats who object to public criticism of Beijing. Chinese envoys have been told by their Australian counterparts that domestic political debate and the media are beyond the control of the government in a democratic political system.\n'AN AWAKENING'\nWhen China threatened economic retaliation over Australia's call for a coronavirus investigation in April, the phones started ringing in Trade Minister Simon Birmingham's office as industry heads called to express concern. But publicly, Australian business leaders stayed largely quiet.\nIron ore miners have also been largely restrained, as they continued to ship Australia's most valuable resource, extracted from the red, dry dirt of the Western Australian Pilbara region, to Chinese steel makers. ",
+        "action_ids": []
+      },
+      {
+        "unit_id": "7497bc6b5ffdf27cb0ba4a5e",
+        "doc_id": "7ecde7416d1a33ea1404836d21fbc2029bfaef38bc6a33cabc4d64d9544c3ce0",
+        "start": 3352,
+        "end": 4549,
+        "text": "Australia’s thriving economic relations with China faced a roadblock in 2018 when Canberra banned the Chinese telecom giant Huawei from its 5G network on concerns of national security and fears of spying. An angry Beijing decided to impose an unofficial trade blockade by imposing heavy tariffs on Australian products in 2020 that included Australian wine, iron, and other goods. China asked its citizens to boycott Australian goods. Later, Australia added salt to the wound by calling for an independent inquiry into the origin of the Covid-19 pandemic. Beijing was deeply offended by the action.\nConsidering the huge economic stakes involved, Australia and China are trying to work out their differences on trade tariffs and other issues, with Australian Prime Minister Penny Wong visiting China last December.\nBut at its heart, even the new Labor government of Albanese remains wary of China. The fact that Australia is a member of Quad and AUKUS clearly proves that unlike in the past, Albanese has shifted the party’s stand on China and has aligned it more with that of the Conservative Party’s views.\nIn this new power equation in the Indo-Pacific, India is seen as a perfect foil to China. ",
+        "action_ids": [
+          "act_4ef7123a3d88ca5ee58c",
+          "act_e4bf89b330db940856aa"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "label": "ai / china / nvidia",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "ai",
+      "china",
+      "nvidia",
+      "chips",
+      "chinese",
+      "huawei",
+      "chip",
+      "technology",
+      "companies",
+      "company",
+      "said",
+      "export",
+      "tech",
+      "advanced",
+      "restrictions"
+    ],
+    "n_units": 569,
+    "n_articles": 201,
+    "representatives": [
+      {
+        "unit_id": "0eddfde3d903c4f8ced7f9b6",
+        "doc_id": "d4b6d1ff0c257c932ad2cb9e4fd445ba0d2127bea1b4565778ad0a9d504648ce",
+        "start": 2115,
+        "end": 3292,
+        "text": "On its part, China placed strict limits on exports of rare earths, a critical input for a wide range of advanced technologies, mimicking U.S. export rules on AI chips.\nIn April 2025, Nvidia said that the Trump administration blocked the sale of some of its AI chips to China without licenses and would require them for future sales. Then in August, the administration granted export licenses for certain Nvidia and AMD chips to China in exchange for 15% of the revenues. \nUS export controls made Nvidia develop a lower-capability chip for the Chinese markets called the H20. However, Chinese regulators have reportedly told domestic tech companies not to buy Nvidia chips that were designed to meet U.S. export requirements. Also, sales have stalled amid reports of security scrutiny in both countries, despite Nvidia CEO Jensen Huangâs lobbying in Washington, D.C. and a trip to China earlier this year.\nNvidia CEO called China out of picture for the company\nFor now, Huang told Citadel, all of Nvidiaâs financial forecasts assume China will remain out of the picture. âIf anything happens in China, which I hope it will, itâll be a bonus,â he said. âBut itâs a large market. ",
+        "action_ids": [
+          "act_534cbf7e957967dcf8a5",
+          "act_9c100244fcaf4aebce36",
+          "act_d3b82f31f0be373307a7"
+        ]
+      },
+      {
+        "unit_id": "bae641da5c041d1813861524",
+        "doc_id": "7123d2a0c158628e3587ad9cc36973910b71aaa9456daef03bcb009efe2f6475",
+        "start": 2358,
+        "end": 3404,
+        "text": "Taiwan has gained supremacy in the chip industry with years of experience.\nA chip war between China and USA began and both are trying to rout each other’s economy. The Chinese project in the Wuhan Hongxin Semiconductor Manufacturing Co. (HSMC) had lost billions in chip productivity. In China, the companies such as Huawei, TenCent, and SMIC drive technological development; while in the USA the state led companies and firms such as NVidia, and google are producing chips. The USA aspires to tackle Chinese technological growth by pressurizing ASML, the Dutch maker of EUV lithography machines used for advanced AI chips, to halt exports to Chinese firms. An agreement between the USA and ASML was signed that it will supply a smaller number of machines to China.\nASML breached its 2023 agreement with the USA and exported a significant number of EUV machines to China, and since then, US pressurized the company and CEO of ASML and banned it. Later, the company offered to provide insights into China’s AI development in exchange for leniency. ",
+        "action_ids": [
+          "act_25a745d5584019378e0b",
+          "act_90ae2d854468edf1d8b7"
+        ]
+      },
+      {
+        "unit_id": "aa7ebf1f40e4e3fe14353c0f",
+        "doc_id": "c206096a04ec9f8e99c21cc8adcbae49fe4d8a3153d998034544ce0abf5d3795",
+        "start": 1121,
+        "end": 2186,
+        "text": "In response, the United States said the WTO was \"not the appropriate forum\" to settle national security concerns, the BBC reported.\n\"U.S. national security interests require that we act decisively to deny access to advanced technologies,\" U.S. Assistant Secretary of Commerce for Export Administration Thea Kendler said.\nThe export controls — which are among the strictest Washington has imposed — aim to slow China's ability to produce high-end semiconductors that have uses in commercial and military technology. Advanced chips are used in artificial intelligence, supercomputers and weapons.\nThe U.S. began restricting sales of American technology to Chinese companies such as Semiconductor Manufacturing International Corp. in 2020. In December 2021 the United States sanctioned nine Chinese technology companies over their ties to the surveillance of ethnic minorities such as Uyghurs.\nIn late August of this year, the Biden administration restricted technology companies like Nvidia and Advanced Micro Devices from selling graphics processing units to China.\n",
+        "action_ids": [
+          "act_1bae4a465f751202c048",
+          "act_3867d61f0fe55d5257ee",
+          "act_3c1cd84b057795bd6a26"
+        ]
+      },
+      {
+        "unit_id": "ef1c29eda52addff15ad45aa",
+        "doc_id": "16cd49a6283cbc265ddeb9c5a103061241a18a368ee1b3a591697d2da8ee2673",
+        "start": 1171,
+        "end": 2293,
+        "text": "Chinese firms were previously observed accessing Nvidia’s A100 and H100 chips via cloud computing services such as AWS.\nHuawei’s latest smartphone, powered by a seven-nanometer chip from Semiconductor Manufacturing International Corp (SMIC), represents a major advancement, triggering calls for stricter controls.\n“We must continue in our efforts to deny Huawei, and similar firms, the ability to access US technology,\" wrote Moolenaar and Krishnamoorthi.\nSign up to the TechRadar Pro newsletter to get all the top news, opinion, features and guidance your business needs to succeed!\nConcerns have also been raised about delayed processes, which have allowed Chinese companies to stockpile advanced equipment.\nOn the other side, companies are worried export sanctions might significantly impact business. ASML says that China accounts for around one-fifth of its revenue (via Bloomberg).\nMoreover, Chinese Foreign Ministry spokeswoman Mao Ning described the US as “overstretching the concept of national security, setting barriers and undermining normal cooperation between the two countries” at a Beijing press briefing.\n",
+        "action_ids": [
+          "act_818ca7c90bd9f209be87"
+        ]
+      },
+      {
+        "unit_id": "31d9ac4f2ce81f7b2b20c418",
+        "doc_id": "c5e3d6047d39a47b60c7a66d4cd7f3d92b24d126d58b2350e47c87d85b27ad74",
+        "start": 1199,
+        "end": 2255,
+        "text": "The Commerce Department did not immediately respond to a request for comment.\nTrump’s action on Monday marks a dramatic reversal from his first term, when he drew international attention by cracking down on Chinese access to US technology, citing claims that Beijing steals American intellectual property and harnesses commercially obtained technology to bolster its military, which Beijing denies.\nBut the administration, led by White House AI czar David Sacks, now argues that shipping advanced AI chips to China discourages Chinese competitors like Huawei from redoubling efforts to catch up with Nvidia and AMD’s most advanced chip designs.\nIf, in five years, AI chips made by sanctioned Chinese telecom equipment giant Huawei were everywhere, “that means we lost … We can’t let that happen,” Sacks said at an event in January.\nBut many in Washington disagree. Stewart Baker, a former Homeland Security and National Security Agency official, said the notion that the US can keep China dependent on US chips by letting it have the H200 is “a delusion”.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "9cd2122b99464f59bfc6587e",
+        "doc_id": "676763764312ad047f760fccfe9dc0cb79654d2cef31ee88d73bcef24afa2528",
+        "start": 1086,
+        "end": 2280,
+        "text": "Xiaomeng Lu, China practice lead at technology consultancy Access Partnership who previously worked at Information Technology Industry Council (ITI), told Newsweek the U.S. restrictions could \"shoot American companies in the foot.\"\n\"Restricted by the regulatory change, American chip companies will lose significant... sales to their Korean, Taiwanese, Chinese and Japanese competitors.\n\"With this rising revenue stream, foreign chipset companies will be able to shore up investment, research and development in the next generation semiconductor technologies and potentially leap ahead of their American industry peers.\"\nAs Wired reported in March, before the official announcement, the rising fear is China and other rivals will start developing more alternatives to U.S. technologies.\nFor now, it's unclear how severe China's retaliation will be, but its state media quickly touted the idea that some U.S. companies could be put on an \"unreliable entity list,\" naming some potential candidates as being Qualcomm, Cisco and Apple.\nThe Global Times, a tabloid newspaper known to act as a mouthpiece for the Chinese government, previously warned the U.S. move could kickstart a \"tech cold war.\"\n",
+        "action_ids": [
+          "act_5b2423e2bcdd464283cf"
+        ]
+      }
+    ]
+  }
+]

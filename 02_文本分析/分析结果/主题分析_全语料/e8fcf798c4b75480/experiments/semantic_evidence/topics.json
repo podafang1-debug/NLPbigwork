@@ -1,0 +1,551 @@
+[
+  {
+    "topic": 0,
+    "label": "tariffs / trump / canada",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "tariffs",
+      "trump",
+      "canada",
+      "canadian",
+      "trade",
+      "tariff",
+      "said",
+      "president",
+      "goods",
+      "imports",
+      "products",
+      "american",
+      "mexico",
+      "25",
+      "china"
+    ],
+    "n_units": 1016,
+    "n_articles": 619,
+    "representatives": [
+      {
+        "unit_id": "043e2eca2dc1363ebb31d4d8",
+        "doc_id": "27c02bf41a555796f5eeb86e39413648294995ef6b2c8bf3f74d3c716f9e1983",
+        "start": 2854,
+        "end": 3784,
+        "text": "m to resolve the ongoing trade dispute with Canada with respect to alcohol.\nEconomists and businesses in Canada have also warned that the bans will add uncertainty to the future of country's trade relationship with the US, its largest trade partner.\nIn addition to these latest import bans, the US has imposed 50% tariffs on a range of Canadian goods, including dairy, alcohol, steel and aluminium products, as well as 25% tariffs on Canadian-built cars.\nCanada in return has placed retaliatory tariffs ranging from 15% to 50% on more than 700 US products, as well as a 25% levy on certain steel and aluminium products. Most Canadian provinces have also stopped selling US liquor.\nTariffs - taxes paid on imported goods - are central to Trump's economic agenda, who argues that they raise government revenue and encourage consumers to buy American-made goods.\nEconomists, however, argue that they have raised prices of everyday go",
+        "action_ids": [
+          "act_4ed270e160f88a9b4afb",
+          "act_caba450758472aae6d62",
+          "act_db24caba664b5c75b5c0"
+        ]
+      },
+      {
+        "unit_id": "f1e414feadf45a73b28e49f6",
+        "doc_id": "1c7335b5d4eae5f19a9c3915b8f2f65d66002347b4b70e86bb665e256b41d971",
+        "start": 0,
+        "end": 1069,
+        "text": "There's no more room for Mexico and Canada to avoid the 25 percent tariffs to be imposed on their products coming into the U.S., according to U.S. President Donald Trump.\nThe chief executive announced this development on March 3, ahead of the tariffs that took effect the following day. Originally set early last month, the tariffs were pushed back following last-minute efforts by Canadian Prime Minister Justin Trudeau and Mexican President Claudia Sheinbaum to address American concerns over border security and drug trafficking.\n\"No room left for Mexico or Canada, no,\" Trump remarked during a press briefing that day. \"The tariffs, you know, they're all set. They go into effect tomorrow.\"\nTrump emphasized that the tariffs are part of his broader strategy to repatriate manufacturing jobs to the United States. They also mark a significant escalation in trade tensions with two of Washington's closest neighbors. The tariffs will target a range of goods – including avocados, beer and vehicles from Mexico, as well as crude oil, lumber and car parts from Canada.\n",
+        "action_ids": [
+          "act_3a1023d5efa182e6e39a",
+          "act_dbf9ce70720b56d6dac8"
+        ]
+      },
+      {
+        "unit_id": "092c2e6b0bd6caab05ca89a5",
+        "doc_id": "e8877979f0dc6a0f2c8d481ab798593ea0a9d2082430b04dc49bb8576717ab6c",
+        "start": 0,
+        "end": 1189,
+        "text": "President Donald Trump threatened to double tariffs on Canadian cars on Monday, the latest sign that the United States and Canada are barreling toward a deeper trade war after last-ditch efforts to strike a deal collapsed Friday.\nThe failed efforts resulted in President Donald Trump enacting 50% tariffs on roughly $20 billion worth of Canadian goods early Saturday morning. Canada is preparing to retaliate with “dollar-for-dollar” tariffs starting September 8, Prime Minister Mark Carney announced over the weekend.\nAnd on Monday, Trump escalated matters further, threatening to double duties charged on Canadian cars and car parts to 50% come January 1.\n“Canada has been ripping off the United States of America for years,” Trump said in a Truth Social post. “Not sustainable, and NOT ANYMORE!”\nIn his post, Trump also threatened to increase steel duties to 50% on January 1, however, that’s the current tariff rate for those products.\nTo avoid the Canadian duties, American businesses have a few options: stop importing the impacted goods altogether until they run through their inventory, pay the exorbitant tariff or switch suppliers.\nHowever, Canada may have been selected in the f",
+        "action_ids": [
+          "act_b6c8e75544e53998a10e",
+          "act_c6abea5d872fe0fb1081",
+          "act_cf258cde5628a1c422ee",
+          "act_de11c90da72ee24e192b"
+        ]
+      },
+      {
+        "unit_id": "49e1ad113e44160c3a4748b1",
+        "doc_id": "e76134c66bc5228a4a90fa620c4b530ed6e5598a4f0dbb9f67c7ae0a7325fafb",
+        "start": 0,
+        "end": 444,
+        "text": "US President \nDonald Trump\n’s sweeping tariffs—initially targeting Canada, Mexico, and China before expanding to all steel and aluminum imports—are triggering an international consumer backlash. Across Europe and Canada, boycott campaigns against US products are gaining momentum, with businesses and consumers rejecting American goods in response to what they see as unfair trade policies and Trump’s increasingly combative rhetoric toward all",
+        "action_ids": [
+          "act_43cfaaf4a2205922d26a"
+        ]
+      },
+      {
+        "unit_id": "713cb4001b8e9a496b30a3c8",
+        "doc_id": "6624ed0fc070ad00618a4da17a09e08d43975e599433115ba51c71d8276726b6",
+        "start": 1086,
+        "end": 2157,
+        "text": "tional news\n“I think what’s going to happen is over the next three or four weeks, they’re going to come to us and they’re gonna say, ‘We’re gonna get rid of all the tariffs,'” Trump told reporters in the Oval Office.\n“We’re going to win everything.”\nIn the hours after negotiations broke down in August, the United States hit an array of Canadian goods with 50 per cent tariffs. Ottawa responded with its own tariffs a few weeks later.\nTrump responded by signing an order directing some federal agencies to remove Canadian goods from procurement lists, and another to impose Tuesday’s import bans.\nThe president also signed an executive order to change the name of Lake Ontario to Lake America.\nCanada is also being hit with 10 per cent tariffs, which the Trump administration claims are connected to forced labour in supply chains. Those duties do not apply to goods that comply with the Canada-U.S.-Mexico Agreement on trade, known as CUSMA.\nAnd Canadian industries like steel, aluminum, automobiles and cabinetry are being slammed by Trump’s separate sectoral tariffs.",
+        "action_ids": [
+          "act_1f1d3ab9e8cd4cab4be8",
+          "act_632a214b713b5b6acc4e",
+          "act_7421ac8f6a44d2d17e1d",
+          "act_8cdc0eb0362d98e6d335",
+          "act_dc4cf6d639dbe5fda07f"
+        ]
+      },
+      {
+        "unit_id": "8110c36b30349d8d84e94eb6",
+        "doc_id": "ae2b4c1b379c4996a4d022982f6cd0bd6808e5b29b0a2f2075c95b53f1d81bd3",
+        "start": 944,
+        "end": 1569,
+        "text": "ntries increased.\nCanadians started boycotting United States travel and American goods in response to President Donald Trump's tariff policy and expressed desire to make the neighbor to the north the 51st state, Business Insider previously reported.\nOn August 1, Trump raised tariffs on Canada to 35% for goods that don't fall under the United States-Mexico-Canada Agreement. Trump said Canada had failed to secure its border and crack down on drug trafficking.\nCanadian Prime Minister Mark Carney has said most goods fall under the USMCA. On Friday, he said 85% of Canada's trade with the United States was \"tariff-free.\" Ho",
+        "action_ids": [
+          "act_75ed9279f2de56eca49a"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 1,
+    "label": "russia / sanctions / russian",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "russia",
+      "sanctions",
+      "russian",
+      "ukraine",
+      "said",
+      "oil",
+      "imposed",
+      "war",
+      "putin",
+      "united",
+      "president",
+      "korea",
+      "north",
+      "new",
+      "states"
+    ],
+    "n_units": 1259,
+    "n_articles": 765,
+    "representatives": [
+      {
+        "unit_id": "88843263e5a5be5bc7fd75cd",
+        "doc_id": "7aa6c5ab58b1d1c137669d0fec6b8c94d9e1e24c5c0de3481f7411dd3581e0fc",
+        "start": 124,
+        "end": 1255,
+        "text": "ns targeting Russia on Thursday after its invasion of Ukraine, declaring that Russian leader Vladimir Putin “chose this war” and his country will bear the consequences.\nThe sanctions target Russian banks, oligarchs and high-tech sectors, Biden said. The United States and its allies will block assets of four large Russian banks, impose export controls and sanction oligarchs.\nBiden also said the U.S. will be deploying additional forces to Germany to bolster NATO after the invasion of Ukraine, which is not a member of the defense organization. Approximately 7,000 additional U.S. troops will be sent.\nThe penalties fall in line with the White House’s insistence that it would hit Russia’s financial system and Putin’s inner circle, while also imposing export controls that would aim to starve Russia’s industries and military of U.S. semiconductors and other high-tech products.\n“Putin is the aggressor,” Biden said. “Putin chose this war, and now he and his country will bear the consequences.”\nBiden, for now, held off imposing some of the most severe potential sanctions, including cutting Russia out of the SWIFT payment sys",
+        "action_ids": [
+          "act_6790f05cb16120519d89",
+          "act_b40c5856e8ee4aca55fa"
+        ]
+      },
+      {
+        "unit_id": "12a27e4da2278af59608dcff",
+        "doc_id": "cccb6fd244562198ebf6e0459146e4f00a15e92dc5b809ddfc8b3cecf4d4928a",
+        "start": 1512,
+        "end": 2002,
+        "text": " year after Moscow was hit by massive Western sanctions over its military operation in Ukraine.\nEver since the beginning of the war, the United States and its allies have been providing Ukraine with advanced weapons and imposing sanctions on Russia.\nThe Russian prime minister and other members of the delegation have also been on the US Treasury Department's sanctions list of Russian people and entities since last year.\nThe United States has imposed a raft of sanctions on China as well.",
+        "action_ids": [
+          "act_792d776c4d7fe47bcbc3",
+          "act_c3883ddd9a414ce26b5d"
+        ]
+      },
+      {
+        "unit_id": "f044c49eea9c509eb0ac8ba0",
+        "doc_id": "4fd23115e036a56262a48b61cb311810503dc0dbbfac8928b2f7ccb6b92d9889",
+        "start": 246,
+        "end": 1286,
+        "text": "ions on dealings in Russia's sovereign debt. Additionally, on 23 February 2022, the US imposed sanctions on Nord Stream 2. These sanctions, which President Biden described as closely coordinated with US allies and partners and subject to escalation, follow earlier measures imposed by the US and the UK following Russia's recognition of the Donetsk and Luhansk People's Republics as independent states.\nThe EU followed on 23 February 2022 with a package of sanctions including asset freeze designations of 351 members of Russia's State Duma as well as 27 individuals and entities including companies and individuals active in the Russian defense and media sectors and three Russian banks. It also imposed broad trade restrictions in relation to the non-government controlled areas of the Donetsk and Lugansk oblasts of Ukraine, and measures to restrict access to EU capital markets by the Russian State, its Government and Central Bank.\nUS Intensifies Sanctions\nSDN Designations of VEB and PromSvyazBank, three individuals and five vessels\n",
+        "action_ids": [
+          "act_1a30cc0b069073e37ca6",
+          "act_3e0ab8b5e24303bb0939",
+          "act_dde6b5a4dd995c0da25d"
+        ]
+      },
+      {
+        "unit_id": "a51ff1f28f9d72fbd5e93440",
+        "doc_id": "a4d627fa3317dd87f5136d89d8cedd28f72264ccee7fe7031f0431da4cff9ba8",
+        "start": 0,
+        "end": 693,
+        "text": "New US sanctions over Russia-Ukraine war target Lancet drones\nSweeping new measures target entities including in China, Turkey and UAE in bid to cut off Russia’s supply chain.\nThe United States has announced new sanctions covering some 130 new entities, including firms in China, Turkey, and the United Arab Emirates, for allegedly supplying Russia’s military with much-needed components and technology and abetting its ongoing war in Ukraine.\n“Russia is dependent on willing third-country individuals and entities to resupply its military and perpetuate its heinous war against Ukraine, and we will not hesitate in holding them accountable,” Secretary of the Treasury Jane Yellen said in a st",
+        "action_ids": [
+          "act_b45716ff735a26acc507"
+        ]
+      },
+      {
+        "unit_id": "eaed592547cbc45c1f7c86cd",
+        "doc_id": "50d3bf76b733bd9072d90896379c90dabf149d42f32e020f70b56dd5cf32d93c",
+        "start": 2643,
+        "end": 3289,
+        "text": " Russian foreign minister Sergey Lavrov as well as members of the Russian Security Council, according to the Treasury Department. Other sanctions include freezing the assets of two of Russia’s largest banks and banning all new investments in Russia.\nThe United Kingdom also announced more sanctions against Russia on Wednesday that included halting all Russian oil and coal imports by the end of the year.\n“Together with our allies, we are showing the Russian elite that they cannot wash their hands of the atrocities committed on Putin’s orders,” U.K. Foreign Minister Liz Truss said in a news release. “We will not rest until Ukraine prevails.”",
+        "action_ids": [
+          "act_557ab4dd8bc305ff593b"
+        ]
+      },
+      {
+        "unit_id": "982b14d4916c9cd26b0c2153",
+        "doc_id": "59814a5740b9b8031582cdbcf1ddfc78eeefbb1edca62420e686c8fec8d0e41c",
+        "start": 996,
+        "end": 1740,
+        "text": "Japan previously imposed sanctions on the Russian central bank and seven private banks, as well as an array of Belarusian organizations, banks, and individuals for the country's support of the Russian offensive in Ukraine.\nEarlier on Monday, the US State Department expanded its list of sanctioned Russian individuals by including 11 senior officials linked to the military sector, including eight Ministry of Defense representatives and the head of National Guard (Rosgvardia), Viktor Zolotov.\nMoscow attacked neighboring Ukraine in late February, following a seven-year standoff over Kiev's failure to implement the terms of the Minsk agreements, and Russia's eventual recognition of the Donbass republics in Donetsk and Lugansk. The German- ",
+        "action_ids": [
+          "act_15c73a3220591abce593",
+          "act_87ccb4f4d8b66ea9e929"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "label": "china / chinese / companies",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "chinese",
+      "companies",
+      "sanctions",
+      "taiwan",
+      "said",
+      "export",
+      "beijing",
+      "technology",
+      "chips",
+      "military",
+      "huawei",
+      "trade",
+      "company",
+      "ai"
+    ],
+    "n_units": 1810,
+    "n_articles": 1291,
+    "representatives": [
+      {
+        "unit_id": "06fb81150d259cf4f2e7c1af",
+        "doc_id": "8957b47a3d07fa4a572cec9417ad62fc4fd634c878b141f47c05551f2c69fb65",
+        "start": 1983,
+        "end": 2584,
+        "text": "under sanctions, fell 6.4 percent yesterday. The proposal that is being examined would tighten the rules on exports to Shanghai-based chipmaker, with the US National Security Council set to hold a meeting today, said people familiar with the matter.\nThe moves come days after Washington sanctioned SenseTime over the alleged oppression of Uyghur Muslims in the Xinjiang autonomous region, forcing the AI leader to postpone Hong Kong's initial public offering.\nIt threatens to escalate tensions between Washington and Beijing, who are tussling over everything from technology supremacy to human rights.",
+        "action_ids": [
+          "act_7e184e2b662d2d8e91a8"
+        ]
+      },
+      {
+        "unit_id": "7dbee8c0ee9b3d2b4c73b025",
+        "doc_id": "40d12f4c635ba99fe09fb98f19874dd1b74eeaa57815e9b9153fb30346c33913",
+        "start": 4516,
+        "end": 5714,
+        "text": "However, China also frequently uses economic sanctions to exert political pressure on such countries as Australia, Canada, South Korea and Lithuania.\nThe current chip war between China and the U.S. is an example of how both nations employ sanctions.\nIn October 2022, the U.S. Department of Commerce announced export controls on advanced semiconductor and chip manufacturing equipment to China.\nIn May, the Chinese government announced a ban on the U.S. chip giant Micron, saying it caused a significant security risk to China's critical information infrastructure supply chain.\nIt followed Beijing's announcement in February of sanctions against two U.S. arms makers — Lockheed Martin and Raytheon Technologies — for supplying arms to Taiwan, including banning Chinese companies from doing business with them.\nRecently, the Biden administration is reported to be preparing to restrict Chinese companies from using U.S. cloud computing services. If adopted, the new regulation could require U.S. cloud service providers, such as Amazon and Microsoft, to obtain a U.S. government license before providing cloud computing services that use advanced artificial intelligence chips to Chinese customers.\n",
+        "action_ids": [
+          "act_059ffcc786ddfdb7efe2",
+          "act_4d390f95bf3a6ed0179e",
+          "act_4fdc104e60ae39feebbb",
+          "act_7a48b3624a43195384e4"
+        ]
+      },
+      {
+        "unit_id": "a4eeb947017c823757f81255",
+        "doc_id": "93c3895192c330b0078a4250776c503b1f98a5f62146854d357913ecf12f7f0c",
+        "start": 0,
+        "end": 429,
+        "text": "China on Monday announced sanctions on 10 American military-related companies in response to a recent US move that bars some leading Chinese tech companies from defense contracts.\nThe Commerce Ministry said that Chinese companies would be blocked from exporting \"dual-use\" items to the 10 companies, which include military drone makers and some involved in rare earth mining. Dual use refers to goods that can have military as we",
+        "action_ids": [
+          "act_80cb3da5a42a613538fd"
+        ]
+      },
+      {
+        "unit_id": "adada3e2f36f1f282a2a1712",
+        "doc_id": "9d0732af41a25d9a70737563dba136a5e8b015b3ed29014fc43566384363913d",
+        "start": 2435,
+        "end": 3540,
+        "text": "or industry is a precursor to a potential invasion of Taiwan.\nUS Sanctions and Export Controls\nThe Trump administration initially responded by calling for increased purchases of American semiconductors by China. However, this policy was short-lived. In 2019 the administration imposed restrictions on the export of American semiconductors to Huawei, a Chinese company indicted for various violations of international sanctions and stealing intellectual property by the US and several other countries. The measures aimed to prevent the sale of American technology to Chinese chip makers. Subsequently, further export controls were introduced in 2020, known as the Foreign Produced Direct Product (FDPP) rule, prohibiting foreign companies dealing with Huawei from buying American-made technology.\nThe Biden administration has gone further, believing that these sanctions were insufficient. They announced new export controls, banning the export of specific specialised chips and high-end manufacturing to China. Notably, American citizens are now prohibited from working in China’s semiconductor industry. ",
+        "action_ids": [
+          "act_6390cb355971d980262f",
+          "act_7b5b1115beb701c38b93",
+          "act_9f41190247c5c0a3c3e8",
+          "act_d796d53ef609976aa1d8"
+        ]
+      },
+      {
+        "unit_id": "14933ee43484b302f435981f",
+        "doc_id": "92921e0a023b960c6e903a2e0d7457bb4378a35c1db038d9da5684e727c0b4c5",
+        "start": 0,
+        "end": 485,
+        "text": "China said Monday it will impose new sanctions on U.S. defense contractors Raytheon Technologies and Lockheed Martin due to their arms sales to Taiwan, stepping up a feud with Washington over security and Beijing’s strategic ambitions.\nForeign Ministry spokesperson Wang Wenbin announced the move at a daily press briefing, citing a newly passed Anti-Foreign Sanctions Law that took effect in 2021. It was in response to a $100 million deal approved by the U.S. for maintenance of Taiw",
+        "action_ids": [
+          "act_dc9edfc1a6dd94e7ab8b"
+        ]
+      },
+      {
+        "unit_id": "bb939651491164ce71fe9e91",
+        "doc_id": "8b59d599669a57ec22cb910700e9620f69d5a3600eb0aef92a0274771c41ff91",
+        "start": 0,
+        "end": 1121,
+        "text": "Photo: GT\nChina is ready to take \na series of countermeasures\n against a US plan to block shipments of semiconductors to Chinese telecom firm Huawei, including putting US companies on an \"unreliable entity list,\" launching investigations and imposing restrictions on US companies such as Apple, and halting purchase of Boeing airplanes, a source close to the Chinese government told the Global Times.\nThe potential move, the second time within two days that China has released message of hitting back against the US, also the very first time government source noted to target specific US companies, is a result of Washington's recent malicious attacks on China, which ignited a tsunami of anger among Chinese officials and in the business circle. China is mulling \npunitive countermeasures against US individuals\n and entities over COVID-19 lawsuits due to the abuse of litigation by the US side, sources close to the matter told the Global Times previously.\nChina's latest moves indicate a toe-to-toe strategy between the world's two largest economies, from political to economic ends, being in full play, experts said.\n",
+        "action_ids": [
+          "act_4ff3c9e3808c7c4f5d9c",
+          "act_8b8c841b3f953b3193e8",
+          "act_97bd7b212044b4151126",
+          "act_e50c3d5f0c2c5d04d6c8"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "label": "china / sanctions / chinese",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "sanctions",
+      "chinese",
+      "hong",
+      "kong",
+      "hong kong",
+      "xinjiang",
+      "officials",
+      "rights",
+      "human",
+      "human rights",
+      "beijing",
+      "said",
+      "imposed",
+      "foreign"
+    ],
+    "n_units": 1781,
+    "n_articles": 1270,
+    "representatives": [
+      {
+        "unit_id": "1c06a7d62ebb2ba159d78bb2",
+        "doc_id": "75b7bf0da3aabe1ec8139c003d1198048a5b11443ae87b11f7b597ffc9005ec0",
+        "start": 0,
+        "end": 1197,
+        "text": "Earlier this week, the United States, the European Union, Britain, and Canada imposed sanctions on several Chinese officials for human rights abuses against the Uyghur minority in China's Xinjiang Uyghur Autonomous Region (XUAR). China promptly retaliated. Although the U.S. has sanctioned Chinese companies and individuals in connection with allegations of forced labor and human rights abuses in the past, most notably through the use of the Department of Commerce's entity list, this is the first instance in which U.S. allies have leveled sanctions of their own simultaneously in a coordinated rollout. This is consistent with President Biden's early promise to enlist allies to confront China. In this instance, the Treasury Department sanctioned two Chinese officials, one a former Deputy Party Secretary in Xinjiang and the other the Director of the Xinjiang Public Security Bureau. The EU and Britain sanctioned two additional individuals. Canada's sanctions were the first imposed on China since the 1989 crackdown on protestors in Tiananmen Square. China immediately retaliated by sanctioning ten European individuals and four institutions.\nThe Department of Commerce's Bureau of Industr",
+        "action_ids": [
+          "act_01941ebde9cac4268705",
+          "act_83fa6490238e08e23579",
+          "act_c1e2e41c6996465fce63"
+        ]
+      },
+      {
+        "unit_id": "e9cc7a9690c40ad24184a844",
+        "doc_id": "1b38d28e611061a22470832f951ad49316a7c88588e666dbe893c585b1202410",
+        "start": 0,
+        "end": 899,
+        "text": "China has decided to impose sanctions on some United States lawmakers, government officials and heads of NGOs for their egregious actions on issues related to the Hong Kong Special Administrative Region, the Foreign Ministry said on Monday.\nThe move is in response to Washington's abuse of illegal and unilateral sanctions on officials representing the central government in Hong Kong and officials of the SAR government, Foreign Ministry spokesman Guo Jiakun said at a regular news conference in Beijing.\nOn March 31, the US Department of State announced its sanctions against six Chinese officials for allegedly \"undermining Hong Kong's autonomy\". The sanctions block any transactions on property, funds or deals within the US made by these individuals.\n\"The US' unilateral sanctions gravely interfere in China's internal affairs, including Hong Kong affairs, and violate the principles of interna",
+        "action_ids": [
+          "act_7eae5aebe8cefc3703bd",
+          "act_887188d1efd061ebc630"
+        ]
+      },
+      {
+        "unit_id": "156ebece5b10600b8d18a067",
+        "doc_id": "cd0b51dc01be0047738a94b7a5bd53f1677b97c11e9a055d8b9f89a592760266",
+        "start": 0,
+        "end": 472,
+        "text": "China announced tit-for-tat sanctions against two Americans, a Canadian and a rights advocacy body late Saturday, in response to sanctions imposed earlier this week by the two countries over Beijing’s treatment of Uyghurs.\nTwo members of the US Commission on International Religious Freedom, Gayle Manchin and Tony Perkins, as well as Canadian MP Michael Chong, and a Canadian parliamentary committee on human rights, are prohibited from entering mainland China, Hong Kong",
+        "action_ids": [
+          "act_bcfe51f1e8b7712d56a5"
+        ]
+      },
+      {
+        "unit_id": "82bf06ac2ebccaee81badd9d",
+        "doc_id": "e358ce033a897d95640a9403f151d5597b48713b0e8980061b20a33c36b53f93",
+        "start": 0,
+        "end": 694,
+        "text": "The United States imposed a series of sanctions on China in 2020 over human rights concerns. The US imposed visa restrictions and sanctions on Chinese officials and businesses, citing repression of Uygurs and other ethnic minorities in Xinjiang and Beijing's militarisation of its claims in the South China Sea. The US also sanctioned Hong Kong and mainland Chinese officials deemed responsible for undermining Hong Kong's autonomy and freedoms. Beijing responded by banning a slew of US officials from entering China or doing business in China. US President Joe Biden's administration has signalled that human rights concerns will be a priority, and it could impose further sanctions on China.",
+        "action_ids": [
+          "act_0cdbaa877bc58943b4aa",
+          "act_a346ec617bd83c9f0c05",
+          "act_d11c13762ee5fafa8daf",
+          "act_f12e3894b79a648ea8b6",
+          "act_f1472f05d49679cc66e9"
+        ]
+      },
+      {
+        "unit_id": "14c191c7874995bb16548b3c",
+        "doc_id": "bdcadf697afb19beb696a6ded6208122f4dfda2eecafe61ddfafe4d6723a68c8",
+        "start": 0,
+        "end": 531,
+        "text": "Beijing has announced retaliatory sanctions against a number of US politicians including Republican senators Marco Rubio and Ted Cruz following the imposition of visa and asset restrictions on senior Chinese officials last Thursday over alleged human rights violations in Xinjiang.\n\"I must point out the Xinjiang affairs are China's internal affairs and the US has no right to interfere,\" Chinese foreign ministry spokeswoman Hua Chunying stated, commenting on the newly-introduced measure.\nTit-for-tat Sanctions Part of Bigger Gam",
+        "action_ids": [
+          "act_360bb742644c78051166"
+        ]
+      },
+      {
+        "unit_id": "5995b113600fa9a0fb666485",
+        "doc_id": "251aa3451789091af49038f1eb32a381b8e19eecfe7d72dd4aefdead297d77f9",
+        "start": 0,
+        "end": 554,
+        "text": "China lashed out at the United States on Thursday after President Trump signed into law a bill that would allow him to impose sanctions on Chinese officials involved in the mass incarceration of more than 1 million Uighurs and members of other largely Muslim minorities in the western region of Xinjiang.\nThe rebuke came after China’s top diplomat, Yang Jiechi, held an unusual meeting with Secretary of State Mike Pompeo in Hawaii that underscored the depth of discord between the two countries. The Trump administration has intensified its criticism of",
+        "action_ids": [
+          "act_1cf6fd3363dbccec4b20"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "label": "australian / australia / china",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "australian",
+      "australia",
+      "china",
+      "trade",
+      "wine",
+      "barley",
+      "chinese",
+      "beijing",
+      "coal",
+      "exports",
+      "said",
+      "beef",
+      "tariffs",
+      "government",
+      "minister"
+    ],
+    "n_units": 653,
+    "n_articles": 421,
+    "representatives": [
+      {
+        "unit_id": "56ce580c79fe0126b61ee142",
+        "doc_id": "0195d19e65f1485dbd17228b583a0e6df369553e2c4ebf13794cee84a13a6a5c",
+        "start": 229,
+        "end": 870,
+        "text": "Australia and China have been on the rise since the government announced a push for an inquiry into the origins of COVID-19, prompting a swift warning from Chinese ambassador Cheng Jingye that his nation could boycott sectors of Australia’s economy. China then announced it would slap imports of Australian barley with a tariff as high as 80 per cent and suspended trade with four abattoirs. Speaking with Sky News, Mr Sharma — a former ambassador — insisted the two issues were not linked and labelled Minister Birmingham’s inability to connect with his Chinese counterpart as “regrettable”. “I think we need to treat each of these trade di",
+        "action_ids": [
+          "act_1fdaf285dee24494cc49"
+        ]
+      },
+      {
+        "unit_id": "954344da7442ef2a37f5861c",
+        "doc_id": "829c2326d24ee56a49280e5c2208d470e3165e403ce3abd35077817bd819ac80",
+        "start": 1467,
+        "end": 2143,
+        "text": "th the Australian and Chinese governments, and industry partners, in working towards a resolution.\"\nChina lifted tariffs on Australian barley in August last year following a similar process, after Labor paused a WTO dispute in exchange for a review.\nBeijing imposed $20 billion in sanctions on Australian products, during heightened tensions in 2020.\nSanctions worth $2 billion remain on wine, rock lobster and some abattoirs.\nChina's Ambassador to Australia Xiao Qian on Monday said the review was \"moving on the right track, in the right direction\".\nSenator Farrell recently met his Chinese counterpart Wang Wentao on the sidelines of the WTO's ministerial conference in Abu",
+        "action_ids": [
+          "act_5f84330835f073286c4c"
+        ]
+      },
+      {
+        "unit_id": "a94703d03dab0365bd0f7a5c",
+        "doc_id": "abb65db3ac6e90d283b75faa13f4c1bad4b8252470dfeca0557a5733ff57fc1f",
+        "start": 1712,
+        "end": 2301,
+        "text": "to national security concerns.\nChina’s move casts doubt over existing free trade agreements between Australia and China.\nIt is also another blow to a swath of industries that have been hit by trade tariffs, including wine, agriculture and resources.\nThe export market to China has been slapped with sanctions after Australia’s call for a global investigation into the origins of the coronavirus pandemic.\nBeijing has previously said Australian producers had been “dumping” exports into the Chinese market.\nOriginally published as China ‘indefinitely suspends’ economic talks with Australia",
+        "action_ids": [
+          "act_948df90c440a4c97f9fb"
+        ]
+      },
+      {
+        "unit_id": "40899d823d74f12f6eb261ed",
+        "doc_id": "7f3c38811f23f696157c9033cf424b249d34fcdefbc043cb9b01f3fee8de083a",
+        "start": 1251,
+        "end": 2257,
+        "text": "take punitive action on a range of Australian exports including coal, barley and wine. The key iron ore trade remained untouched by the dispute.\nSince the election of the Labor government, relations have steadily warmed between Canberra and Beijing. Imports of Australian coal have resumed in Chinese ports, while Beijing announced in April it would be holding a review into tariffs placed on barley imports.\nIn return, Australia announced it would temporarily pause its case against China in the World Trade Organization.\nSpeaking ahead of his visit, Farrell said he was hopeful of resolving both the barley and wine tariffs by the end of 2023, while Australia is also keen to remove the remaining barriers on other agricultural exports including beef, dairy and lobsters.\nChina wants to have access to greater opportunities to invest in Australia, a sensitive issue given that Canberra is closely tied to the US on security and relations between Beijing and Washington are extremely strained.\n(Bloomberg)",
+        "action_ids": [
+          "act_9e37381a333d13475ea2",
+          "act_afcca44c566ae19e34fa"
+        ]
+      },
+      {
+        "unit_id": "eae201e5e254f38c18dbcffb",
+        "doc_id": "91dbcf19d221a09475eb8aa6c272e9de74252e39c948396e6c517fa3b40f015e",
+        "start": 4196,
+        "end": 4875,
+        "text": "ar. Canberra’s call for an international independent investigation into the origins of the Covid pandemic infuriated the Chinese Communist party. Subsequent cyber-attacks on parliament and Australian Chinese language media have been traced to China. In response to increased political hostility to China, the CCP imposed sanctions on a range of Australian exports, including coal, barley, beef, wine, cotton, lobsters and timber. About $20 billion of exports are affected. China’s trade boycott has pushed Australia closer to America. This was made clear last year when Australia signed the Aukus mutual security pact with the United States, with the UK included as a makeweight.",
+        "action_ids": [
+          "act_a37fac778227f9d935b7"
+        ]
+      },
+      {
+        "unit_id": "d8d4cb1b62750b25224f9da2",
+        "doc_id": "bb9850ce92cee8d2f0e323d2e6d7f2a83512639d2363f029eb834e450d819e50",
+        "start": 1435,
+        "end": 2140,
+        "text": "OVID-19.\nAs the relationship soured, China slapped a host of tariffs and restrictions on a variety of Australian goods and commodities including barley, wine and coal. The sanctions are estimated to have cost the Australian economy over $13 billion.\n\"China's strategy did not just impose trade restrictions in the form of various different measures that were economically coercive, but also denied Canberra diplomatic access to Beijing,\" Herscovitch said.\n\"This was essentially part of a punishment campaign for Australia,\" he added.\nBeijing was further irked by Australia's enhanced military ties with Western countries, including a new AUKUS security alliance which was announced with the United States ",
+        "action_ids": [
+          "act_b0b3b0ca86972c8ef62f"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "label": "sanctions / iran / iranian",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "sanctions",
+      "iran",
+      "iranian",
+      "said",
+      "oil",
+      "treasury",
+      "united",
+      "imposed",
+      "states",
+      "united states",
+      "department",
+      "icc",
+      "trump",
+      "court",
+      "washington"
+    ],
+    "n_units": 1549,
+    "n_articles": 996,
+    "representatives": [
+      {
+        "unit_id": "ce51d67b4a904be8fe82301d",
+        "doc_id": "cebd75b7e2974925d47e00e47d224a391a86411cce69cd7b6c903e23e95e8a3e",
+        "start": 950,
+        "end": 2136,
+        "text": ".\nThe Treasury's Office of Foreign Assets Control also announced measures against six vessels identified as part of a \"shadow fleet\" allegedly used to evade sanctions and move Iranian oil covertly. Two ship captains were also named in the sanctions.\nUnder U.S. law, the sanctioned individuals and entities are now \"blocked,\" which means that American companies and citizens are generally prohibited from conducting any business with them. Any assets under U.S. jurisdiction are frozen.\nThese actions are part of a strategy by the Trump administration to choke off revenue to Tehran, which Washington accuses of supporting terrorism and regional instability. Thursday's move follows similar sanctions announced in March targeting another Chinese refiner and related businesses.\nThe penalties come just two days before Bessent and other American officials meet Chinese counterparts in Switzerland to begin talks to ease tensions in the ongoing trade war between the two countries.\nTrump has vowed to enforce a \"maximum pressure\" campaign to curtail Iran's oil exports — a major source of revenue for the regime. The first Trump administration withdrew from the 2015 nuclear deal in 2018.\n",
+        "action_ids": [
+          "act_072763f9958297faa8cf",
+          "act_36e7b8fcc537855c70c8"
+        ]
+      },
+      {
+        "unit_id": "5d7b95e743543837c0b4287b",
+        "doc_id": "8e6891c6ca7e71f6b47a40876c2c4c410552acd40524d2989b40e11568fd77ce",
+        "start": 0,
+        "end": 422,
+        "text": "The United States has imposed a fresh round of sanctions on six entities based in Hong Kong and China, accusing them of involvement in an Iranian drone procurement network.\nThe move is part of President Donald Trump's renewed \"maximum pressure\" campaign against Tehran over its nuclear program.\nNewsweek has reached out to the Chinese and Iranian foreign ministries for comment via email.\nWhy It Matters\nThe sanctions unde",
+        "action_ids": [
+          "act_59fc83c07e7bf4c8e905"
+        ]
+      },
+      {
+        "unit_id": "ba788e9726e306775c97afe8",
+        "doc_id": "f284ebf39f7f526cd24c6ffb3893457d0477137a44c7a6e442270b8c97063856",
+        "start": 1097,
+        "end": 1570,
+        "text": "The US announced sanctions in July on six individuals and entities in four countries, including China, for their roles in supporting the Islamic Revolutionary Guard Corps (IRGC) and its primary transport network, Mahan Air.\nWashington's campaign to isolate Tehran from the global financial system follows the US-Iran war, which began on Feb. 28.\nThe tensions also coincide with Chinese President Xi Jinping's scheduled reciprocal visit to the US following US President Dona",
+        "action_ids": [
+          "act_fa490609a7289882cc8c"
+        ]
+      },
+      {
+        "unit_id": "f021b63f65dd7491fbe594a9",
+        "doc_id": "bd643b8c68b14af509ee7a8a24e5d7214142a75c1667fb6afe10cb36d5c12734",
+        "start": 0,
+        "end": 398,
+        "text": "The United States government announced today that it has imposed sanctions on 35 entities and vessels involved in the transport of Iranian petroleum, APA reports citing Investing.com.\nThe sanctions follow an attack by Iran against Israel on October 1, 2024, and Iran's subsequent nuclear escalations. They build upon earlier sanctions issued on October 11, 2024.\nThe entities sanctioned include a n",
+        "action_ids": [
+          "act_ea50862b7df99a228ce1"
+        ]
+      },
+      {
+        "unit_id": "c3d1584437dcee19bed6bf62",
+        "doc_id": "33f4de9f34da5aa29104efa127f719c9999ea1046d675276435ba71760e4fc9f",
+        "start": 0,
+        "end": 770,
+        "text": "US Secretary of State Mike Pompeo announced that Washington would impose sanctions on 13 entities in Russia, China, Iraq, and Turkey, for \"supporting Iran's missile programme\".\nPompeo, a Trump appointee, further added that sanctions against individuals and entities in those countries were \"consistent with our efforts to use all available measures\" to slow the development and eventual deployment of Iranian missiles.\nIn particular, five Chinese and Turkish entities and individuals were included in the sanctions list.\nThe decision was made in accordance with the Iran, North Korea, and Syria Non-Proliferation Act, which provides for sanctions for \"the transfer of equipment or technology having the potential to make a material contribution to the development of wea",
+        "action_ids": [
+          "act_f57135086ed1eb6f9c12"
+        ]
+      },
+      {
+        "unit_id": "1834c22a22713c7aeb197703",
+        "doc_id": "d652498b1e9ea568cefe9cbe0ecb4e9ed7d7684458a3a17e415da8cc85911ea6",
+        "start": 192,
+        "end": 858,
+        "text": "he plaza before several organizations gave speeches in solidarity with countries falling victim to sanctions\nThe action marked the 5-year anniversary of the signing of the Iran-U.S.-EU nuclear deal, which the Trump administration has since rejected. Since stepping out of the deal, the U.S. government has imposed strict sanctions, preventing Iran from receiving medical supplies during the lethal COVID-19 pandemic.\nOther countries — despite offering medical assistance in the form of drugs and doctors, like Cuba — are also being sanctioned, with no sign of relief. Countries facing U.S. sanctions include Venezuela, the Democratic People’s Republic of Korea, Pale",
+        "action_ids": [
+          "act_a7eb07ed68d2145ec498"
+        ]
+      }
+    ]
+  }
+]

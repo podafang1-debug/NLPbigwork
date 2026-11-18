@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "E:\学习内容\自然语言处理\NLPbigwork\02_文本分析\topic_analysis\experiments.py", line 85, in run
+    features, info = encoder.encode(texts)
+                     ~~~~~~~~~~~~~~^^^^^^^
+  File "E:\学习内容\自然语言处理\NLPbigwork\02_文本分析\topic_analysis\models.py", line 111, in encode
+    self.load()
+    ~~~~~~~~~^^
+  File "E:\学习内容\自然语言处理\NLPbigwork\02_文本分析\topic_analysis\models.py", line 77, in load
+    raise FileNotFoundError("Qwen model weights are missing/incomplete. Run python -m topic_analysis download-model; partial downloads cannot be used for semantic results.")
+FileNotFoundError: Qwen model weights are missing/incomplete. Run python -m topic_analysis download-model; partial downloads cannot be used for semantic results.

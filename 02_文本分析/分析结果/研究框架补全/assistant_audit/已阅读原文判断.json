@@ -1,0 +1,1233 @@
+[
+  {
+    "doc": "D001",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "a license will be required to export, reexport, or transfer (in-country) designated items to listed entities.",
+    "note": "俄罗斯45家与中国58家应分项；许可要求不等于全面禁运，俄方动作不进七国核心表。"
+  },
+  {
+    "doc": "D002",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "1",
+    "authentic": "yes",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "duplicated_intro",
+    "quote": "Trump has made a flurry of tariff threats against Canada and Mexico that have since been postponed.",
+    "note": "延后威胁可保留缓和，但加墨合并目标不可编码成一个国家。开头两段重复；专家建议的反制与可能情景不计已实施政策。"
+  },
+  {
+    "doc": "D003",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "1",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "uncertain",
+    "quality": "readable",
+    "quote": "Two days later, Canada retaliated with its own $155-billion tariff package on U.S. goods",
+    "note": "政府关税与消费者自发抵制分开。文首称暂停、末段称已反制，当前实施状态需保留不确定；历史标签不能代替具体宣布日。"
+  },
+  {
+    "doc": "D004",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "Monday’s action freezes any U.S. assets of the Chinese firm and generally bars Americans from dealing with it.",
+    "note": "资产冻结和交易限制明确；正文不足以另加出口管制或出口实体清单工具，应删除该过具体工具标签。直接目标是CEIEC企业，不是全中国。",
+    "issue": "over_specific_export_control_tool"
+  },
+  {
+    "doc": "D005",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "Washington has banned the export of high-end technologies like GPU semiconductors to China",
+    "note": "报道主体是AI技术和市场影响；确有既有限制，不能将技术突破或模型发布计成新增制裁。"
+  },
+  {
+    "doc": "D006",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "short_editorial_excerpt",
+    "quote": "They remained a provocation throughout the four years of former US president Joe Biden’s term in office.",
+    "note": "社论反对相关制裁；经济工具未说明，不能臆造资产冻结。历史11人和当前6人分开，香港与内地混合目标不强填单一国别。"
+  },
+  {
+    "doc": "D007",
+    "sentiment": "positive",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "Nvidia is already barred from selling its most powerful AI chips to China.",
+    "note": "市场看涨不等于支持芯片禁令。沙特/阿联酋放松是准备，双边关税降低的方向不明确不强补。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D009",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "unrelated_leading_snippets",
+    "quote": "targeting more than 100 individuals, tankers, and an independent refiner, along with the Rizhao Shihua Crude Oil Terminal.",
+    "note": "具名码头制裁可保留，但工具未说明。开头两句疑为推荐新闻；软件管制与100%关税为将来信号，不作已生效。"
+  },
+  {
+    "doc": "D010",
+    "sentiment": "negative",
+    "stance": "mixed",
+    "strength": "1",
+    "authentic": "yes",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "any tariffs on Australian goods are unjustified and an act of economic self-harm.",
+    "note": "特朗普提出15至20%与澳方反对是不同说话者；新全球方案未实施。加拿大主导的主题名误导澳大利亚个案。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "partial"
+    }
+  },
+  {
+    "doc": "D008",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "yes",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "duplicated_intro",
+    "quote": "Now is the time for the United States to emphasize an energy abundance agenda, not politicize energy exports.",
+    "note": "作者反对未来对华LNG禁令；现有非FTA审批暂停、议员法案、假设全面禁运与1941年历史须分开。当前非FTA目标不可强填中国。"
+  },
+  {
+    "doc": "D011",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "1",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "Canada should have a tariff-free relationship with the US",
+    "note": "加拿大省长反对可能关税；25%尚未实施。已提取两条均为美对加，正文另有安省省长提出停止输电的反向准备信号，建议补查。",
+    "missing_quote": "Ontario Premier Doug Ford suggesting the halting electricity exports as part of an overall Canadian energy embargo on exports to the US.",
+    "issue": "candidate_missing_reverse_preparation"
+  },
+  {
+    "doc": "D012",
+    "sentiment": "mixed",
+    "stance": "oppose",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "duplicated_article_and_metadata",
+    "quote": "Huawei and Beijing, however, accused the White House of using an illegal ban to combat competitors of American companies on the technological market.",
+    "note": "企业/北京反对既有出口限制，招聘增长不是政策解除。正文主体重复并混入站点联系方式，应在派生阅读视图去重；不改原始证据位置。"
+  },
+  {
+    "doc": "D013",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "author_bio_tail",
+    "quote": "with that company having now had sanctions imposed.",
+    "note": "虽有具名公司被制裁报道，但发行主体、工具及国别缺失，保持低置信与非图记录；不能凭常识补美国或出口清单。尾部作者简介不参与议题推断。"
+  },
+  {
+    "doc": "D014",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "the decline was \"largely offset by sales of alternative products into China.\"",
+    "note": "财报中确有出口管制，不应按市场报道整体排除。分析师称blessing评价财务结果，不等于赞同限制的政治立场；合规A800也不是管制解除。"
+  },
+  {
+    "doc": "D015",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "The United States has imposed sanctions on Xinjiang's current and former officials",
+    "note": "不能把哈萨克国内拘留当作经济制裁；末句美国制裁为具体官员群体背景，但工具未说明，严格经济图继续排除。"
+  },
+  {
+    "doc": "D016",
+    "sentiment": "mixed",
+    "stance": "support",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "readable_submission",
+    "quote": "Targeted sanctions are an appropriate and useful foreign policy tool",
+    "note": "人权观察明确支持定向制裁。对中国官员的建议不是澳政府已实施；伊朗/俄/以的宽泛历史概述不足以拆造具名新事件。"
+  },
+  {
+    "doc": "D017",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "uncertain",
+    "phase": "uncertain",
+    "quality": "short_excerpt_with_duplicate_tail",
+    "quote": "the US, UK, European Union, Australia and Japan announced a host of sanctions earlier this week",
+    "note": "仅有摘要与宽泛多国制裁，不能细化经济工具。首次新闻时间与本周新宣布混合，不宜自动归为历史；俄罗斯不在七国。"
+  },
+  {
+    "doc": "D018",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "no",
+    "direction": "yes",
+    "phase": "uncertain",
+    "quality": "readable_with_copyright_header",
+    "quote": "China will certainly make a resolute response to it",
+    "note": "刘晓明反对英方可能制裁，但反应未明确为经济措施，选中动作不应当作具体经济威胁。另有海关扣押新疆产品的具体线索待补查。",
+    "missing_quote": "U.S. Customs and Border Protection announced that the agency had seized 13 tons of products which had originated from Xinjiang",
+    "issue": "generic_retaliation_not_economic_action"
+  },
+  {
+    "doc": "D019",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "some of its subsidiaries and research institutes were already under sanctions.",
+    "note": "选中的是CETC部分子公司的历史泛称，工具不明；新24家实体清单已有单独动作。签证措施不计经济工具，CNOOC准备不能写成已列名。"
+  },
+  {
+    "doc": "D020",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "no",
+    "direction": "yes",
+    "phase": "no",
+    "quality": "readable",
+    "quote": "The Chinese side has not officially revealed the exact sanctions against Lockheed Martin.",
+    "note": "已宣布制裁与《环球时报》推测禁供稀土必须分开。may ban仅媒体假设，不构成官方威胁；改为context并排除政策动作计数。",
+    "issue": "media_speculation_as_official_preparation"
+  },
+  {
+    "doc": "D021",
+    "sentiment": "negative",
+    "stance": "support",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable_opinion",
+    "quote": "banning China-owned Huawei from participating in the 5G network build.",
+    "note": "被引评论用legitimate支持该禁令。但排除华为参与澳5G建设是本地市场/采购准入限制，不是正文支持的出口管制；应改工具归类。",
+    "issue": "inbound_5g_access_mislabeled_export_control"
+  },
+  {
+    "doc": "D022",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "any assets they have in the country will be frozen",
+    "note": "中国对美国四名委员的资产冻结明确；签证并非唯一工具。赵对美措施的反对，不代表其反对中国自身反制；此条按事实描述。"
+  },
+  {
+    "doc": "D023",
+    "sentiment": "neutral",
+    "stance": "support",
+    "strength": "1",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "in an effort to promote fair treatment for his country's companies.",
+    "note": "总统为27%关税给出正当化理由。宣布不等于已生效；厄瓜多尔不在核心七国，保留背景、不进七国主表。"
+  },
+  {
+    "doc": "D024",
+    "sentiment": "mixed",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "no",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "urged his Chinese counterparts to lift travel sanctions on Canadian MPs",
+    "note": "选中2021年议会小组制裁在本文明确为旅行制裁，不能认定经济动作。更明显的问题是全文仅说降低油菜籽/海鲜关税，现有CHN→CAN动作却记new_or_upgrade，须改为relief。",
+    "issue": "tariff_reduction_mislabeled_new_or_upgrade",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    }
+  },
+  {
+    "doc": "D025",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "ordered five Chinese-linked companies to divest their shares",
+    "note": "强制撤资明确，但Chinese-linked不能直接认定五家企业的注册国。已提取动作未覆盖正文已解除多类贸易壁垒及旧华为准入禁令，作为历史/解除候选补查。",
+    "missing_quote": "Most of the official and unofficial trade barriers Beijing introduced in 2020 on coal, cotton, wine, barley and wood have been lifted",
+    "issue": "candidate_missing_relief_and_inbound_5g_restriction"
+  },
+  {
+    "doc": "D026",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "title_body_frame_mismatch",
+    "quote": "had already imposed sanctions in May on three Chinese satellite imaging companies",
+    "note": "制裁对象与时间有报道，但工具未说明。标题称fake不等于已证伪，正文多为各方指控；中国反对单边制裁与美方支持施压须区分。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "证据窗口额外分到chips/Nvidia和Russia主题，正文无相称芯片政策或俄方措施，存在跨主题污染。"
+  },
+  {
+    "doc": "D027",
+    "sentiment": "mixed",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable_opinion",
+    "quote": "reissue waivers for civil nuclear cooperation [revoked under Trump]",
+    "note": "撤销核合作豁免是历史线索，要求重发是欧洲外交人士建议而非美方已解除。原文不足以把该豁免精确归为出口管制，应降为工具不确定。",
+    "issue": "over_specific_nuclear_waiver_instrument",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "均抓住伊朗制裁背景，但oil命名遮蔽核谈判主旨，应采用更宽泛的伊朗制裁与核外交名称。"
+  },
+  {
+    "doc": "D028",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "Wang “expressed key concerns on US economic and trade policies towards China,” particularly “semiconductor policies,”",
+    "note": "王文涛对美半导体政策表达担忧，不能把雷蒙多对Micron措施的反对挪到美方自身管制上。两方向已分别提取，工具详略应保留。"
+  },
+  {
+    "doc": "D029",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "In December 2021 the United States sanctioned nine Chinese technology companies",
+    "note": "所示2021年动作工具保持不确定；文中2022年10月管制、8月GPU限制及WTO诉讼不同层次，诉讼不是反向制裁。"
+  },
+  {
+    "doc": "D030",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "partial_paywall_like_excerpt",
+    "quote": "Beijing’s trade sanctions on Australian goods",
+    "note": "只有两段与Loading，虽然可确认旧贸易限制及商品群，但不足以核查全文遗漏；上游full标签不等于全文完整。",
+    "issue": "full_label_on_short_partial_article"
+  },
+  {
+    "doc": "D031",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable_legal_summary",
+    "quote": "sanctions on Chen Quanguao and Zhu Hailun, imposed on July 9, 2020.",
+    "note": "本文具体说明加拿大资产/交易冻结，不能把加拿大工具说明移植成美国2020年两人的工具。保留美方历史具名制裁与不确定工具。"
+  },
+  {
+    "doc": "D032",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "It’s unjust to tighten import restrictions without any scientific basis",
+    "note": "日本官员明确反对俄方海产限制；Russia→Japan域外不进七国核心，但China→Japan旧禁令已单列。"
+  },
+  {
+    "doc": "D033",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "recommendation_snippets_inside_article",
+    "quote": "The sanctions freeze the firms’ and individuals’ assets in the US",
+    "note": "新增媒体机构制裁与60亿美元受限资金释放同时存在，不应按整篇单一升级。俄罗斯仅末段无人机背景，证据主题扩成俄制裁需警惕。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D034",
+    "sentiment": "mixed",
+    "stance": "descriptive",
+    "strength": "1",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable_market_opinion",
+    "quote": "the U.S. Supreme Court ruled 6-3 that Donald Trump’s 2025 tariff increases were illegal.",
+    "note": "选中旧对加关税可保留历史。另一条法院裁决被编码为USA→USA解除，目标国错置；撤销本国授权不等于对本国加/减关税，应改未定外国目标或经证据拆分。",
+    "issue": "court_tariff_relief_wrong_self_dyad"
+  },
+  {
+    "doc": "D035",
+    "sentiment": "negative",
+    "stance": "descriptive",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "approved sales of Nvidia's second-most powerful H200 chips in January this year under certain conditions",
+    "note": "有条件H200许可放松不等于取消全部芯片管制。对阿里/OBON的指控与否认并存，不能把涉嫌走私当既定事实。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D036",
+    "sentiment": "negative",
+    "stance": "support",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "Two relate to China and are non-binding on the government.",
+    "note": "反对党拟提出的制裁动议不是政府已实施；党派对该提议为支持。官员制裁工具未说明，华为5G动议已有单列，不把疫情封控或WE调查计为制裁。"
+  },
+  {
+    "doc": "D037",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "will not follow the American directive because we are a free and independent State",
+    "note": "菲律宾明确不跟随美国黑名单，不能生成PHL→CHN措施。美国既有24家公司制裁保留，但本文工具未说明。"
+  },
+  {
+    "doc": "D038",
+    "sentiment": "mixed",
+    "stance": "oppose",
+    "strength": "2",
+    "authentic": "yes",
+    "direction": "yes",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "impatient for Chinese barriers to be lifted for exports including wine, wood and seafood",
+    "note": "企业盼解除限制；煤炭已解除、对大麦解除是期望，历史贸易壁垒与投资阻止已有分项，不混成当次新增。"
+  },
+  {
+    "doc": "D039",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "uncertain",
+    "phase": "uncertain",
+    "quality": "duplicated_2021_article_with_2025_metadata",
+    "quote": "22nd April 2021, 02:27 GMT+11",
+    "note": "正文明确2021年且重复两遍，可用日期却2025-01-01；不能作为2025新增制裁或严格时间样本。泛指多国对华制裁工具不明，反制明示签证而非经济。",
+    "issue": "body_year_2021_available_date_2025"
+  },
+  {
+    "doc": "D040",
+    "sentiment": "negative",
+    "stance": "oppose",
+    "strength": "uncertain",
+    "authentic": "uncertain",
+    "direction": "uncertain",
+    "phase": "yes",
+    "quality": "readable",
+    "quote": "amid intensifying US economic warfare against the two nations.",
+    "note": "出版物以economic warfare反对制裁语境。泛称西方制裁及美国制裁中俄不能补造工具或将中俄经贸合作视作新制裁。"
+  },
+  {
+    "doc": "D041",
+    "quote": "This change comes amid a ban on coal imports from Australia",
+    "note": "主旨是中国电力结构与减碳，中澳煤禁令只是背景；缺少能源转型主题，不能把整篇当作制裁新闻。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "全文片段额外加加拿大/特朗普主题无相称依据；证据窗口中澳主题较准确。"
+  },
+  {
+    "doc": "D042",
+    "quote": "The only time Australia has used the law was in March 2022",
+    "note": "人权观察建议与澳政府已实施动作分开；缅甸、中国、伊朗制裁多为应当实施的建议。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unsupported"
+    },
+    "topic_note": "BERTopic被分到以色列/哈马斯/加沙主题，全文无这些对象，应在审核视图排除该归属。"
+  },
+  {
+    "doc": "D043",
+    "quote": "Beijing downgraded diplomatic relations and blocked most trade with Vilnius",
+    "note": "立陶宛贸易封锁与台湾关系明确，欧美对华制裁为供俄武器条件情景；援助立陶宛不是制裁。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "证据窗口的澳大利亚/葡萄酒/大麦主题缺少本文依据；Hong Kong主导名称也未贴合立陶宛个案。"
+  },
+  {
+    "doc": "D044",
+    "quote": "The ban targets four companies and one manufacturing site",
+    "note": "新疆及安徽特定企业/制造点进口禁令，不是所有中国商品禁运。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "粗粒度的香港命名不够贴切，但人权制裁主题成立；BERTopic新疆强迫劳动更具体。"
+  },
+  {
+    "doc": "D045",
+    "quote": "Only $2 billion worth of trade sanctions remain",
+    "note": "中澳关系改善、剩余龙虾/牛肉限制和葡萄酒审查分开。签证与领导人会晤不自动计经济制裁。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "主要中澳主题充分；全文片段另加台湾军事主题仅由零星背景触发，不能据此推断台湾政策。"
+  },
+  {
+    "doc": "D046",
+    "quote": "companies like Alibaba, Biren Technology, and others are throttling their processor designs",
+    "note": "芯片降规应对出口限制；合规改设计不等于政府解除，CHIPS资助条款须与出口管制分开。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "粗类抓住半导体，但Nvidia/Huawei主导名不是本文主体，需更一般的芯片管制命名。"
+  },
+  {
+    "doc": "D047",
+    "quote": "American companies and citizens are banned from carrying out economic transactions with them.",
+    "note": "新疆生产建设兵团与两名官员的交易限制明确；评论反对美方政策并批评中方，不将评论中的指控当已核实事实。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D048",
+    "quote": "targeted sanctions on four individuals implicated in grave human rights violations during Sri Lanka’s armed conflict.",
+    "note": "英国对斯里兰卡四名个人的资产冻结及旅行禁令，属于域外定向制裁；欢迎立场来自侨团和人权组织。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "China/Hong Kong和Russia命名都不贴合斯里兰卡对象；BERTopic留未知比强行指定国家更稳妥。"
+  },
+  {
+    "doc": "D049",
+    "quote": "The sanctions will freeze all US assets belonging to Ivanishvili.",
+    "note": "美国对格鲁吉亚个人资产冻结；俄罗斯是政治关联和财富背景，不是该措施的直接目标国。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "全文片段加拿大/特朗普主题无据；俄罗斯类只捕捉关联背景，不能据此生成对俄政策。"
+  },
+  {
+    "doc": "D050",
+    "quote": "The US Government has since imposed sanctions on cotton from Xinjiang.",
+    "note": "主体是Gap可持续棉采购与环境治理；只有一处明确新疆政策背景。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "unsupported",
+      "semantic_segments": "unsupported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "AI/Nvidia和加拿大/特朗普主题均无正文依据；应保留可持续采购背景或未知，不强归芯片和加美关税。"
+  },
+  {
+    "doc": "D051",
+    "quote": "China has decided to impose sanctions on two senior executives of American firms involved in the latest U.S. arms sales to Taiwan",
+    "note": "对两位高管而非全美国；工具未说明，不能补资产冻结。反对军售不等于反对自己宣布的制裁。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "台海军售类更贴切，Hong Kong/Xinjiang主导粗类需要更宽泛的涉华定向制裁命名。"
+  },
+  {
+    "doc": "D052",
+    "quote": "introduced a bill along with Republicans Rick Scott",
+    "note": "参议员提出处罚俄对华油运保险/登记实体的法案，不是参院已通过或政府已实施。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "油气制裁主题相关，但Iran主导名称与本篇中俄对象不符；不得把伊朗自动当受制裁国。"
+  },
+  {
+    "doc": "D053",
+    "quote": "China announced a 80.5% levy on barley exports starting May 19.",
+    "note": "明确中对澳大麦关税与四厂牛肉限制；澳方寻找替代买家/WTO申诉不是反向制裁。调查起因与疫情政治动机是不同层次，不能据文章并置认定因果。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D054",
+    "quote": "a prohibition is also introduced on the export to Russia of designated goods",
+    "note": "加拿大新增定向制裁及特定物项出口禁令明确，对俄背景不进入七国双边主统计。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "TF-IDF的China主导标签不合适；BERTopic留未知须计覆盖不足，不当作无关。"
+  },
+  {
+    "doc": "D055",
+    "quote": "China introduced export controls, which went into effect on September 1, on certain types of drones and equipment",
+    "note": "重点是无人机出口限制与乌克兰采购受阻，及美对11家中国公司列名；关于帮助俄方或迫使乌投降是受访者推断，不当作已证事实。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "AI/Nvidia芯片类只覆盖泛技术管制，缺少无人机供应链主题；不得把无人机物项改写为芯片措施。"
+  },
+  {
+    "doc": "D056",
+    "quote": "The United States, Canada, Britain and the European Union announced further sanctions against Russia",
+    "note": "战况报道包含真实制裁信号，但个人冻结、签证、尚未执行的SWIFT诉求分开；伤亡数字注明各方声称。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "supported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "俄罗斯相关成立，加拿大/特朗普片段类明显过宽，不能由加拿大作为制裁方推成加美关税。"
+  },
+  {
+    "doc": "D057",
+    "quote": "announced new visa restrictions on Chinese officials",
+    "note": "全文仅明确签证限制，不认定经济制裁；语义主题相关不等于政策经济资格。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "unassigned",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "无经济证据单元而保留未分配是合理处理，不应为了覆盖率强补动作。"
+  },
+  {
+    "doc": "D058",
+    "quote": "outright bans on imports of certain Canadian goods.",
+    "note": "本文明确的是特定商品禁运并回顾关税，不是所有加拿大商品禁运；金额和范围只作为报道内容，不把本次阅读当官方法律核验。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "五类均抓住加美贸易限制，但tariffs命名应涵盖进口禁令与采购排除，不能把措施统一写作加税。"
+  },
+  {
+    "doc": "D059",
+    "quote": "supplying precursor chemicals to drug cartels in Mexico",
+    "note": "芬太尼前体跨境制裁与刑事起诉不同措施；对象含中国实体、个人及危地马拉经纪人，不将墨西哥市场背景当直接国家目标。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "unsupported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "BERTopic芬太尼类最贴切；加拿大/特朗普与俄伊类不能解释本篇对象，证据分到Russia亦属污染。"
+  },
+  {
+    "doc": "D060",
+    "quote": "AUKUS emerged in 2021, initiated in Canberra as a response to economic and diplomatic sanctions imposed on Australia by China in 2020.",
+    "note": "主要讨论新西兰ANZAC/AUKUS联盟路径，2020年制裁仅背景；加入安全安排不构成经济制裁。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "整篇强归中澳贸易遗漏新西兰安全政策；证据窗口针对旧制裁背景归中澳可接受。"
+  },
+  {
+    "doc": "D061",
+    "quote": "a 73.6 per cent anti-dumping tariff and a 6.9 per cent anti-subsidy tariff",
+    "note": "总税率80.5%明确；澳方不贸易报复与既往对华反倾销分开。把政治和经济目标分开是作者主张，不是两政府已经达成新协议。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D062",
+    "quote": "an 80.5 per cent levy on barley exports starting on Tuesday.",
+    "note": "中澳大麦措施与特朗普对WHO资金威胁是不同主体/对象；疫情起源和政治因果指控保留报道归属。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "全文片段新增Hong Kong/Xinjiang、台湾军事和加拿大主题，正文无对应政策；长篇背景导致多主题过度扩张。"
+  },
+  {
+    "doc": "D063",
+    "quote": "blocked any US assets of seven deputy directors of the Liaison Office",
+    "note": "资产冻结明确，商业风险提示本身不等于禁商令；企业迁移调查是意向，不是实际全部退出。标题â€字符损坏需派生显示修复，正文无同类损坏。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "主要香港主题充分；台湾主题未被本文支持，不能据泛涉华表述扩充政策地域。",
+    "issue": "mojibake_title"
+  },
+  {
+    "doc": "D064",
+    "quote": "all property of the three individuals and companies that fall under U.S. jurisdiction is frozen.",
+    "note": "腐败/跨国犯罪定向冻结；国籍、机构所在地与政策目标需分开，不等同于对企业注册国全面制裁。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unsupported"
+    },
+    "topic_note": "BERTopic的cyber/hackers主题没有依据，14K是有组织犯罪而非本文报告的网络攻击；Russia整篇类也未贴切。"
+  },
+  {
+    "doc": "D065",
+    "quote": "The funds were frozen for years in South Korea as part of US sanctions imposed in 2018",
+    "note": "冻结在韩国不代表韩国是制裁发起方。受限用途的60亿美元释放为缓和，不是向伊朗无条件赠款；欧洲延续导弹限制另列。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D066",
+    "quote": "Canadian Prime Minister Justin Trudeau announced that Ottawa will also impose economic sanctions",
+    "note": "泽连斯基转述各国宣布，部分为将来实施。停止北溪二号启动与银行/个人制裁属于不同主体工具。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "Russia/Ukraine明确；China主导TF-IDF名称不贴切。"
+  },
+  {
+    "doc": "D067",
+    "quote": "Japan’s Foreign Ministry on Tuesday imposed additional sanctions on North Korea",
+    "note": "主旨朝鲜炮击及日本对朝实体制裁，朝鲜不在核心七国；炮击和军事演习不是经济措施。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "unsupported",
+      "semantic_segments": "unsupported",
+      "semantic_evidence": "unsupported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "四种粗粒度方法用China/Russia/Iran/Taiwan类代替朝鲜议题；仅BERTopic半岛类准确。"
+  },
+  {
+    "doc": "D068",
+    "quote": "It’s not clear if the trading involved oil",
+    "note": "对香港公司/中国个人及黎巴嫩、科威特融资者的具名群体制裁与石油市场背景分开，不能把本文不确定的贸易内容定为石油措施。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "伊朗制裁与石油背景主题相关，但主题名不能作为动作工具事实。"
+  },
+  {
+    "doc": "D069",
+    "quote": "Wang and Lavrov agreed to “work together against sanctions.”",
+    "note": "中俄合作反对制裁及去美元化建议不等于已经实施对美经济反制；人权制裁和纳瓦利内制裁是不同目标。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "涉华人权和俄方制裁有据；台湾军事标签没有相称依据。"
+  },
+  {
+    "doc": "D070",
+    "quote": "the company is used by Vičiūnai Group to export goods to Russia.",
+    "note": "欧洲对俄限制与企业涉嫌规避措施的调查；商品编码、豁免和是否违法仍待调查，不把记者发现直接当裁决。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "supported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "俄制裁供应链成立；加拿大/特朗普子主题无据，China主导名不适合立陶宛企业案例。"
+  },
+  {
+    "doc": "D071",
+    "quote": "measures that will freeze both movable and immovable assets",
+    "note": "资产冻结与旅行禁令明确，当前与旧12家承包商分开。正文后半重复、姓名疑有转写错误；保留来源写法，不自动归并规范人名。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "台湾军售类贴切，香港人权主导的粗类名称不贴切。",
+    "quality": "duplicated_tail"
+  },
+  {
+    "doc": "D072",
+    "quote": "six Chinese enterprises, three Russian enterprises, one Iraqi enterprise and one Turkish enterprise",
+    "note": "多国企业受到美国措施，不能把俄罗斯三家当作全文唯一对象；中方反对不等于已实施反向限制。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "Russia细类只覆盖一部分对象，台湾/香港等关键词不得当动作事实。"
+  },
+  {
+    "doc": "D073",
+    "quote": "The United States urges the reversal of the sanctions and stands shoulder-to-shoulder with Israel.",
+    "note": "美方反对盟国针对以色列两位内阁成员的措施；不是美国新增对以制裁，工具未明不补资产冻结。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "unsupported",
+      "semantic_segments": "unsupported",
+      "semantic_evidence": "unsupported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "以色列类正确；中国、俄伊粗类均误导，不能只靠sanctions一词强配国家。"
+  },
+  {
+    "doc": "D074",
+    "quote": "that country halted soybean purchases in response to President Donald Trump‘s ongoing trade war.",
+    "note": "中美大豆采购及美财长表态；农场身份嘲讽不是关税工具，恢复购买仍为预期。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unsupported"
+    },
+    "topic_note": "全篇无加拿大政策，Canadian主导命名不适合；应归中美农业贸易背景或未知。"
+  },
+  {
+    "doc": "D075",
+    "quote": "including a 25% tax on most Canadian imports.",
+    "note": "主旨游客和商务出行下降，自发抵制不能当政府禁令；旧关税作为背景可保留，相关性不等于因果已证实。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "加美贸易背景有据，全文方法遗漏出行/民间行为主旨，不能由主题推算新增政策。"
+  },
+  {
+    "doc": "D076",
+    "quote": "most of the others operating state monopolies over alcohol sales",
+    "note": "多数省级国有渠道停售是政府层面限制，区别私人抵制。清库存捐款与恢复补货不同，不把所有库存销售写为解除进口限制。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "加美贸易限制主题成立，但实际工具是省级停售/采购限制，不只是关税。"
+  },
+  {
+    "doc": "D077",
+    "quote": "A senior Ukrainian lawmaker called on Wednesday for the United States to impose secondary sanctions",
+    "note": "乌克兰议员要求美国制裁，不是美国政府已有决定；历史对伊次级制裁与未来中印请求分开。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "China/Russia能源制裁类相关；Canada/Trump段类无据，Iran窗口仅历史例子，不代表当前主要对象。"
+  },
+  {
+    "doc": "D078",
+    "quote": "In September 2018, then US President Donald J. Trump issued an Executive Order",
+    "note": "印度独立外交观点为主，李尚福/EDD制裁明确为2018年，不能因为2023会晤重新计数。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "中国军事外交背景成立，但香港人权名称不符合该历史军购案例；印度外交主旨需单独阅读说明。"
+  },
+  {
+    "doc": "D079",
+    "quote": "Washington restricted foreign manufacturers using US chipmaking equipment from selling semiconductors",
+    "note": "社论类比美国种族歧视与对华企业限制，不能把抗议活动算政策措施。存在半导体供应及33家清单背景，但非全文唯一议题。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "加拿大主题无据，全文种族歧视/社会抗议主旨被粗类遗漏；证据窗口抓住华为管制。"
+  },
+  {
+    "doc": "D080",
+    "quote": "supplying missile-applicable items for Pakistan’s ballistic missile programme",
+    "note": "直接被制裁的是三家中国公司，巴基斯坦是军用物项目的背景；没有Nvidia芯片措施。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "unsupported",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "BERTopic巴基斯坦导弹类准确；AI/Nvidia类错误把一般军民两用物项变成芯片主题。"
+  },
+  {
+    "doc": "D081",
+    "quote": "The trio of tariffs bring the total duties on their products to 76.5 per cent",
+    "note": "小企业停销与消费者抵制是私人应对，不作加拿大政府反制；CUSMA商品归类豁免不自动当新政策解除。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D082",
+    "quote": "Foreign financial institutions that knowingly conduct significant transactions",
+    "note": "对列名官员交易的次级金融风险有条件性，不能把全球机构都列为已受处罚。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D083",
+    "quote": "US sanctions were imposed in 2018",
+    "note": "油销量与资金可及性改善不等于美国已解除限制。2018和2019年旧措施不能在2022重计新增。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    }
+  },
+  {
+    "doc": "D084",
+    "quote": "Quoting unidentified analysts, it reported that China could restrict the US’s access to rare earths",
+    "note": "稀土限制为匿名分析师推测，已宣布的国防企业制裁工具未明；2010/2014年旧限制与WTO撤销分开，正文重复首段。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "稀土供应链不是Nvidia芯片；BERTopic稀土类最贴切。相对this week不可据转载可用日期强定政策日。"
+  },
+  {
+    "doc": "D085",
+    "quote": "including Iran's so-called morality police and its leadership",
+    "note": "加方宣布将实施，不是已经生效；本文无具体经济工具。以色列新闻网站不是政策目标国。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "partial",
+      "semantic_segments": "supported",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unsupported"
+    },
+    "topic_note": "BERTopic以色列类误配；加拿大对伊朗措施不应凭发布媒体所在地改变对象。"
+  },
+  {
+    "doc": "D086",
+    "quote": "China announced sanctions against four members of the United States Commission on International Religious Freedom",
+    "note": "主旨为国内网络宗教信息监管，不自动属于跨国经济限制；末段对美委员制裁是独立背景，工具未明。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "宗教/人权涉华议题相符，但主题相关不能作为国内监管进入经济制裁图的依据。"
+  },
+  {
+    "doc": "D087",
+    "quote": "enforce sanctions against North Korea.",
+    "note": "澳舰部署是执行既有UN对朝制裁，不等于当天新宣布经济制裁；推荐新闻中的普京不属于本文主体。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "unsupported",
+      "semantic_segments": "unsupported",
+      "semantic_evidence": "unsupported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "四种粗类均把半岛议题放进中国/俄伊类；BERTopic半岛类准确。"
+  },
+  {
+    "doc": "D088",
+    "quote": "a faction of the Sinaloa cartel known as the \"Chapitos,\"",
+    "note": "美国针对墨西哥个人、团伙及关联企业；悬赏逮捕、刑事处罚、恐怖组织列名与经济制裁不同，不能重复当多个经济升级。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "unsupported",
+      "semantic_segments": "unsupported",
+      "semantic_evidence": "unsupported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "只有芬太尼/墨西哥贩毒类贴切，俄罗斯、中国与加美关税粗类均无政策主体依据。"
+  },
+  {
+    "doc": "D089",
+    "quote": "four entities – three Chinese and one from Belarus",
+    "note": "美国定向措施针对中国/白俄罗斯实体，巴基斯坦是导弹项目关联方；美方否认外交裂痕不是解除措施。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "unsupported",
+      "semantic_bertopic": "supported"
+    },
+    "topic_note": "伊朗/石油证据主题无正文依据；BERTopic巴基斯坦导弹类贴切。"
+  },
+  {
+    "doc": "D090",
+    "quote": "China has reportedly drawn up a list of more Australian industries to target",
+    "note": "一页拼接两位作者的不同报道。前半媒体审查/脊灰叙事与后半中澳贸易新闻应分开，匿名消息列举未来行业不算已实施。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "partial"
+    },
+    "topic_note": "中澳只覆盖后半篇，整页主旨混合；Canada/Taiwan标签不能把偶然背景当主政策。",
+    "quality": "concatenated_distinct_articles",
+    "issue": "multi_article_page"
+  },
+  {
+    "doc": "D091",
+    "quote": "international sanctions cannot be applied to a Georgian citizen, unless there is a judgment of conviction issued by the Georgian court",
+    "note": "格鲁吉亚对本国人执行国际制裁的例外与美国对个人既有措施分开，不把此国内执行规则记为对美新经济制裁。",
+    "topics": {
+      "tfidf_document": "partial",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "俄罗斯关联制裁背景成立但主旨格鲁吉亚银行执行例外，不可由主题直接填俄罗斯为目标国。"
+  },
+  {
+    "doc": "D092",
+    "quote": "Illumina will remain on China’s “unreliable entities list,” however",
+    "note": "基因测序仪进口禁令拟于11月10日解除，11月7日报道时未生效；仍需审批且仍在清单，不是全面移出。",
+    "topics": {
+      "tfidf_document": "unsupported",
+      "semantic_document": "partial",
+      "semantic_segments": "partial",
+      "semantic_evidence": "partial",
+      "semantic_bertopic": "unsupported"
+    },
+    "topic_note": "基因测序不是AI芯片；中国不可靠实体清单不同于美国EO14032证券清单。加拿大主题也无据。"
+  },
+  {
+    "doc": "D093",
+    "quote": "It is not clear how far Washington will go",
+    "note": "美国对华双用途供俄的未来威胁、旧100多家列名与分析师银行假设分开；接触对话不等于已解除。",
+    "topics": {
+      "tfidf_document": "supported",
+      "semantic_document": "supported",
+      "semantic_segments": "supported",
+      "semantic_evidence": "supported",
+      "semantic_bertopic": "unassigned"
+    },
+    "topic_note": "军事外交、台海与涉华制裁有依据，但不能将粗类Hong Kong/Xinjiang关键词当本文具体事实。"
+  }
+]

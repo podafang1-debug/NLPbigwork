@@ -1,9 +1,0 @@
-{
-  "complete_1800_unique_documents": true,
-  "all_annotations_final_complete": true,
-  "all_evidence_exact_source_spans": true,
-  "all_graph_foreign_keys_valid": true,
-  "all_graph_edges_directed_nonself_pacific": true,
-  "all_feature_dates_on_or_before_asof": true,
-  "missing_labels_remain_unknown": true
-}

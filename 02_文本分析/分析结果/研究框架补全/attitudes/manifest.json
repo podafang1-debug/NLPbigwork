@@ -1,0 +1,66 @@
+{
+  "articles": 1800,
+  "actions": 2858,
+  "model": {
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "max_seq_length": 512,
+    "pooling": "token_count_weighted_chunks",
+    "device": "cuda",
+    "prompt": "none_for_symmetric_clustering"
+  },
+  "anchor_sha256": "75503f3c2b9dc5ff4ac84868e57a0cd2137a43b9f5d8242b492bf5543e4309ab",
+  "anchors": {
+    "sentiment": {
+      "negative": [
+        "The text expresses anger, criticism, concern and harmful consequences.",
+        "The report describes fear, losses, conflict and deterioration."
+      ],
+      "neutral": [
+        "The text neutrally reports facts and policy announcements.",
+        "The report provides factual information without emotional evaluation."
+      ],
+      "positive": [
+        "The text expresses approval, optimism, relief and beneficial consequences.",
+        "The report welcomes cooperation, agreement and improvement."
+      ]
+    },
+    "stance": {
+      "support": [
+        "The speaker supports imposing these economic restrictions on the target.",
+        "The speaker welcomes sanctions and argues these restrictions are justified."
+      ],
+      "oppose": [
+        "The speaker opposes these economic restrictions and calls for their removal.",
+        "The speaker condemns sanctions as unjustified and damaging."
+      ],
+      "descriptive": [
+        "The text reports the economic restrictions without expressing support or opposition.",
+        "The report states who imposed which measure on whom without evaluating it."
+      ]
+    }
+  },
+  "sentiment_labels": {
+    "negative": 704,
+    "positive": 345,
+    "uncertain": 709,
+    "neutral": 42
+  },
+  "stance_labels": {
+    "uncertain": 2839,
+    "descriptive": 4,
+    "support": 15
+  },
+  "strength_levels": {
+    "1": 303,
+    "2": 1169,
+    "None": 1377,
+    "3": 9
+  },
+  "margin_threshold": 0.025,
+  "threshold_tuned_on_test": false,
+  "stance_guard": "Explicit policy evaluation cues required for support/oppose; conflicting cues or disagreement abstain.",
+  "validated_classifier": false,
+  "human_accuracy": null,
+  "boundary": "Exploratory zero-shot similarity and transparent rubric. Neither pretrained embeddings nor ordinal proposals establish correctness."
+}

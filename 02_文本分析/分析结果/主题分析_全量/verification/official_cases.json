@@ -1,0 +1,90 @@
+{
+  "checked_on": "2026-11-07",
+  "cases": [
+    {
+      "finding_id": "F1",
+      "news_claim_stage": "in_force",
+      "doc_id": "2b8941c0deebd72231aa2eed8aeea70e4d3fd4425ea987b3319c42e8df987314",
+      "news_available_date": "2026-09-29",
+      "status": "core_event_supported_scope_limited",
+      "source_title": "Proclamation: Excluding Certain Canadian Products From Importation",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/09/excluding-certain-canadian-alcoholic-beverages-from-importation-into-the-united-states-in-response-to-continued-discrimination-against-the-commerce-of-the-united-states-with-respect-to-alcoholic-bever/",
+      "source_published_date": "2026-09-08",
+      "source_locator": "operative paragraph (1), (2), (3)",
+      "short_quote": "certain alcoholic beverages that are products of Canada",
+      "official_effective_date": "2026-09-29",
+      "supported_summary": "公告规定，附件覆盖的特定加拿大酒类自2026年9月29日东部时间起被排除进口；并非所有加拿大酒类的一概禁售。",
+      "report_wording": "该新闻中的限制措施有官方公告支持，准确表述为附件覆盖的特定加拿大酒类进口限制。它不同于2025年关税，也不同于2026年7月先行宣布的附加税。",
+      "unverified_parts": [
+        "新闻中的8亿美元金额",
+        "四升包装豁免的具体税号范围，本次未核查附件",
+        "未全面检索后续修订，不作为当前进口合规判断"
+      ],
+      "cause_support": "Official rationale is the issuing government's stated rationale, not independently proven causation.",
+      "asof_support": "date_level_only",
+      "later_than_news": false,
+      "core_event_supported": true,
+      "usable_as_news_date_official_evidence": true,
+      "same_day_requires_intraday_check": false,
+      "independent_human_gold": false,
+      "assignment_changed": false
+    },
+    {
+      "finding_id": "F2",
+      "news_claim_stage": "relief",
+      "doc_id": "07c15b825dfa100766c33c95c635b2bcb7cd5a667cf155906215aeae9bf6575b",
+      "news_available_date": "2024-05-30",
+      "status": "core_event_supported_cause_not_established",
+      "source_title": "China lifts suspensions on five meat establishments",
+      "source_url": "https://www.trademinister.gov.au/minister/don-farrell/media-release/china-lifts-suspensions-five-meat-establishments",
+      "source_published_date": "2024-05-30",
+      "source_locator": "opening paragraph and release date",
+      "short_quote": "suspension of five meat processing establishments has been lifted with immediate effect",
+      "official_effective_date": null,
+      "supported_summary": "澳大利亚官方于2024年5月30日确认五家肉类加工机构的暂停措施已解除，并说明立即生效。",
+      "report_wording": "该例应表述为五家肉类加工机构暂停措施的解除，属于缓和，不是全体澳大利亚牛肉出口无条件放开。官方发布日期不能用来精确确定新闻所述前一夜的解除时点。",
+      "unverified_parts": [
+        "新闻对暂停措施政治起因的因果解释",
+        "所有牛肉出口限制均已解除的推论",
+        "精确到2024年5月29日晚的生效时刻"
+      ],
+      "cause_support": "not_established_by_this_release",
+      "asof_support": "same_calendar_day_intraday_order_unknown",
+      "later_than_news": false,
+      "core_event_supported": true,
+      "usable_as_news_date_official_evidence": false,
+      "same_day_requires_intraday_check": true,
+      "independent_human_gold": false,
+      "assignment_changed": false
+    },
+    {
+      "finding_id": "F3",
+      "news_claim_stage": "preparation",
+      "doc_id": "046f21a414d418536a5352802a30e53a09bfcc4cc7417d3172448f514c1eaa60",
+      "news_available_date": "2023-06-28",
+      "status": "news_signal_only_later_official_context",
+      "source_title": "Commerce Strengthens Restrictions on Advanced Computing Semiconductors",
+      "source_url": "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment",
+      "source_published_date": "2023-10-17",
+      "source_locator": "release date and Advanced Computing Chips Rule effective-date paragraph",
+      "short_quote": "Effective date for this rule will be November 16, 2023",
+      "official_effective_date": "2023-11-16",
+      "supported_summary": "BIS在2023年10月17日发布后续规则更新，先进计算芯片规则所列生效日为11月16日。",
+      "report_wording": "6月28日文章仅作媒体报道的准备信号。10月官方材料仅提供后续背景，不能证明6月已实施，也不能独立确认媒体当时所称内部讨论。公告中不同规则的生效日期不同，不泛化11月16日至全部规则。",
+      "unverified_parts": [
+        "6月28日内部讨论的确切内容",
+        "媒体关于股价变动的因果解释",
+        "后续规则与6月传闻的完整同一性"
+      ],
+      "cause_support": "not_established",
+      "asof_support": "later_context_not_available_at_news_date",
+      "later_than_news": true,
+      "core_event_supported": false,
+      "usable_as_news_date_official_evidence": false,
+      "same_day_requires_intraday_check": false,
+      "independent_human_gold": false,
+      "assignment_changed": false
+    }
+  ],
+  "boundary": "Three representative cases only. No claim that all articles or population coverage are validated."
+}

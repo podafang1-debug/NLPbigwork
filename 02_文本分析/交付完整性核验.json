@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-09",
+  "scope": "第二层NLP交付；文件内容说明其位于上游新闻与下游预测之间，具体人员姓名未记录",
+  "directory": "02_文本分析\\原始抽取",
+  "manifest_files": 40,
+  "matches_manifest": 40,
+  "missing_manifest_files": [],
+  "changed_manifest_files": [],
+  "git_original_paths_present": 60,
+  "git_original_paths_missing": [],
+  "archive_present": true,
+  "archive_sha256": "d872da4f1f9818a3fad200e3f31cc205f63aa968726d5dcc2b593e730e702117",
+  "archive_corrupt_entry": null,
+  "archive_entries": 41
+}

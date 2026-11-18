@@ -1,0 +1,12 @@
+{
+  "n_units": 1233,
+  "topics": 6,
+  "outlier_fraction": 0.0,
+  "min_cluster_size": 108,
+  "max_cluster_size": 419,
+  "silhouette_own_space": 0.12230055034160614,
+  "boundary": "Silhouettes from different representations/granularities are not head-to-head quality scores.",
+  "articles": 1233,
+  "assigned_articles": 1233,
+  "elapsed_seconds": 243.482
+}

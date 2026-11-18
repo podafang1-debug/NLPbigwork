@@ -1,0 +1,957 @@
+[
+  {
+    "doc_id": "b3a25bd4ed62209b90b8d63069b734850bcf534eded671f18aa0ecb79700747c",
+    "title": "China refuses to export food from USA for Hong Kong",
+    "suggested_reading_label": "农产品采购与香港政策的复合报道",
+    "error_or_boundary": "mixed_topics",
+    "note": "存在农产品采购与香港政策两个议题；密度聚类拒分配不等于无关。保留为复合案例，不强制塞入单个主题。",
+    "quote": "Chinese state-owned companies have suspended the purchases of American food",
+    "start": 0,
+    "end": 75,
+    "available_date": "2020-06-02",
+    "source": "assistant_fulltext_development_audit",
+    "is_human_gold": false,
+    "original_topics": [],
+    "assignment_changed": false,
+    "original_actions": [
+      {
+        "action_id": "act_ac2095b62f6282ae1730",
+        "doc_id": "b3a25bd4ed62209b90b8d63069b734850bcf534eded671f18aa0ecb79700747c",
+        "candidate_rank": 704,
+        "source_url": "https://www.pravdareport.com/world/144627-usa_china_hong_kong/",
+        "article_title": "China refuses to export food from USA for Hong Kong",
+        "publication_date": "2020-06-02",
+        "available_date": "2020-06-02",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "CHN",
+        "target_country_code": "USA",
+        "target_scope": "country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": true,
+        "graph_exclusion_reasons": [],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "implemented",
+          "imposer": "China",
+          "imposer_country_iso3": "CHN",
+          "target_entity": "American food products (pork and soybeans)",
+          "target_entity_type": "product",
+          "target_entity_country_iso3": "USA",
+          "target_country": "United States",
+          "target_country_iso3": "USA",
+          "measure_types": [
+            "trade_restriction"
+          ],
+          "industry_or_product": [
+            "pork",
+            "soybeans"
+          ],
+          "is_new_or_upgrade": "yes",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "unknown",
+          "speaker": null,
+          "attribution": "media_narration",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Chinese state-owned companies have suspended the purchases of American food in response to Washington's decision to strip Hong Kong of its privileged bilateral trade status.",
+              "start": 0,
+              "end": 173
+            },
+            {
+              "quote": "Chinese state-owned companies received instructions from the PRC authorities to stop purchasing pork and soybeans products from the United States as part of the first phase of the deal between the two countries.",
+              "start": 523,
+              "end": 734
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": "evt_2af5b7fc91833abf57c2"
+      },
+      {
+        "action_id": "act_8ea4284809b67b374876",
+        "doc_id": "b3a25bd4ed62209b90b8d63069b734850bcf534eded671f18aa0ecb79700747c",
+        "candidate_rank": 704,
+        "source_url": "https://www.pravdareport.com/world/144627-usa_china_hong_kong/",
+        "article_title": "China refuses to export food from USA for Hong Kong",
+        "publication_date": "2020-06-02",
+        "available_date": "2020-06-02",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": "HKG",
+        "target_scope": "country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": true,
+        "graph_exclusion_reasons": [],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Hong Kong",
+          "target_entity_type": "country",
+          "target_entity_country_iso3": "HKG",
+          "target_country": "Hong Kong",
+          "target_country_iso3": "HKG",
+          "measure_types": [
+            "trade_restriction",
+            "export_control_or_entity_list"
+          ],
+          "industry_or_product": [
+            "dual-use technologies",
+            "customs clearance of goods"
+          ],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2020-05-29",
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Donald Trump",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "On May 29, Donald Trump announced that the United States would deprive Hong Kong of its privileged status and economic benefits, because, due to Beijing's actions, Hong Kong ceased to be a separate part of the PRC.",
+              "start": 999,
+              "end": 1213
+            },
+            {
+              "quote": "It goes about export control, the use of dual-use technologies, as well as the customs clearance of goods.",
+              "start": 1214,
+              "end": 1320
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": "evt_ae691bb159dde356f648"
+      },
+      {
+        "action_id": "act_02b28538283ca0d985f8",
+        "doc_id": "b3a25bd4ed62209b90b8d63069b734850bcf534eded671f18aa0ecb79700747c",
+        "candidate_rank": 704,
+        "source_url": "https://www.pravdareport.com/world/144627-usa_china_hong_kong/",
+        "article_title": "China refuses to export food from USA for Hong Kong",
+        "publication_date": "2020-06-02",
+        "available_date": "2020-06-02",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": null,
+        "target_scope": "unresolved",
+        "phase": "new_or_upgrade",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "target_outside_pacific_or_unknown",
+          "low_evidence_confidence",
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Chinese and Hong Kong officials",
+          "target_entity_type": "person",
+          "target_entity_country_iso3": null,
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2020-05-29",
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Donald Trump",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Donald Trump also announced sanctions against Chinese and Hong Kong officials, who, according to Washington, were directly or indirectly involved in infringing on the autonomy of Hong Kong as a Special Administrative Region of the PRC.",
+              "start": 1418,
+              "end": 1653
+            }
+          ],
+          "confidence": "low"
+        },
+        "event_id": null
+      },
+      {
+        "action_id": "act_9fecc1efe0b3971dab3e",
+        "doc_id": "b3a25bd4ed62209b90b8d63069b734850bcf534eded671f18aa0ecb79700747c",
+        "candidate_rank": 704,
+        "source_url": "https://www.pravdareport.com/world/144627-usa_china_hong_kong/",
+        "article_title": "China refuses to export food from USA for Hong Kong",
+        "publication_date": "2020-06-02",
+        "available_date": "2020-06-02",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": "CHN",
+        "target_scope": "country",
+        "phase": "historical",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "historical_or_context_only"
+        ],
+        "action": {
+          "action_type": "historical_reference",
+          "status": "historical",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Chinese imports",
+          "target_entity_type": "product",
+          "target_entity_country_iso3": "CHN",
+          "target_country": "China",
+          "target_country_iso3": "CHN",
+          "measure_types": [
+            "tariff"
+          ],
+          "industry_or_product": [
+            "Chinese imports"
+          ],
+          "is_new_or_upgrade": "no",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "unknown",
+          "speaker": null,
+          "attribution": "media_narration",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Under the terms of the deal, which was concluded in January, China was supposed to increase the volume of purchases in exchange for Washington's refusal to hold the last round of tariffs raise and agreement to halve (down to 7.5%) the tariff for Chinese imports in the amount of $112 billion.",
+              "start": 1780,
+              "end": 2072
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      }
+    ]
+  },
+  {
+    "doc_id": "6824254f49291c7d054064b9c7db1b0a9d057b80903c06060f14cdf245d8702f",
+    "title": "U.S. imposes new Iran sanctions over human rights violations",
+    "suggested_reading_label": "伊朗人权定向制裁",
+    "error_or_boundary": "outside_core7_context",
+    "note": "明确涉及制裁，但工具部分未说明；属于七国范围外背景，不能把它补进七国政策发生率。",
+    "quote": "The United States blacklisted several Iranian officials",
+    "start": 0,
+    "end": 55,
+    "available_date": "2020-09-25",
+    "source": "assistant_fulltext_development_audit",
+    "is_human_gold": false,
+    "original_topics": [],
+    "assignment_changed": false,
+    "original_actions": [
+      {
+        "action_id": "act_c1f5452b2c0f78559dd9",
+        "doc_id": "6824254f49291c7d054064b9c7db1b0a9d057b80903c06060f14cdf245d8702f",
+        "candidate_rank": 1418,
+        "source_url": "https://vestnikkavkaza.net/news/U-S-imposes-new-Iran-sanctions-over-human-rights-violations.html",
+        "article_title": "U.S. imposes new Iran sanctions over human rights violations",
+        "publication_date": "2020-09-25",
+        "available_date": "2020-09-25",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": "IRN",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "target_outside_pacific_or_unknown",
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Judge Seyyed Mahmoud Sadati, Judge Mohammad Soltani, Branch 1 of the Revolutionary Court of Shiraz, Adel Abad, Orumiyeh, and Vakilabad Prisons",
+          "target_entity_type": "entity_or_company",
+          "target_entity_country_iso3": "IRN",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "unknown",
+          "speaker": "Mike Pompeo",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Secretary of State Mike Pompeo in a statement said the United States imposed sanctions on Judge Seyyed Mahmoud Sadati, Judge Mohammad Soltani, Branch 1 of the Revolutionary Court of Shiraz, and Adel Abad, Orumiyeh, and Vakilabad Prisons.",
+              "start": 232,
+              "end": 469
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      },
+      {
+        "action_id": "act_e76afb18ce41506ad309",
+        "doc_id": "6824254f49291c7d054064b9c7db1b0a9d057b80903c06060f14cdf245d8702f",
+        "candidate_rank": 1418,
+        "source_url": "https://vestnikkavkaza.net/news/U-S-imposes-new-Iran-sanctions-over-human-rights-violations.html",
+        "article_title": "U.S. imposes new Iran sanctions over human rights violations",
+        "publication_date": "2020-09-25",
+        "available_date": "2020-09-25",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": "IRN",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "target_outside_pacific_or_unknown",
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Iranian officials and entities including the judge who sentenced Navid Afkari",
+          "target_entity_type": "mixed",
+          "target_entity_country_iso3": "IRN",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "unknown",
+          "speaker": "Elliott Abrams",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "later today the United States will announce sanctions on several Iranian officials and entities including the judge who sentenced Navid Afkari to death",
+              "start": 847,
+              "end": 998
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      },
+      {
+        "action_id": "act_6a91536727d6924d3a32",
+        "doc_id": "6824254f49291c7d054064b9c7db1b0a9d057b80903c06060f14cdf245d8702f",
+        "candidate_rank": 1418,
+        "source_url": "https://vestnikkavkaza.net/news/U-S-imposes-new-Iran-sanctions-over-human-rights-violations.html",
+        "article_title": "U.S. imposes new Iran sanctions over human rights violations",
+        "publication_date": "2020-09-25",
+        "available_date": "2020-09-25",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": "IRN",
+        "target_scope": "entity_country",
+        "phase": "historical",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "target_outside_pacific_or_unknown",
+          "historical_or_context_only",
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "historical_reference",
+          "status": "historical",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Iran's defense ministry and others involved in its nuclear and weapons program",
+          "target_entity_type": "mixed",
+          "target_entity_country_iso3": "IRN",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [
+            "defense",
+            "nuclear",
+            "weapons"
+          ],
+          "is_new_or_upgrade": "no",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "unknown",
+          "speaker": null,
+          "attribution": "media_narration",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Earlier this week, Washington imposed new sanctions on Iran’s defense ministry and others involved in its nuclear and weapons program",
+              "start": 1439,
+              "end": 1572
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      }
+    ]
+  },
+  {
+    "doc_id": "911ee0a9193425891281122fb6f57edb0d3ec69dbee1b4568216585b52fa1d59",
+    "title": "Following suit | Canada imposes sanctions on four Israelis",
+    "suggested_reading_label": "加拿大对以色列个人的交易限制",
+    "error_or_boundary": "outside_core7_context",
+    "note": "与以巴议题有联系，但直接目标是个人；需保留实体范围，未知聚类结果不改为负例。",
+    "quote": "These measures will impose a prohibition on dealings",
+    "start": 1243,
+    "end": 1295,
+    "available_date": "2024-05-16",
+    "source": "assistant_fulltext_development_audit",
+    "is_human_gold": false,
+    "original_topics": [],
+    "assignment_changed": false,
+    "original_actions": [
+      {
+        "action_id": "act_5fd4b507e48ce3be6947",
+        "doc_id": "911ee0a9193425891281122fb6f57edb0d3ec69dbee1b4568216585b52fa1d59",
+        "candidate_rank": 1410,
+        "source_url": "http://www.israelnationalnews.com/news/390085",
+        "article_title": "Following suit | Canada imposes sanctions on four Israelis",
+        "publication_date": "2024-05-16",
+        "available_date": "2024-05-16",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "CAN",
+        "target_country_code": "ISR",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "target_outside_pacific_or_unknown"
+        ],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "Canada",
+          "imposer_country_iso3": "CAN",
+          "target_entity": "David Chai Chasdai, Yinon Levi, Zvi Bar Yosef, and Moshe Sharvit",
+          "target_entity_type": "person",
+          "target_entity_country_iso3": "ISR",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "other_economic"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2024-05-16",
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Mélanie Joly",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Canadian Minister of Foreign Affairs Mélanie Joly announced on Thursday that Canada would be imposing sanctions on individuals she deemed as \"extremist Israeli settlers.\"",
+              "start": 0,
+              "end": 170
+            },
+            {
+              "quote": "The Ministry listed four Israeli citizens who will be targeted by the sanctions: David Chai Chasdai, Yinon Levi, Zvi Bar Yosef, and Moshe Sharvit.",
+              "start": 827,
+              "end": 973
+            },
+            {
+              "quote": "These measures will impose a prohibition on dealings related to the listed individuals and render them inadmissible to Canada under the Immigration and Refugee Protection Act.",
+              "start": 1243,
+              "end": 1418
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      }
+    ]
+  },
+  {
+    "doc_id": "5fc47e6a96d797015c0f403adbc238681a2d2d548940cb6e67a1c10e833b5033",
+    "title": "Japan to WTO: China’s Seafood Ban Over Fukushima Wastewater Release Is Unacceptable",
+    "suggested_reading_label": "日本水产品进口限制与争端",
+    "error_or_boundary": "underrepresented_issue",
+    "note": "提示十九主题仍未覆盖所有具体议题。保留为水产品限制补充案例；一次抽查不能证明全体缺少该主题。",
+    "quote": "over China's ban on seafood from Japan",
+    "start": 122,
+    "end": 160,
+    "available_date": "2023-09-06",
+    "source": "assistant_fulltext_development_audit",
+    "is_human_gold": false,
+    "original_topics": [],
+    "assignment_changed": false,
+    "original_actions": [
+      {
+        "action_id": "act_183708e99528a0779bd0",
+        "doc_id": "5fc47e6a96d797015c0f403adbc238681a2d2d548940cb6e67a1c10e833b5033",
+        "candidate_rank": 602,
+        "source_url": "http://www.hngn.com/articles/251850/20230906/japan-wto-china-s-seafood-ban-over-fukushima-wastewater-release.htm",
+        "article_title": "Japan to WTO: China’s Seafood Ban Over Fukushima Wastewater Release Is Unacceptable",
+        "publication_date": "2023-09-06",
+        "available_date": "2023-09-06",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "CHN",
+        "target_country_code": "JPN",
+        "target_scope": "country",
+        "phase": "historical",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "historical_or_context_only"
+        ],
+        "action": {
+          "action_type": "historical_reference",
+          "status": "implemented",
+          "imposer": "China",
+          "imposer_country_iso3": "CHN",
+          "target_entity": "Japan",
+          "target_entity_type": "country",
+          "target_entity_country_iso3": "JPN",
+          "target_country": "Japan",
+          "target_country_iso3": "JPN",
+          "measure_types": [
+            "trade_restriction"
+          ],
+          "industry_or_product": [
+            "seafood",
+            "aquatic products"
+          ],
+          "is_new_or_upgrade": "no",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "unknown",
+          "speaker": null,
+          "attribution": "media_narration",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "China's ban on seafood from Japan after the release of filtered water from the Fukushima nuclear facility",
+              "start": 127,
+              "end": 232
+            },
+            {
+              "quote": "China notified the WTO on August 31 that it was taking procedures to halt Japanese aquatic imports.",
+              "start": 289,
+              "end": 388
+            }
+          ],
+          "confidence": "high"
+        },
+        "event_id": null
+      }
+    ]
+  },
+  {
+    "doc_id": "5023cca3d6052b8a88c93692dad4d05c18a442b27c43bec42a379a022149b4ac",
+    "title": "Japan imposes sanctions on 12 individuals, 36 entities from Russia",
+    "suggested_reading_label": "日本对俄出口和资产限制",
+    "error_or_boundary": "multitool_event",
+    "note": "短文同时包含出口限制和资产冻结，不能仅凭一个主主题丢掉另一措施；证据和动作表均保留。",
+    "quote": "Tokyo has applied an export ban",
+    "start": 234,
+    "end": 265,
+    "available_date": "2024-03-01",
+    "source": "assistant_fulltext_development_audit",
+    "is_human_gold": false,
+    "original_topics": [],
+    "assignment_changed": false,
+    "original_actions": [
+      {
+        "action_id": "act_29dcf5d1b1023eb5376b",
+        "doc_id": "5023cca3d6052b8a88c93692dad4d05c18a442b27c43bec42a379a022149b4ac",
+        "candidate_rank": 1218,
+        "source_url": "https://interfax.com/newsroom/top-stories/99980/",
+        "article_title": "Japan imposes sanctions on 12 individuals, 36 entities from Russia",
+        "publication_date": "2024-03-01",
+        "available_date": "2024-03-01",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "JPN",
+        "target_country_code": "RUS",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "Japan",
+          "imposer_country_iso3": "JPN",
+          "target_entity": "12 individuals and 36 entities from Russia",
+          "target_entity_type": "mixed",
+          "target_entity_country_iso3": "RUS",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2024-03-01",
+          "effective_date": "2024-03-31",
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Japanese Foreign Ministry",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Japan has imposed sanctions on 12 individuals and 36 entities from Russia, the Japanese Foreign Ministry said.",
+              "start": 123,
+              "end": 233
+            },
+            {
+              "quote": "The measures are due to take effect on March 31.",
+              "start": 1389,
+              "end": 1437
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      },
+      {
+        "action_id": "act_bd76d7e6d68c84716e43",
+        "doc_id": "5023cca3d6052b8a88c93692dad4d05c18a442b27c43bec42a379a022149b4ac",
+        "candidate_rank": 1218,
+        "source_url": "https://interfax.com/newsroom/top-stories/99980/",
+        "article_title": "Japan imposes sanctions on 12 individuals, 36 entities from Russia",
+        "publication_date": "2024-03-01",
+        "available_date": "2024-03-01",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "JPN",
+        "target_country_code": "RUS",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": true,
+        "graph_exclusion_reasons": [],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "Japan",
+          "imposer_country_iso3": "JPN",
+          "target_entity": "29 organizations including Kalashnikov Group, Izhmash, Almaz-Antey, Uralvagonzavod, Bazalt, Aviadvigatel, Neva Elektronika, Aeroscan, United Ship Building Corporation, NPO Avrova, Nudelman Precision Engineering Design Bureau",
+          "target_entity_type": "entity_or_company",
+          "target_entity_country_iso3": "RUS",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "trade_restriction"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2024-03-01",
+          "effective_date": "2024-03-31",
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Japanese Foreign Ministry",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Tokyo has applied an export ban on an additional 29 organizations, including Kalashnikov Group, Izhmash, Almaz-Antey, Uralvagonzavod, Bazalt, Aviadvigatel, Neva Elektronika, Aeroscan, the United Ship Building Corporation, NPO Avrova and the Nudelman Precision Engineering Design Bureau.",
+              "start": 234,
+              "end": 520
+            },
+            {
+              "quote": "The measures are due to take effect on March 31.",
+              "start": 1389,
+              "end": 1437
+            }
+          ],
+          "confidence": "high"
+        },
+        "event_id": "evt_7240c639ecdaa7132938"
+      },
+      {
+        "action_id": "act_1dd073c67da97d4ef2ca",
+        "doc_id": "5023cca3d6052b8a88c93692dad4d05c18a442b27c43bec42a379a022149b4ac",
+        "candidate_rank": 1218,
+        "source_url": "https://interfax.com/newsroom/top-stories/99980/",
+        "article_title": "Japan imposes sanctions on 12 individuals, 36 entities from Russia",
+        "publication_date": "2024-03-01",
+        "available_date": "2024-03-01",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "JPN",
+        "target_country_code": "RUS",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": true,
+        "graph_exclusion_reasons": [],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "Japan",
+          "imposer_country_iso3": "JPN",
+          "target_entity": "Atomflot, Omsktransmash, NPO Echelon, State Transport Leasing Company",
+          "target_entity_type": "entity_or_company",
+          "target_entity_country_iso3": "RUS",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "financial_or_asset_freeze"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2024-03-01",
+          "effective_date": "2024-03-31",
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Japanese Foreign Ministry",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Atomflot, Omsktransmash, NPO Echelon and State Transport Leasing Company, whose head, Yevgeny Ditrikh, is also targeted by individual sanctions, have been added to a list of entities subject to asset freezes.",
+              "start": 521,
+              "end": 729
+            },
+            {
+              "quote": "The measures are due to take effect on March 31.",
+              "start": 1389,
+              "end": 1437
+            }
+          ],
+          "confidence": "high"
+        },
+        "event_id": "evt_c2d32689d5bbdf8c7740"
+      },
+      {
+        "action_id": "act_4fc432249d2d0d42e36a",
+        "doc_id": "5023cca3d6052b8a88c93692dad4d05c18a442b27c43bec42a379a022149b4ac",
+        "candidate_rank": 1218,
+        "source_url": "https://interfax.com/newsroom/top-stories/99980/",
+        "article_title": "Japan imposes sanctions on 12 individuals, 36 entities from Russia",
+        "publication_date": "2024-03-01",
+        "available_date": "2024-03-01",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "JPN",
+        "target_country_code": "RUS",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "Japan",
+          "imposer_country_iso3": "JPN",
+          "target_entity": "Tinkoff Bank",
+          "target_entity_type": "entity_or_company",
+          "target_entity_country_iso3": "RUS",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2024-03-01",
+          "effective_date": "2024-03-31",
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Japanese Foreign Ministry",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Tinkoff Bank has also been sanctioned.",
+              "start": 730,
+              "end": 768
+            },
+            {
+              "quote": "The measures are due to take effect on March 31.",
+              "start": 1389,
+              "end": 1437
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      },
+      {
+        "action_id": "act_08867e5b1cc74d12f1cb",
+        "doc_id": "5023cca3d6052b8a88c93692dad4d05c18a442b27c43bec42a379a022149b4ac",
+        "candidate_rank": 1218,
+        "source_url": "https://interfax.com/newsroom/top-stories/99980/",
+        "article_title": "Japan imposes sanctions on 12 individuals, 36 entities from Russia",
+        "publication_date": "2024-03-01",
+        "available_date": "2024-03-01",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "JPN",
+        "target_country_code": "RUS",
+        "target_scope": "entity_country",
+        "phase": "new_or_upgrade",
+        "graph_eligible": true,
+        "graph_exclusion_reasons": [],
+        "action": {
+          "action_type": "impose_or_announce",
+          "status": "announced",
+          "imposer": "Japan",
+          "imposer_country_iso3": "JPN",
+          "target_entity": "Irina Ageyeva, Irina Cherkasova, Muslim Khuchiyev, Mansur Soltayev, Artyom Uss, Konstantin Fedorenko, Vladimir Kovalenko, Vladimir Nechayev and others",
+          "target_entity_type": "person",
+          "target_entity_country_iso3": "RUS",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "financial_or_asset_freeze"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "yes",
+          "announced_date": "2024-03-01",
+          "effective_date": "2024-03-31",
+          "deadline_date": null,
+          "date_precision": "day",
+          "speaker": "Japanese Foreign Ministry",
+          "attribution": "official",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "Individual sanctions involving asset freezes have been introduced against a number of regional officials and the heads of enterprises, including Kaluga region children's rights commissioner Irina Ageyeva, Rostov region children's rights commissioner Irina Cherkasova, Chechnya's Prime Minister Muslim Khuchiyev, this region's ombudsman Mansur Soltayev, businessman Artyom Uss and others.",
+              "start": 769,
+              "end": 1156
+            },
+            {
+              "quote": "Artek international children's center director Konstantin Fedorenko, head of the Young Army movement's headquarters in Sevastopol Vladimir Kovalenko and Sevastopol State University Rector Vladimir Nechayev have also been sanctions.",
+              "start": 1157,
+              "end": 1388
+            },
+            {
+              "quote": "The measures are due to take effect on March 31.",
+              "start": 1389,
+              "end": 1437
+            }
+          ],
+          "confidence": "high"
+        },
+        "event_id": "evt_aaf7f63371b710403cf3"
+      }
+    ]
+  },
+  {
+    "doc_id": "e634676bb7bce0726b8ef20e5646e86a1f8e9baeea13cb866316f66ccd602638",
+    "title": "TASS: Li Shangfu appointed to the position of Chinese Defense Minister - BLiTZ",
+    "suggested_reading_label": "人事新闻中的历史制裁",
+    "error_or_boundary": "historical_background",
+    "note": "正文主线是人事任命，制裁是2018年历史背景；不可解释为报道当期新增政策。",
+    "quote": "In September 2018, the White House imposed sanctions",
+    "start": 576,
+    "end": 628,
+    "available_date": "2023-03-12",
+    "source": "assistant_fulltext_development_audit",
+    "is_human_gold": false,
+    "original_topics": [],
+    "assignment_changed": false,
+    "original_actions": [
+      {
+        "action_id": "act_5a1f1f4f69ffe267d4e1",
+        "doc_id": "e634676bb7bce0726b8ef20e5646e86a1f8e9baeea13cb866316f66ccd602638",
+        "candidate_rank": 1124,
+        "source_url": "https://www.weeklyblitz.net/news/tass-li-shangfu-appointed-to-the-position-of-chinese-defense-minister/",
+        "article_title": "TASS: Li Shangfu appointed to the position of Chinese Defense Minister - BLiTZ",
+        "publication_date": "2023-03-12",
+        "available_date": "2023-03-12",
+        "temporal_eligible": true,
+        "temporal_quality_flags": [],
+        "source_country": "USA",
+        "target_country_code": "CHN",
+        "target_scope": "entity_country",
+        "phase": "historical",
+        "graph_eligible": false,
+        "graph_exclusion_reasons": [
+          "historical_or_context_only",
+          "economic_instrument_not_specified"
+        ],
+        "action": {
+          "action_type": "historical_reference",
+          "status": "historical",
+          "imposer": "United States",
+          "imposer_country_iso3": "USA",
+          "target_entity": "Li Shangfu",
+          "target_entity_type": "person",
+          "target_entity_country_iso3": "CHN",
+          "target_country": null,
+          "target_country_iso3": null,
+          "measure_types": [
+            "uncertain"
+          ],
+          "industry_or_product": [],
+          "is_new_or_upgrade": "no",
+          "announced_date": null,
+          "effective_date": null,
+          "deadline_date": null,
+          "date_precision": "month",
+          "speaker": null,
+          "attribution": "media_narration",
+          "conditional_or_negated": false,
+          "response_to_action_ids": [],
+          "evidence": [
+            {
+              "quote": "In September 2018, the White House imposed sanctions on Li Shangfu, who at the time was in charge of the Weapons Directorate of the Joint Headquarters of the Central Military Commission of the People’s Republic of China.",
+              "start": 576,
+              "end": 796
+            },
+            {
+              "quote": "Li Shangfu is on the US sanctions list under the Countering America’s Adversaries Through Sanctions Act.",
+              "start": 797,
+              "end": 901
+            }
+          ],
+          "confidence": "medium"
+        },
+        "event_id": null
+      }
+    ]
+  }
+]

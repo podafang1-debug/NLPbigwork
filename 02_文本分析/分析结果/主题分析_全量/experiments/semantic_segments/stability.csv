@@ -1,0 +1,5 @@
+﻿scenario,seed,n_common_units,ARI_including_noise,ARI_both_assigned,both_assigned_fraction,feature_scope,removed_source
+random_seed,42,5126,0.8473269499455243,0.8473269499455243,1.0,,
+random_seed,137,5126,0.7659439960288444,0.7659439960288444,1.0,,
+remove_largest_source,,5023,0.8572043717527184,,,frozen_semantic_encoder,www.theepochtimes.com
+one_report_per_near_group,,4977,0.6544557425169849,,,frozen_semantic_encoder,

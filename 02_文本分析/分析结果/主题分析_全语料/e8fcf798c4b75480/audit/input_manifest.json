@@ -1,0 +1,1576 @@
+{
+  "counts": {
+    "input": 12243,
+    "eligible": 11852,
+    "selected": 11852
+  },
+  "selection": "All English full-text documents; no action/relevance prefilter or random subsampling.",
+  "data_version": "e34caf930570163d",
+  "clustering_input_sha256": "ca09de9c149ebb79559b8904094388da42fc9a7b32db2d3b36899333e0218a95",
+  "excluded": [
+    {
+      "doc_id": "11a9141a46bb8d49c91cd6f4d26b9f2287e8b3ce1bf93d44f068d245999b22b0",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "75d50efaf831a8ce9a84f57c23d59331a971786f2384ec3c8bc035c9a719ffd6",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "f90f65f669f44478a78537284d4e0bfc0d04dcb4d5568ce9a9182f1e5c998fef",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "353ea3524164516b9ede803fe8410a8a3273ece8557f04a59975942b88d4dc1e",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "1ba5cd2333c960d05555d84e3cde188d39537b19db7732db029bc098bc5f7ef6",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "74658ae32c88c57be59d55f5fe2356ddca81d736b7e2eaa6d1eca26463f37865",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "2f85cb8bf28812a867a91f3dab0d1e0b159d2df445e6cb46fdcdcec197821beb",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "58af5fd160362318359a5785cf09e1a0a766d3af573164527eef44ea08c09593",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "3cac1a088c7d636de3807409993248d39b97062e6030853b2996a1c53818a994",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "0415d9300bb8717d94d3ef404c72dd25cd7378bd8c4cc832584245e2154eee83",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "d376ac0398e0c3921d51706cd053221ca3f23d4a4cda6a0df4c13719b9e539e2",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "a9cdbf0598c7300554363031afe1d1944e4d3276dc5783eab84bd58562773856",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "cd2577c9358757565cc9b64b5caacdc5ed09631dce04efdb09b212f2b7d333db",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "1f12fcc91184bb74139da34f799adfb1647c6feb88541a76ad03fa7a91b5314c",
+      "reason": "reviewed_quality_exclusion"
+    },
+    {
+      "doc_id": "f1423dae06df9f3be9810a18f7ef203bcef712ca56bf1348ee0363396cce85e6",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "fddac03b2acdaf1554e59687718e8042e58cd8eeb0387c5f138544d49e3ca948",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "4475e44b07404159f5be06a847a79339824b83731027be164c93d404f51311dd",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "4be6060475b30ad6782fffd4352eb45d3135ced23596d41fc96d3a8b96149a4f",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "56907af9c86619cd22a2e0f586598119b907afa6327ac640df601d84ccc11a97",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "76227e9f69946211e4be38fb13b08401402319c3a39aa623cb6e3ebbb9a05c1d",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "785d6c921433558303c226fb7b11dcf3c31f60adebc419d87b29a903bdf37566",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "a9f6b402bfb7e1dc41ededc7aa6405175cbc3c8cb9e0b75afeb5ee96f09c982c",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "ae44b862d7b69f7d01389bde8d381d408a933bba0bc5d777954e962b4992e866",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "e7b0a4c6a21be757b48e8b9359e0466e60f1cc58f114532baf5142a263122e02",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "f384277a6c062132dac101e30e7cab4f234af17e0501076328d9e862493a42ee",
+      "reason": "not_english"
+    },
+    {
+      "doc_id": "ca4b2be40fd0eb4aacca97e5ad20950401057dedd40d712668d869cb675de53c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0829ac306c847a0eeb72bfe3f4875aacba17735ca8a646d482516c6111a46480",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "63fcb9dc0ceed6ffaf55aa1e1cf60b185d3c66e3cf7753bbd71ebe62c84ccab8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e2f0fc72be2d1911e641025ea437b8cca6052c6c28ad7b23d88eed2c3d42e967",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "27006aedbb8ace394b560f6c4811242e43d29a29c1f1b2fd48a75f0dce0b567b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "5466d5d746e55750b1464afd204c092475c18a12a271b2945244103bd90c755f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "59d81cb34f06e9ea2b131570d2d1852aa00bc5d112197c8f48f7329817d780fe",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "649f693802cf0e91322804516460933dd2a9d42e2ada75264a703b526339082c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "73b17bc0912c13139757b67833ff5cb0c55d6a98385d20ecbe1c0f87aaccaa3c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8923e35ae0305679a524ba55cafcf450c956b2610d5526c399b5b3b63736fc19",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c0505d0a139bc188a464fd63f4f345ea4650a40ae23cbc6f925a757a3aa5771a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cdb4df4b7fd34e3add427dcf814e8334af726114ac679dece027eeed3d07e279",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e32e84bf8dbce258965aa5e99a08b8cef5161558a88a84a64e22bb9ae91b2e70",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "02413ddad470858973f177f6856908e1e7dc2f706c6a8135b8d9bd184441dca8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0b1e54f11a2f61cf9b9e46b37e0afddddecc9617f6bad879d4f407390b12e193",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "57bf9876556e3a7633b0551d401707fbbaba0655be072277084bdf4a78c1c189",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "5cb1ea9415ccde0c808fe6b6ea55b0c1b81823ecbc15e48c9349da1e7f716453",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "68c03d62ffa8f8a9fe4a75d877bf948c39a6a1fb7097394090fc866c2fbc3598",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "73aa9576d0ed2c7794f192d1e5706b4ad415aedf7ddd012de25d4c1895a08938",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8832d1713ef17fdcdd8b7dbd6762ab773bb365a429dfa8ad792b3a4452b15ce5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "990310d28296052197ce98745127a6e630c1c8da458f74da06df1b216f5326d5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "aa8837d4249fe380b7c32d551babf729ef64831075bf9a0d2beb9ec9184bd1a3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c4e06ed7503bc503182c2397af52e019ed680d5164a6e3f2f25f9e28b1b0483b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e58b06710635a66fc7cc7d7807bee153de23e6041e89ee6888400ec692b192bd",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "eb2e33bbb2af4362e94a1966a38177003a4ea125db1ede5ebe4287512fc6891f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ef77d4584422eb1b02b52585d5531e2d2dd7a3bb11ed84e11ae26330ee0fc18a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "fbd57a8c9def5f648aa5283f7a588499b6f5aaa393be3c74b869bae0ba67c88e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "00ce2fa01ea97b114b7949ef9973d15080a02f78c9dd9a4a54494ac50625ddbb",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0518a1eb5b1195af7018e04225bb31560daed6111cd6b23d24c2eae7961e1b88",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0a98f4b5a989bde7e31b74848a00715631400ab5dc2834be3308ff1838a76ddb",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0c7c45eb343bf440a95ed725ee86a212fe5c309a8bfb799204b6abad2943ccc5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "25ff07b4ac2857e382e2ebdc0439612836a4e58a5a4097872e5987c93f8545fa",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "2ac487c3fabc9518231a335aa8877379aa59016d1f9d195332bc33e220b20313",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "2e02ff84a0646447bbcc679fccc742c4dd11d76831b34ef9a55cdc417e961fef",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "37e00933e41484e6de548e203a5cf0b112a3480d21e4e36e00873a76d1d55662",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4074c6204ba5178b9a637c9cc3059982b76d04cb584c4c17841ead5b6511f063",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4362ac610d16a0ee3b432dcaad3c33e38b672aa246d69bf79700181fd83c65a0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4b9cf51fb14be877cfd2d2b085aec1f2d99997df5a20d972d7c87217b631df32",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4e4d29c39389dfb0b21d7720fe79557144b230d8f114d38a57ee1bf9037cf1b0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "51b197b39fdc7b5bd64002d7554fc078cacd2d01fe3f9fa906fa0cbd3c0003f3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "53f3a0595333beb69720fd8af991ecffc52a43212b6e1dfecbb72cb0abf9fb72",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "57f93cc0ce60eb79fdc65efb99848f2abfbe71d086a812bfa7dde6f70a5345ca",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "5bbb9da4b4f2683e6f27d7adc4e21183cd71fc59c162a04ccab8daa0426c37dc",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "75a3e1119b207451064e02ffcb5c62da96f49891ba8f85ccff253ebbeb4bec98",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "78f783940b5863478e6db1db6c56fab11c4b5b0f653ef82852785ef54c45f8be",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8947c6342f0216ea15f895d8836bd21ba5c74322e56e431163a4f483a125b1ff",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9167d79636d07fc40bfce6cb719527f3a491f317dcc33c1fdbf5e262969bb978",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "973802eb5dc7a863f91eeeddb09f5495cab312491ce62330c17f44fd82b51043",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "97f60c0036627f51f643fc9b8aac376e904226d9af4c80b88f789616286af225",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a493086e5b8695667e7774fca9363a58ec8fb1e3f98579c9d707351ffe652d7a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a63a2ba1c85e26fdea2ff53d151a1430d34207519de767ef439b3569c1228cfa",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a9deba05a1036c3025fb04dd82ff10923476ee531e9ed0072c07cbc015888068",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "afffadd291349ca4bb0d45eb4029e622bf341f84e801edde28e2cd839702909d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b0c2d2dcd5bcf094addc47c23d588fc3e90762db9d8ba99ee960ac8a0bc74ed5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b1c767fccc0c6ff249e458bf8b623c68b68ece0d387bc5136b3873773b77b949",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c1611ed27418fb5f8139cc1f24835dec07704a08dcf0e83596c3c18da1fa1eb8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c7a7d9bbc92c29d3724456dbcf1b000cccbaaaa116f0d8c4fd0e30b729d98b05",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c8208c9769102bf00209af4f0648d8bfddac0bf704f5b1f54138201b2144c956",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ce44b0643292b6a8ef905b3751ad535afabe25b9ae5518626d7d90d4b2d3aae5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cfc934cbbc7861db9ce307894f088036aef4bd33ecf78f5feeece18982307b0a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d08765f20afdfb0444f64b1c3505801781f79010176f3a45cb7fd1709502f763",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d21bd38027f036c0872c5dbfd517a2c83f2bfb11075882d908785aa5cf8ca560",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d85f52b5de537ab1a91d0d139ecb246245f1aeed93cc758fb75c258f9d39d505",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "db57b62577944d0937d84c70eb0ac66e6847aad9f8c1a9ed5aefe2855d75365f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "dc13ea9a3c52aa5cc610cb0e0d225ba5da41aac7464adddd53fd445d495750e8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "de0c3ae3b99899e935468ce82428d46c0a0b10ee07beb422372f8fe5f3549be3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "de5cb4fd85e5477b36047b9b99851ba8196948058faec74e5c1c120a3a56b612",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e1c30eca7e76544e12ad6d51ca4e5252c000ad5854c504174fe835be76ca941b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e268d7456e7f3b67b3b3ba0e65c9df266acfdb4b7340c64bd463035fc1c70baa",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e490225b056dc3ef646aca3a2af5ebddf90ffd104da85a4aec914686ad8ef968",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e510537dd070aa47e2c93ba03ea84859967f4953f3d32ca0be4fbe7b7babf6ce",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ecbb41b7e9bbf6769964da88942458bb44c202f39aa578d71e04042eb8edb9c7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ecee2f6f7f8172c442e8622b8e5f1537621816f09cccc6f9386eafe892db8d32",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f6a68ecffa8d0cb4240236ded93a102f8e337540c523acf460f6c44834aef9f0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f8a42c66e78f15c749185a727845787ab70d9f74de49e679a027319c241b8569",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "2b9c14399adb1d05d77210f658528874b665463411809af50bbf975f79af72e7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3bf0f9e08d26a95d1efdffe125810b08d75b1ef70605d5224d8f53c4fe264799",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "459535d69a9d954968df7c4904eaddaf78224f0be2c0c179e516341b0ef803d4",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "467c3301fd2a3905b9f66e23739b8d60e22f8197a1278be1b6dc5d0f3f0ee706",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "728fa781169599866512e6f506add5739b9de969e19b5f5ba24c755f7bc77e97",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a8f92df7cb2d49eeae15467fe74071fb66b56f3802417d1c4b93f49e48c94ca0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c49a15f33343769610d5a4012f0a84f7bdb4263a21f1aba39d2f44dfafd390b5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ca8ffeee9544cb6071aa02ac406d35acc4b113a2f42ace541124af63261718a5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cd08a5f2c6f531dc64654a00353844ce6890b3137f121c463013c09dbc34b6e7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ce845959db243e2f00c2dbf8a6367d9e9061c645aab25ce7e303024685522040",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cfddfeddacecefcbc9ca2ab2ad0c1e7dcf7ae29a1fef63bc6388a91ecb740b95",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e8245503bdbe03fd6084d9ae175426a137fa58356f1aa76618c77dd4ecb2f768",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f104bd17c37348942daaab8296901377d6124068e8c0902c08916bb22527cb60",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f4129478ee882b3082c3622f13a040198d75522f5f82fe2d7e1a3c83cd90aa75",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "fb3a36120fed3f25ca0c2ee80c9aad661a17eb54ebf1024c910fc3e3e20b7f85",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "01e2174567f00fe1141a464facfc4a57ba016cb44956741023a071a2251ac910",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0589037d3484cb5bdbf3f44c7a9af352106f8a523b118c32a2a20950c6cff7d9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "064ff06930b3e561126246255cb769297ce2fa6ff6a8d6d92cbc3ff454e5f98f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0787c8e1a56ad4fdb82324b110942a95d4f0bd47aa2feb60f7241363afa354ee",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0a020cd5e4d9aeabe4580940c9b314410668640930d8d4151859dc97b875cf94",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0bddf593dc07880d3cac489c1bd0120cf9005d445b9a133f3b2e085331579f4f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0c0fc3c323ca948bc157cf135cb6fb736791d65a83124d5d12332f325bc479c1",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0db11b2d590e47f76579367c2d40fdee5e34c92624d968670f05efff3adbd210",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0e2255c4c749dba4a224ef8c14e3684f958c86e7ed5a34c894034c5f900ccf9e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0e57931bfeeb6f1dc3e2e86e8dd02c7800d7b745554d49d4d9e6557442684a23",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0faa3160d15e167f1de058f304a564b57db4a45b5a8e00ece3f5b3b107139f23",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "11ebbcfa4216d9ac363f81580e151e1119be50b6efd70b4ae127b1a6f838ae53",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "11f993e9747b4574211f366235352681be572d76651a7d82cd2fb8d06aecafc5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1201e1d4e4e95bc14fa3f71dbf46350a97a260b5d7db68eefdcb53e2154bc002",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "122a90b9b6f24605f5a2f31827aa5060dd0ed8efe837acfa4db90d7912c5270c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "14480b6ed00244961545e79f636aace27030677bcccef0f880741830a2be6192",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "157a5b79f8f23a2ac6df8c1144bfa9bedfda025430760a161e57efbc0b597d9e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "15ad4e895408e2e91e1daa937894823d7cd8a6dab057f451b922613375ac1de8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "169b9d01f403b11ce51051cbd2a04c655c0c1ac8b74dc75c562be74475db0672",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "18cf5408ab3e5ddcdf38d8f13ddb57d661ab937a9ddb4f974b2712d74825fae6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1958a77ef97fb8b20688808489465c08928c42448f5a0620bf98a2f682f34d36",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1a24b6239ea3dc4d8b55b04286f0b752aec998230d41c37b56b083549e910581",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1a9b3b1aa4ee58aa45d9e2c8baccaf3f85e164304337fae5fe201344fe023bb5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1ace57df3bcda0054a3d217482a8a44305ddd7eedb7fcbc6724adf8eb8fff8bc",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1f30bcb0e0812476ab7b3242f952262f27a48866e9c401e0c936193db91abfcb",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "24743feca07eaae8c2a107d7ce66459a06cce672cf5517c8e8e275fa63784a78",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "252f0df18ac1fc73144349000f56be847561020ef07d87b938f5fbc26e67b016",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "259ea3fcbb037d23d71d3bc53cc7cb1db5e7b0cfb52b6d7acc4eff1fbf33945e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "26baa66a5d7eb57b45949dfb398258812a5df49e8feba1b60e83704c92ccbd09",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "27694e9d8d8eeb41b2a709e67fb3e34a7f17c4c8bd72680dc193f10e5761b7a4",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "28782bc977b23460bdb94f08a0aed81a5571ea0a6cadd8ffeffbf017b8550a75",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "29bdc667b47155f9aa1196bed21750415767b0c81a35ae845f4165472486f4b9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "29fbb2e043c3a3c64ee6b7b4e2c2628f19a75f483edfc91a439fcc5edb5bf26a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "2f61d041441aaae925944ef29d47e3a772b27950fabf3a9dfe762c639abf484c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "317280ca8b93c13139c0bc99eff7432516fa4a897cf485f663d55c84618ea425",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "31f5f207a649a5e41b9f7579a7876ffc30ca15b4eb19e8bdf95579e7a76c93b3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "34ee3112510a2e00e8e37ef246c7f8b5351eb59d56655bbd501e3a950656c943",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "353cf842c3b858ce66da1e1f4cd2bbbbba26be0b0482600258720831c0bcf8ea",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "362db2c60f8742da5e4aba30debe9bb75277d2c64fd6cc280d878866a12b69fa",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "39872f26e2be98b4ebd67228c88dba4333a610d3fcb2918c9b49a560f799974f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3b2228223e2d847e0f7b49e26c25011a7ac5b7d1caa6206bdf222b356e714ed6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3b9ff6b417570645161150ca6f5bbd523e3a6cf948556c51bb042ff77761aa2f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3d1375ecfeba5d6aeeb09e0055300165a62c122c290c261e26babf7ab4e57d97",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3e70812465f03d73a15444d39e31941524ee66091455fbf2135725ff09e38c4c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3ee4f7ad8dca99421dc0d249efb012dc9696f08e70cbca6a863be54f9d3278e9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3fababb05f12dc37776ae7a535d29f8263254054a031ede6660f77be0ec305cc",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3fb567a20878ed8f801131cc7329e337dc3e7bd9024f6bf748df3e7d683a5806",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3ff457860240ca6db6921ebd3755b0a1f7325520cf7557177337b2b2bf32a064",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4020561d6c2df8555981c6138586af38684d24a85e2c3ae16a0d6f5795aec776",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "42fb7c0b96c4fb4ad5850d19c7063a12268dda7b4adc6c08458246caac72f34f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4323110002efc21a3e17b67b0b7efdf4a5ceb0b1ef652a72ee8dbcd4dbd441b6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "439a0708e49d1a14498943e70567954016d59722aa479b594869c54259ede40d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "440e434f675d86cc358ba152ad0bdf20981d8f48ff8335d90d376d1463405643",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "448ee37a54cb32369fe7efecc6796add4fbb49395423ba9dd3bb31d7c7d58254",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "45432ee8fcc6767e9130df9bcaef04213e6e65df262ecc4541c91b7321ed3b67",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "45ddb8c0336f5f55669e03c82e095b6c6b44e0193313d3df6201e4c2de6e0184",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "46a0a34373f00970f323302495c94ee314b40c8d690ca6a6b21b44e8ea11a4c9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4a0a78dfe1bdea98887dd856b4d2e24ec37bd87ed82413bc1af9531c2af4a4e4",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4b9073d88ddafc877ca5a1ae8b9b792b36414ecc198bf091473b145b1e6444cf",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4d9cf15f88b020afdbb88b913da5abbfe3c99e4246ab4ea07e9e549bcf5f96e6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4f1659a8a83d1df32cafb231a446772390711c37998c7a46d00dc9a793b7045b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "50fb38a73f3fe9c37802de0e13cbb6f69707c8108cfcbc2fae89d529c330c276",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "51a32cf8a44ad1174e55d4e5e459087588f7cbe842ee83f521b76ca666af9f57",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "51e97c94c08968dac92ac2fac6af213af6608fb040e82d12ccefeaa6d5299367",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "5238b4d646b413049f1800920bbffa2b708a00639b89c5e870934ab0bfdced03",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "55c4b5cbefa7caba151481dac5307fba3dedf9744671102a45c1860257c08a96",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "57921b42866ca414ecdc93298203843acdaf452301ca4597b6de09a16da5a789",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "57994a73b912526c49dce7af94a16eafaf83b7a8e9d23a0d74a5c8119322788f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "5f6427c40870ca4213343af7335ce0c65c11176805e15bfad7b0692833b39867",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "600c3ba9be1004ffe8cc82850e9fc875fd77dd139b0907b253346ca89e4a957c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6388579c20a98b6a137354e47a4b9831795b9e0b7c5554f96f3a99ca7a07515f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6398c0fb28cc2fdcbb72f9c16feaa57f25a163b9fe012960a9b6a318517a30e8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "63a6d56627e1b952484dfad589be3d10d5a1d395935d400201dc2e52771195b1",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "64da33eee9787e14da669d82f8313f3dc5eecd55e2b09e7ce4201eb520a98651",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "64dd6f513eb637a179db0585192b80e955dc4ab01a18ec4af1891ba157066bac",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "66beac02530d070f94223c1a3d8ab731ca3ab099e4d24c11a9d119f87436e8ea",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "66f20d7a2634eff24f8966c0205038098ad8980692f6d8958e409d701f97d15e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "67184e9bd9371a04d16d8ee804052db37d15894936abc4df61577a92164a357b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "697a579f704834172eface42ea06cbc8afd0baac846a8564e73c36478949c090",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "69a730cce8c1e3d7eca8d5f321579673b735c88cb251654fa950675e3f7d3f0f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "69c0088d7f2f45c1981ae0a74e1784b7ebf742b80882c9dd7c9ea2662ac2cd65",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6dd0b0418f89afb13ad25efe94a63544a6108cf972e42ce09e37e65ff19c595b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7113b653d322391b02ae35281a00ca15e8f2ffe68abe9442f6f270002959e2fe",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "724aa4a93659e47934077dcfec5dd90db86e6ca763f5138683d69f97ad1745b9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "74116524e0ff9cb5f4842e90f170c165459a232398a761df9bc00c723d6cda80",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7433476d9ca5d5a2925ff85a99563a4ebe3661c5e96a1a4e7041fd4d79a683a3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "74aefd60a2c73dce5de9738a59dd1325ef16791ddcd0d4a852988a6b256678e0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7753e46e0e9b06bc13c002365ab0303dc13ca3093258d2bb1eb3ccbf2f95162a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "77e301d125f4301fa40ef94486942a4928d0a10d6a5786079491f9bf9c0d41db",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "78dd86bcb17a4c8aec771ac7c9c9d2d86c3c2a194bf4177fc98677e75b60c19d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "795a2521c165a6843c9bcc00ba915f5e3f2a86e5fb297aa42153c61e65d45d9f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7b4eddb2368ed1624f8d38ca376d26330b1bf28f034ef32fc597c34663a52c6f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7b777cf9dec48d3572db471033c3dfde4c4a8f645a6e1f93918ff0da8bf00f97",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7d6387587f86ec6d2b05b2fc7e47627013a500241d47b83737d371b5bbc860c1",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "807186b730c201c507f309894424c313731b4951021e42e8d246ae143a873e0f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "80dd8b9de5bda9a6cd763bc911fa69edbda0bd7fe45a1f2ada1321f3e43effed",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "81e4659322a2120c1d62a93245e445fc829595bd6c6752b17ef4918b4a54620e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8204ee20c1071ba5a668bb80aabf3a58d6a41eaab88f7312d4c74ea88b3f8553",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "82278c6688d49553324837d60209394958fd59f7d48d5e47c427a5230196fd9f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "82f0c1d99f291167f079c234aab837111d9b3567e61cd0f2880b8ef55484e86f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "83c1080b7f02c12315f289eda601e004da4094e15d44b72a6799d5ef1a6f4ecd",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "869deebc6872619ddf42f29f929f32c762ce2535eadd2e970c5704a5a62494e8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "86d10118ac9a709c9ab7b3d077533001965b55b16720ebf9db0d288099322a06",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "86e85565b12b580dc6ed073b32451c4dbea371105ae96d072443fd6c25d9d92c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "87f4ee2b35ccc73134f0832e2bd176562ab309fd7af57b3931925d26a89e87af",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8817db63adbcc11855a612151e9089e0bd92991f5faaf512d49d8e883248ad02",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8874a14abb16988f75edea9ed99501b44e56b281654f42c796d816e995fdb355",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "89e95fa948da1d3a96f3aaa50b30dd7b24faea1d13416168801a096a531c27dd",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8a2476038fdf1dcab27295ebabbb749fc19a8db692aa858047cb66c238604763",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8b196d4d3e90097495c6bd7f3fdc8263314a4871d6d032699b7402c0f351b560",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8da8b3025446de558f0feeb93bf09506c92eca46c018fe04e4b16fe96c185ce7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8ddc9d1b75fe9cd8c676f24f29216a484c8269f04ee69feb4938cc59a5852189",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8e7eed50b9fc7eb481e2c1ed4b36a366531f93fc04b80f98a9370a01e81193ad",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8f8d116eb8d9cae81d62bf4d411b16f6c0bd45e63fabccdcc29aba2918f0c8d9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8f935af2e30b59d1d42fc3c9d363e8581794b5b0c1fa4c2e07347806554bbfe3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "94c1b087ba4841c04843080a86b3e481f5a03b0b56f92a1c5566ba6d4cd7d42f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "953d583157f08cb32e66a2bcdabf8c642fd7d07486274fdba914385091961a0c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "95c4b678ee22a73ed9a89aa61912aea1bcea2a9a2cbb201a015c929e141c8905",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "968868fee254dbff1e76d052cbec331c05d76d24a9af5a6f406903e7fc5a0c63",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "96d977bb7fc4836a9123f5abe1f81f3a0bd37107076950c57c4476a58fb1562d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "96dc1bb47e2589bb2abcd33eff2bac0cf58d29df2050d8f71e65dacc90c0af99",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "991bfccae1bb6bab2fddf6fab95775f9559e68a7b521b2a9d0a2c0df59565dd6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9a5e2403b3cba60a4feb7ce3f708a3ed687bd6d26c78bff3cea10ef7f6d84751",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9cca5baf2d01dd607b35eae87857a4afdb2a50f5281fdc8cc364a08f55f786c8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9e0bb8f28452b1b83a74f45fd5a6b45569b203bd85a168cbb71f4d97cd023261",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9e584b23853a83058dfbbcf378f10147e6063aa87a30c779963028c146e17aed",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9ef61d3f1e5ff28f589db1a1515522b9684cb551902b49561812af3677faf273",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9f363c2447838259fe42e1bc49a89835623a4542e49b6ab193fba2f5f9ccd6b8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9f806a793cc18a5c0b8be34c3edf1b6a5cb0c4b87b45caa1e6aa3de0c7dc2d82",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a0918f556dbde242acd138e137b8f2095ceb4f2164ccf6c099c8ee66317e2cfb",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a311fd8bcaafdd54bb4655ac2e1bed9f67d613bb7b45ced7af3f923da7f51c4e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a45b1fc86a8d631a90602813a4329ddcc51c70969f7b7183afb9d9a397c4e6f7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a7357254d5590867fd755926a7138ac47b35b6b71c025e8d4ddaa8fc63c2a0ae",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "a76a461cbdb5ecb998f7decd4b28e5078d2aabf071be67648d9e8e185e0c0388",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "aa6d06b57c9ab54d18748fc0b1761de55c3e4f6d725bb1751bceb3853d27c491",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "aacf1f854fcf98a951fb219b38e7aaca51df032530995d03458dc882244c0d10",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ab97fbdb2bad26da2cdd3bb92ec1d7454fbc72ed00c7b76c41a87d2ff9ab92b2",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "abc5345507cc39f404cd0d89c3fcdd81822fc751b8acc77ac1dde569a913ed9e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "aceb8d3443170d2c754688b23a1b096513b5e26d3ae48126c4d9fd5ed4ece867",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ae0a9c9a47d021660f4084b8012e662895f32d323fe90525d26c870075a17c7d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "afa42c2bd659157a4526f65c8a08d275a635f047339b087a4bf05c0cf4dce407",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b07bbcf5a8d8c530d91d4801bb182919714a724266dbecb93832fb792477ac4b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b47d93f3a58b2f5472232a2c0ff90e23f14c4f15ded5695e63ddcf776790b913",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b6693c3445342018e99dda96f5ae7cd78e44afb12df131f4fc28cca6710bb7e9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b7051c50d9c2f9cc08fedd853726b44fbf59b2c03bca668b59290187f9c00789",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b7fc1af7969641922bf7e81496a420b527c7695e4f0bd5df5ce529abed9fbcbc",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b812e7bb8f6921aeab3204bed202291e693258127ed79d795c9f34bca038a9f7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b9b59d63e5eff3f157960d9ead729f5022dfdb60faed9b6c98c9e588825362b3",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ba10dad0509f492ab0251f815316e9855f54d5e56c9518df95a5fe0d1ef41914",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ba315190b5f99967bb938fa081a90abd5736e969b981a3ebdd703f539351d173",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "bb3409e434854a39ec8aa8a11b3c1f1dc119458ec3eefb379d244562039590e9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "bbcac340419c5011141f677e4d4853aa963bc9ac7dd6f47d93c6e19d05da0b08",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "bf60f56b53f89f978d288bfe99bbb29327cabf4d0942c7f7ef092dfdeaafc4e7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "bf7897693358e30c1a4e12ba95a8af1117fc4e6db624818a6f750bd660badf60",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c0307d2ba8c0d8eb42a32ff09b8c541fc2718ddc461b1d468218ae859d64dc8c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c0532001646a4c98265e9c1b143b038e884deb9b56a2a98900afa180f3fb2680",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c06003753afc90783b0f0caf39b9c62e9de11e3d85c83f7b4a068961fed555b6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c0d695aaa57dcec610d9bfd376e5d74056bbdcc15f9221b0b5c666ee8c366630",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c1356d114e4d391f6c1ac27af535d9c04472d18639286b3b487cae1208c3f4c8",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c157d16fe5108057da58ea329da0001f508a6aef6aed923c3c315c499bb215ae",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c1bf5b7768f5dcf6205b9e45e29e7f006f8e490d277f9582cb1c914a0c93e091",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c392e23c0ff136c7b36a8aee68a3ec8c4baaf9e7b19dc495f629b9f9d78f927e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c65698e394a91fee7e088e288709d2c05677c7ccac75787a386ae2f45ce8b999",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c6e49b08e3f4ba2d31bf8a59d382518e5644a10f648795ca6bd3dbb5ea7e9466",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c7a0f4482b0f9b074726b112f4df1554450f404688fef0c23c9eddbce3c4db6b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c7e22b513b825ec3ad3e184630e0e51057b1937759602a908db0816ff852b587",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c9ab5c4488f239cf7840b1fd58da56c6dceebda98739ede368e260636a52cd95",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ca274471c41bbf9a6e46e8f964a7b35493bd96397e4a835bb84bb1d13357bb12",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ca5d1b6e9fb15498ad8040bae0f0888047090c43f2e8ef32ab51c1239922abd0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cc29e177bd5c4f49e7f7013412df553ca1424b25ef102bfd53aa715c8fb492e0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cc2e026211ca015d1690917272aae9a521f2c57dd052acd0790912dddaeddb5f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cc3c47c9a912abd050103f4f9985875f59b3f892a0f5a5e963ff4c39f2a65ddf",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cc4acd9e1fe1f1dabf3a34dd21e8956852cd7f8d8873c5fff9e7b9a5f5e5d04b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cc673b19be0358ac8218929b21e58c60a985ad4aca47cb418ccdad49f7a50c09",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ce16892333a1cb2e04913d1e854e9eefd64cac5c7a3a6d1a0abba8c53f778955",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cee6442b9f6b3828fc77dc8f5d80774d90f69287d15c42e4ea0ed27c3671b28f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d044c7ebcf5f04a2d086c805f31e4de2c691994ef43224ccf4e297fe8ceae664",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d269978546a281cca4f28cdea819f4783eba725ee1fdc8d93ef147932b90b11f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d28255e1c7d172e593ebd13108f156c33145994824721210184c21b2f23b6509",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d4a9602c1873c47f0d8c85b14ad1efc53c660a1f5cb0dc1ae3f07a0b5aa641cf",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d5c2ad727cc14829bf612068fc7e6f0c7120a46a8967d2010b1fe387ff82fe62",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d681a434d37add7427b895055a18434c6c0e256c2f00c1e8a24e3ce65eadc67a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d98fd68040f742d0925143949a73747abd29e108f46a496a7851cb004aab9aeb",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "da34876e6e50e1ba159bbb45ce344bd5945e7b3868b82bc37a9e7bb1d28a838a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "db39662914f43a953affdf2faffceef3cc7ac9d45ed0d90205adc011d73c4c49",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "db6eaacd4af78b8e9591bc64368f45e2d668c55cca0e3cbf64698c7b04c50886",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "dbd277197a9f03a6e3c4db6e03a798aac1ea7dd9974e6ccd7b47c0a89ce834d0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "dc163761fbb3190b129271d871f94f47e0f0c4ae3d72741f565a9ca5446ad151",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "dd662bd15152956e79e1ee7cf5f2ba3e3c050fcaf8ccc74d2333a77db62e58ae",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "def7eefdceb812a1377b21f7bd7981ef40cd1deee460a60c948309154a04bbc5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "defc0e8e1fac693a2fccc4f985a4b46ea0b35b9e12787474ad12aefd96859140",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "df56e5a4969a89e75f77390cde6bdc15d5dbf5a91e8c72482a3bd7a8c8008e4b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e09a939b788480f72a2ccc40e3bc7bf0b107d7c9837c9b75dcf9b977c22b0175",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e1259137bb63fd0622761445e608d9866ea23c23ffd38193eb766a1c2f04d264",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e174815fdd0efdb9794b8c6982b6ec97985184d7963852c236c93d98de4f4b96",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e26c0819c9198c29acf6c61ba74f813cac027837098d1a2f0106556e2669b22f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e3f218075cd496c5ed289836ba797dc8c93220b52898147269a242471790c464",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e66cae29538ca8f68d456be0832cfefdc2312168f3d6983d129f42b904ad8379",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e69fb3988d9d40d0caf761e310d152ce3595aece35dd96e94694bb73b664effe",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e8c07536ebf2b6adb9b287f8af6fea0362066a00e9b64acea8354eb48673f88a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e8cf084d197aa1e67aec7cf85dba640112e74b0211d1f53fb91e0d6ab0cee91d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e8f969395fa690996e1d492366997725212eef097c3ca7b150e415e743af2cc1",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "eaaa1268979743cb025b87d979df3b8efa857bca8edbe2bcfdad43855fc8b53c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ec629da41f247bb71fba466462fae7f98d6441394edddd3b8596b8530ffb9ad6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ecbdb6b0a315d8718c40f8a72b818756cbb5469583311d41c68dfa2dfbe35048",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ed834960bee41c8a9d4c571770bf391e94d5c2fcd01036a031ab28ba0d8a9b4e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f18a3fbc29f3e0b005a3bb2d5486cb0fd12d1b55bcdfb9a9f489e37538d07650",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f23b5ffff4ba610713da70de749bdbfb121ccc085815978899ebbaf483c7d884",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f32466681b9a31f5628b8488067d9a6e9e3f2a6c076e53e5e8c4099921e4951f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f598ef27cef150f59f73239f1420c1b934bbc97f2084d96b4a076a25403d7501",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f72e89f9729ee2942b5f1c7846908621c6f6835ab4bf00aaa89b38436157a2fc",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "fcdc9ed85a8a3adfec38e474f7e5b533fd75f1034ea6f5ef70556ec8b77da705",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ffdbf7259c07542c29c1b637efc4ac77f4477c334034630efb0b243441f94e46",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0110464bd3f9695a8290898687857c417102d4858073ca93672f9f74f86679c0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "090f73eeaa91e4feb8d38b2d2f43c70f0005d405f4f59d6915bdb7e5f4f57847",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "0d36106e5cbccacfbec94847b960efea6b56e315823a1ab94ff600abbf4fdbe9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "1d8bff44c4256cbe6231c47c389d9c22d8d972d9533567ca8f6f3c75eba2d45a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "218b09809783e14b9e14e8483ca425dec534504c0abe614dd40af46f5bed7930",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "251a065f634be99233852b5cbe048a0308c40e1b62aaaa1d8b9c8e318844b6f0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "27e7feb43e73040a03ba6cdfb470e595d87d5a4e2718a887afc42009d4f2c740",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "2d1a1d1aa86d38eebfdf2b8c767a1ed8b77e48cd21e7462c760942a5b5e97742",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "2d9bef843c4fe7bc7ee31601a5e2cd7c723890c049ccf1f5b39191f149b4a76b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "31724f24d6a1df4001dea3d589ac489801d1b2bd3027ce6fe4c2f333ae6f964c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "3271dc675f61890a4436b034b03fbf338c35bc94b4595db8491c065156371f57",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "35ff96820b7c1e6d007ea24175a2ab17e29dea6a9bd65192687f9c91c1d8f1db",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "36c9654bd27a06e16b7fb07c904577e62de1b9e19f1dd150a73cb22d8d6f9534",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "38f2744529e7044d5923afd96cafca9c98990c4c78524741ba659343a6e6d07f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "42f7adc175524260c08546e9c9582e085d7f29458d9b0bf993dbe3935feaa07d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "445864dde626fad7d239091f841035f186982d365e66d7802ce762dd05608474",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "44a09754a3774f4a789f8c4f704dcdcfcf7218664eb5b826d739109dc25e61dd",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "457e3e490e8dc0cc5de8edf2b0a406b7e54a31b412541709fc3f0cbc6faaccb5",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "46b716de50ddc3a4b95d00a9a1c331ac6f81734cd06af69e3aa6cf40f8d087ba",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "46fd5daab4fed85955fb7c9e777720bf9ee940a7d0404033cfce857f0b9baa2f",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "4d533a6520347da7153508a307383ff3559e888e0516dbbb9a019e5a78fb3c2c",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "54f11f35f75da2ce7c0b36a35f90e51d9474d4032646d0a1c9e8c7593ff2232e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "64703fa664cd8ed4a307eb9852ef9a8f7972a305d05ecb017cd2ee680eb54e28",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "66582bfcf4ff90253a521d09eed2fe951268f2a1ae6aa4e932a6c837da50e875",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "68f35be856b2a427f1f956222328b69413b0884a5a20e9def340cbca4da55041",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6a1d0677a6632575d097c57abf56c7d3222270fc579dbe45f0baf90eb7517017",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6a3307d8ac8fa5ad282d99819473a507d8ee04cec55bafc978db050ea17f6203",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6c53d39c8d79756207f6677cc9556e5e900a30e7f483091d3d52eb9c3cee182e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "6cce66de607fdad03697cff2e6ed4b7fde523b62dcd901ebf54bb4591891b6f0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "700d6af66b84e5e7d3913340fe3bfa76dd84d01e151b365b28c0811617278592",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7455822620b00cd8e790e7f78308201a22c8609e7b754c9326a01512e7cf7715",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7be47698b66ff1632fe85129b15b197aff4fc1a4b8b54c7e35e0b668e3129fa0",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "7cca80fbd9349bc5709dde3c52c790737cd81e2244e924007e818cbfe2dd86ff",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8053dd18f114a15f17df4dec7c3a6f3f358760a61a82423b7be943a14cb16e5b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8152f57f4fb68c3a73310fe120371e3fccbd414462e8e20b869e54008abbd49d",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "86a901efb233f27f7d35aed15387a186e3a50acfadda8d6c39b6458ca94ea942",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "87da7195270067c3a3c97488e2e31ada14bb6b7068ec4b4b08732eb317be5d58",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8b8185e97c0186450f3b97259069db39ecb7a938f22eb4669b9eb40c03a864cf",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "8f2cf350efe9ca5891b833336a77236975ea72d7d32773c0a80f162fab95bf9b",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9748a50d279f9ab6e60b9072d64be5e1563f58f6178eb2cb303adbd1e0055df2",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9b32373c4a8bbb7020ba543745ed3639ead8de50c4aee7591eb937172c05e435",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "9bf7f5483f3aa03630ebbead45dbc2c3b562b9f16b2483eda551ecfc1658cf9a",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "b5842749f5fe80f536d3d6781f091ce46b6c697b0770685e54d5e6e396c8fafa",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "bad682904915a93d0d81111f628e15c33151485fb600776215576ee7003b538e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "bcd5dc426fa9911917a225106117be4fa46ad4b7eeba46239218e68334f6881e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "c5c498f739159f99f6b975eedd95b20682d8aecba8ddb71ac428f35c7e9ee1b7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cd0aeefc218d385c4e3c06ae64caf209f7b1c2fe695f5d8693e4f22103a700ae",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cd6db9b51c899623e03c173a618f8a346bfd2c8e7c5f87d5e1c73ef23d8013ee",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cd8bec82e724dc053dfa63d60d4cc05892d05e3c70d6e4068bbca88737fa3a05",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cda0e1a457fa81ba233fb9503cd7230b3a13464b0aeef1d684f1e2ef736ba6b6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "cf88284edaf282f97167c9b9bed07b2b6c60d3a0fd32b6ae5f27fdc97f29f315",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d03f8bddb5e767b2db4606364aecd780dd6533759f1389935b94b600f9850de6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d46d366b0a7e71241fe08b268d084d7ba56fa14b2fe327264ae0aee71cc76346",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d6366e99f1cb344b85ed9cb6ca7e206c447960005fa7b7983d8ab006eefe2276",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "d6b112a18f2715e852229c29988a6a27f12f4a1e01ed823390321bfec1827e33",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "dd77f39b5f5fd259c3de7d4da0ef5cb5a3cb68b5163c983475c7d0802ae63dc6",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "de63c743f3c08dd84d2511984d76c68cd3f5eb16fbbde2855647aa63901223f9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "e269da6f9786efc827366c3f5652e8668a9ed7097b637f12c5b5493dc3b3654e",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ef2a24f63ca5f3e44d76f24294e15301084a0393cdeaaaf91c835635d84615b9",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "ef6276c0d7c911ea1cb4b480364b3c11b4a5910fb14b0413f164784e0207feb7",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "f479c56a037329b5ecc03784e52d9d080132601807673c143165615b289c2efd",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "fa018a43bee2b4478490df79cc96f6fe1c3fbfcfca31466d532cc844b2445b08",
+      "reason": "limited_evidence"
+    },
+    {
+      "doc_id": "fc947747d09154bc6c5f54d2fefaf04fb9055e9780ae98b3bd5dd54526abfb4f",
+      "reason": "limited_evidence"
+    }
+  ]
+}

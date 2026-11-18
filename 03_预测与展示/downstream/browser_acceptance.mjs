@@ -1,0 +1,64 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+const packages=process.env.CODEX_WORKSPACE_NODE_MODULES;
+if(!packages)throw Error('Set CODEX_WORKSPACE_NODE_MODULES to bundled node_modules');
+const require=createRequire(path.join(packages,'package.json'));
+const {chromium}=require('playwright');
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..','..');
+const base=process.env.COURSEWORK_TEST_BASE_URL||'http://127.0.0.1:8765';
+const out=path.join(root,'tmp','course_browser_checks');await fs.mkdir(out,{recursive:true});
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];const checks=[];
+page.on('pageerror',error=>errors.push(String(error)));
+function ok(value,description){if(!value)throw Error(description);checks.push(description)}
+try{
+ await page.goto(base+'/',{waitUntil:'networkidle'});
+ const health=await (await page.request.get(base+'/v1/health')).json();
+ await page.waitForFunction(({version,events})=>{
+   const text=document.querySelector('#data-version')?.textContent||'';
+   return text.includes(version)&&text.includes(events+'个事件');
+ },{version:health.data_version,events:health.events});
+ ok(await page.locator('#events article').count()===40,'首次40项分页');
+ await page.screenshot({path:path.join(out,'系统首页.png')});
+ await page.locator('#more').click();await page.waitForFunction(()=>document.querySelectorAll('#events article').length===80);checks.push('继续加载分页');
+ await page.locator('#source').selectOption('USA');await page.locator('#target').selectOption('CHN');
+ await page.locator('#phase').selectOption('relief');await page.locator('#filters button[type="submit"],#filters button:not([type])').click();
+ await page.waitForLoadState('networkidle');
+ await page.waitForFunction(()=>[...document.querySelectorAll('#events article small')].every(n=>n.textContent.includes('缓和')));
+ ok((await page.locator('#events article small').allTextContents()).every(t=>t.includes('缓和')),'国家与阶段筛选');
+ await page.locator('#reset').click();await page.waitForLoadState('networkidle');
+ await page.locator('#graph .edge').first().click({force:true});await page.waitForLoadState('networkidle');
+ ok((await page.locator('#source').inputValue())!==''&&(await page.locator('#target').inputValue())!=='','点击图边联动');
+ await page.locator('#events article button').first().click();
+ await page.waitForFunction(()=>document.querySelector('.event-fields'));
+ ok((await page.locator('#detail').innerText()).includes('产品或行业'),'事件补充字段');
+ await page.getByRole('button',{name:'读取全文并高亮证据'}).first().click();
+ await page.waitForFunction(()=>document.querySelector('#detail mark'));
+ ok(await page.locator('#detail mark').count()>0,'原文展开与高亮');
+ await page.locator('#detail').screenshot({path:path.join(out,'事件证据.png')});
+ ok(await page.locator('#course-analysis img').count()===4,'主题立场与预测图表接入');
+ await page.locator('#topic-summaries summary').first().click();
+ ok(await page.locator('#topic-summaries details[open] blockquote').count()>0,'主题简介逐字证据展开');
+ await page.locator('#course-analysis').screenshot({path:path.join(out,'分析图表.png')});
+ await page.setViewportSize({width:390,height:844});await page.locator('#reset').click();await page.waitForLoadState('networkidle');
+ ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),'窄屏无水平溢出');
+ await page.screenshot({path:path.join(out,'窄屏展示.png')});
+ await page.route('**/v1/graph?**',route=>route.fulfill({status:503,body:'Temporary test failure'}));
+ await page.locator('#reset').click();await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('读取失败'));
+ checks.push('接口失败提示');await page.unroute('**/v1/graph?**');
+ await page.locator('#reset').click();await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('当前筛选'));
+ checks.push('故障恢复');ok(errors.length===0,'无未处理JavaScript异常');
+ const pointer=JSON.parse(await fs.readFile(path.join(root,'03_预测与展示/运行结果/active.json'),'utf8'));
+ const dataDirectory=process.env.COURSEWORK_TEST_DATA_DIRECTORY||path.join(root,pointer.data_directory);
+ const manifest=JSON.parse(await fs.readFile(path.join(dataDirectory,'..','manifest.json'),'utf8'));
+ ok(manifest.version===health.data_version,'浏览器验收与服务数据版本一致');
+ const result={passed:true,browser:'Microsoft Edge headless real browser',data_version:health.data_version,checks,unhandled_errors:errors,screenshots:await fs.readdir(out)};
+ const active=path.join(dataDirectory,'..','coursework','browser_acceptance.json');
+ await fs.writeFile(active,JSON.stringify(result,null,2));
+ console.log(JSON.stringify(result));
+}catch(error){
+ console.error(JSON.stringify({errors,status:await page.locator('#status').textContent(),source:await page.locator('#source').inputValue(),phase:await page.locator('#phase').inputValue(),sample:await page.locator('#events article small').allTextContents()}));
+ await page.screenshot({path:path.join(out,'验收调试.png')});throw error;
+}finally{await browser.close()}

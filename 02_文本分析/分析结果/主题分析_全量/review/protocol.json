@@ -1,0 +1,8 @@
+{
+  "unit": "same selected articles across methods, including no-unit/unassigned articles",
+  "test_rule": "Do not tune prompts, topic inventory or parameters on final test ratings.",
+  "taxonomy_rule": "Define and freeze canonical topic labels on development data; manually map each model topic to taxonomy before multi-label F1.",
+  "annotation": "Read full source. Mark omitted topics, negation, temporal status and source evidence. Prefer two independent reviewers.",
+  "blindness": "Method names hidden; style may still reveal methods. Keep PRIVATE_method_key away from reviewers.",
+  "source_of_reference": "human labels only when actually completed; never replace missing ratings with AI scores."
+}

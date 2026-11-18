@@ -1,0 +1,7 @@
+{
+  "comparison": "20 matching document embeddings, original fp32 versus full-corpus bf16",
+  "matched_documents": 20,
+  "minimum_cosine": 0.9998602271080017,
+  "mean_cosine": 0.9999246150255203,
+  "boundary": "Numerical consistency check, not factual or topic accuracy evaluation."
+}

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "browser": "Microsoft Edge headless real browser",
+  "data_version": "f29011f3260abc5c",
+  "checks": [
+    "首次40项分页",
+    "继续加载分页",
+    "国家与阶段筛选",
+    "点击图边联动",
+    "事件补充字段",
+    "原文展开与高亮",
+    "主题立场与预测图表接入",
+    "主题简介逐字证据展开",
+    "窄屏无水平溢出",
+    "接口失败提示",
+    "故障恢复",
+    "无未处理JavaScript异常",
+    "浏览器验收与服务数据版本一致"
+  ],
+  "unhandled_errors": [],
+  "screenshots": [
+    "事件证据.png",
+    "分析图表.png",
+    "窄屏展示.png",
+    "系统首页.png"
+  ]
+}

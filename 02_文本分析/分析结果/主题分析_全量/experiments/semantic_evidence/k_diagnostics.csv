@@ -1,0 +1,5 @@
+﻿k,n_units,topics,outlier_fraction,min_cluster_size,max_cluster_size,silhouette_own_space,boundary
+4,2099,4,0.0,318,690,0.08275660872459412,Silhouettes from different representations/granularities are not head-to-head quality scores.
+6,2099,6,0.0,234,629,0.10295481979846954,Silhouettes from different representations/granularities are not head-to-head quality scores.
+8,2099,8,0.0,186,416,0.10309477150440216,Silhouettes from different representations/granularities are not head-to-head quality scores.
+10,2099,10,0.0,132,295,0.09970031678676605,Silhouettes from different representations/granularities are not head-to-head quality scores.

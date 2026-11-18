@@ -1,0 +1,4 @@
+{
+  "unique_top10_ratio": 0.75,
+  "boundary": "Distinct lexical terms, not semantic independence."
+}

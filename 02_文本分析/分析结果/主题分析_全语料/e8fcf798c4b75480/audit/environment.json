@@ -1,0 +1,35 @@
+{
+  "python": "3.13.9",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.2.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.6",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "sentence-transformers": "5.1.1",
+    "bertopic": "0.17.4",
+    "umap-learn": "0.5.12",
+    "hdbscan": "0.8.44"
+  },
+  "git_commit": "1ec71b9b6a36ae112617723283eaa50518a3336f",
+  "analysis_source_sha256": {
+    "__init__.py": "42db5e60ad0f7461017255db6dc23210bba0744908dfec2746b5a9ae50ada2c5",
+    "__main__.py": "c3d18c08052fb058150de913809ee8894b6af92be7509f806835fce4612d5aa4",
+    "analysis.py": "b717737a126d0da00388b7308a1ef658c5baec0e69ac26106d92ee379c2cbfbc",
+    "common.py": "2e5b493d8aa0986f9a999894b94228eede4bcf072e63ddb4b85cbbda28214822",
+    "corpus.py": "e9b14a6906aeb5faecd04a72a4eaf2e888dc9bad42ef22f71db68c7e914cddd1",
+    "experiments.py": "31d9fa016bbeaf654fd7c42db28e3da53f6f35910798bf4ce7774a9e944855ee",
+    "final_report.py": "3a05199d2f17643656d7dab12dae8d69932c1eb63d28fc6df6d70941f1ef613f",
+    "gpu.py": "6e7be51f504e71578ac4bbc3ed04d793cb24c4735eb7a693edaa7b2410387b46",
+    "interpretation.py": "639b381b8f336c94115020d28b230c22fa5efed841ed8601911532544b383432",
+    "models.py": "47acbc381895b4227385c31550b50f8f9255cb2eec4409a4ff6ca23a697aed75",
+    "provenance.py": "4af6e8b3a48d9a2b4e8846360ba8a4d52b0ccd4fbc49463b312fc49a28291a9f",
+    "review.py": "748a7f00c145bb360ce3f6d11e07c22b9e0f6ee39f23919d8c5f17bb044094df",
+    "review_view.py": "faae1c7df941d13e12b95b7221c7c2440f0485b4b9d89919c2ecf7727ea373c3",
+    "upstream_audit.py": "253a433ff9811e88934f0c49359f85f8c9a0b915e006906949cd921f181a7400",
+    "validation.py": "280ca916fbed8d53f4341314853a892525dd9729beaae698f73197d71146c36f",
+    "verification.py": "ae835a36cb089e752777f9d89fdc34dfc6affce8429e41fc02ee9b7b5061262c"
+  }
+}

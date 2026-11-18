@@ -1,0 +1,61 @@
+{
+  "seed": 20261107,
+  "eligible_development_unknown_pool": 158,
+  "method": "year/length strata, at most three per length band, prefer distinct sources; exploratory quota sample",
+  "selected": [
+    {
+      "doc_id": "2c1d638dbda0d52849ff27d34d70d4105f6845e040311c460a4d8474077ee4c9",
+      "year": "2023",
+      "source": "www.weeklyblitz.net",
+      "chars": 1323
+    },
+    {
+      "doc_id": "8ae8737a984f023e4a9b4227a516f82f964f7f45e88bc8c52b7301cce14953a7",
+      "year": "2021",
+      "source": "www.thestandard.com.hk",
+      "chars": 1172
+    },
+    {
+      "doc_id": "b4546f9d1f88e5c69e5f455822b116603856e81509fc292eabc273bb44ea2644",
+      "year": "2024",
+      "source": "bnn-news.com",
+      "chars": 1840
+    },
+    {
+      "doc_id": "4b3b7643b4dd831e74c2dc87e85d56009c61f260b22304c74135e6efdd91e66f",
+      "year": "2022",
+      "source": "news.metal.com",
+      "chars": 3834
+    },
+    {
+      "doc_id": "6e3554ac2c7879ed1b42b9ef5921c91e54f48cc44adf013995d6dd1cd13e2321",
+      "year": "2020",
+      "source": "www.fxempire.com",
+      "chars": 2616
+    },
+    {
+      "doc_id": "88647af683b103cddaa3035cac68e043e234230935cf2ac5903a378c850b9edf",
+      "year": "2024",
+      "source": "www.ctvnews.ca",
+      "chars": 2149
+    },
+    {
+      "doc_id": "8386f60156c5c81a35c23f697a2e16dc84001aa74ba9ac4f713f631086b6d280",
+      "year": "2025",
+      "source": "www.americanthinker.com",
+      "chars": 6563
+    },
+    {
+      "doc_id": "74658ae32c88c57be59d55f5fe2356ddca81d736b7e2eaa6d1eca26463f37865",
+      "year": "2024",
+      "source": "foreignpolicy.com",
+      "chars": 11870
+    },
+    {
+      "doc_id": "32e6648c1fd7386684a1a0276b67b06c16939a4a10bd05c7ce28c26b65d4e6b8",
+      "year": "2021",
+      "source": "ipolitics.ca",
+      "chars": 6621
+    }
+  ]
+}

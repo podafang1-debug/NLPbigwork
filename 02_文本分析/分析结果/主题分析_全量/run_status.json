@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "tfidf_document",
+    "status": "complete",
+    "message": "automatic analysis; human review pending"
+  },
+  {
+    "experiment": "semantic_document",
+    "status": "complete",
+    "message": "automatic analysis; human review pending"
+  },
+  {
+    "experiment": "semantic_segments",
+    "status": "complete",
+    "message": "automatic analysis; human review pending"
+  },
+  {
+    "experiment": "semantic_evidence",
+    "status": "complete",
+    "message": "automatic analysis; human review pending"
+  },
+  {
+    "experiment": "semantic_bertopic",
+    "status": "complete",
+    "message": "automatic analysis; human review pending"
+  }
+]

@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1710" viewBox="0 0 2500 1710"><rect width="100%" height="100%" fill="white"/>
+<text x="1250" y="49" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="65" font-weight="700" fill="#172938">图1  总体研究框架</text>
+<text x="1250" y="107" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="37" font-weight="700" fill="#172938">基于GDELT 2.0数据集和大语言模型的环太平洋经济制裁事件预测研究</text>
+<rect x="28" y="153" width="2444" height="249" rx="20" fill="#f8fbfe" stroke="#173e6b" stroke-width="2"/>
+<rect x="28" y="153" width="205" height="249" rx="20" fill="#173e6b" stroke="#173e6b" stroke-width="2"/>
+<text x="130" y="201" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="55" font-weight="700" fill="white">01</text>
+<polyline points="73,241 187,241" fill="none" stroke="#b7d0e8" stroke-width="4"/>
+<text x="130" y="277" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">数据准备</text>
+<rect x="267" y="176" width="625" height="151" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<rect x="295" y="206" width="49" height="60" rx="5" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="306,222 334,222" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="306,235 334,235" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="306,248 334,248" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="368" y="221" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#172938">GDELT 2.0关联数据</text>
+<text x="579.5" y="280" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#172938">40,022条事件记录 · 24,046条文章条目</text>
+<rect x="965" y="176" width="652" height="151" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="989,206 1049,206 1026,234 1026,264 1012,255 1012,234 989,206" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="1066" y="221" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#172938">候选筛选与正文整理</text>
+<text x="1291.0" y="280" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="400" fill="#172938">相关性筛选 · 正文获取 · 去重与质量检查</text>
+<rect x="1690" y="176" width="752" height="151" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="1714,223 1744,206 1774,223 1744,240 1714,223" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="1714,238 1744,221 1774,238 1744,255 1714,238" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="1714,253 1744,236 1774,253 1744,270 1714,253" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="1791" y="221" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#172938">统一可用证据文档</text>
+<text x="2066.0" y="280" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">12,243篇：完整正文11,877篇，片段及标题366篇</text>
+<polyline points="892,249 965,249" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="965,249 949.2035138859733,257.62965969487567 949.2035138859733,240.37034030512436" fill="#125d9b"/>
+<polyline points="1617,249 1690,249" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1690,249 1674.2035138859733,257.62965969487567 1674.2035138859733,240.37034030512436" fill="#125d9b"/>
+<rect x="267" y="344" width="2175" height="40" rx="10" fill="#dcecf8" stroke="#dcecf8" stroke-width="2"/>
+<text x="1354.5" y="364.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#125d9b">核心七国：中国、美国、日本、韩国、澳大利亚、加拿大、墨西哥；上游事件编码不直接作为真实政策标签</text>
+<polyline points="1245,402 1245,435" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1245,435 1236.3703403051243,419.2035138859733 1253.6296596948757,419.2035138859733" fill="#125d9b"/>
+<rect x="28" y="435" width="2444" height="394" rx="20" fill="#f8fbfe" stroke="#173e6b" stroke-width="2"/>
+<rect x="28" y="435" width="205" height="394" rx="20" fill="#173e6b" stroke="#173e6b" stroke-width="2"/>
+<text x="130" y="483" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="55" font-weight="700" fill="white">02</text>
+<polyline points="73,523 187,523" fill="none" stroke="#b7d0e8" stroke-width="4"/>
+<text x="130" y="559" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">政策信息</text>
+<text x="130" y="607" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">抽取与</text>
+<text x="130" y="655" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">事件构建</text>
+<rect x="255" y="456" width="1448" height="344" rx="14" fill="#edf5fb" stroke="#125d9b" stroke-width="2"/>
+<rect x="280" y="486" width="326" height="204" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<rect x="308" y="516" width="49" height="60" rx="5" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="319,532 347,532" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="319,545 347,545" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="319,558 347,558" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="381" y="531" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#172938">政策信息抽取</text>
+<text x="443.0" y="590" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">模型与程序结合</text>
+<text x="443.0" y="631" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">主体 · 目标 · 工具</text>
+<text x="443.0" y="672" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">阶段 · 日期 · 证据</text>
+<rect x="641" y="486" width="326" height="204" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<rect x="669" y="516" width="49" height="60" rx="5" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="680,532 708,532" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="680,545 708,545" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="680,558 708,558" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="742" y="531" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" fill="#172938">字段与语义核验</text>
+<text x="804.0" y="590" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">字段一致性检查</text>
+<text x="804.0" y="631" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">范围与阶段核对</text>
+<text x="804.0" y="672" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">保留来源与置信度</text>
+<rect x="1002" y="486" width="326" height="204" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<circle cx="1049" cy="539" r="20" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="1065,555 1086,576" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="1103" y="531" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#172938">原文证据定位</text>
+<text x="1165.0" y="590" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">逐字匹配 · 字符位置</text>
+<text x="1165.0" y="631" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">证据与新闻关联</text>
+<text x="1165.0" y="672" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">支持网页原文高亮</text>
+<rect x="1363" y="486" width="315" height="204" rx="13" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="1387,533 1417,516 1447,533 1417,550 1387,533" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="1387,548 1417,531 1447,548 1417,565 1387,548" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="1387,563 1417,546 1447,563 1417,580 1387,563" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="1464" y="531" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#172938">跨报道归并</text>
+<text x="1520.5" y="590" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#172938">合并重复报道</text>
+<text x="1520.5" y="631" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#172938">核验信息可用时间</text>
+<text x="1520.5" y="672" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#172938">保留事件与动作关联</text>
+<polyline points="606,588 641,588" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="641,588 625.2035138859733,596.6296596948756 625.2035138859733,579.3703403051244" fill="#125d9b"/>
+<polyline points="967,588 1002,588" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1002,588 986.2035138859733,596.6296596948756 986.2035138859733,579.3703403051244" fill="#125d9b"/>
+<polyline points="1328,588 1363,588" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1363,588 1347.2035138859733,596.6296596948756 1347.2035138859733,579.3703403051244" fill="#125d9b"/>
+<rect x="280" y="718" width="1398" height="58" rx="10" fill="#dcecf8" stroke="#dcecf8" stroke-width="2"/>
+<text x="979.0" y="747.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#125d9b">10,849条动作记录  →  743个归并事件（核心七国间599个）</text>
+<rect x="1735" y="456" width="707" height="344" rx="14" fill="#f5effb" stroke="#7442a2" stroke-width="2"/>
+<rect x="1752" y="468" width="673" height="42" rx="10" fill="#e6d8f4" stroke="#e6d8f4" stroke-width="2"/>
+<text x="2088.5" y="489.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#7442a2">辅助分析（当前未纳入预测特征）</text>
+<rect x="1766" y="563" width="10" height="23" rx="1" fill="#7442a2" stroke="#7442a2" stroke-width="2"/>
+<rect x="1786" y="548" width="10" height="38" rx="1" fill="#7442a2" stroke="#7442a2" stroke-width="2"/>
+<rect x="1806" y="532" width="10" height="54" rx="1" fill="#7442a2" stroke="#7442a2" stroke-width="2"/>
+<text x="1855" y="544" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700" fill="#172938">新闻主题分析</text>
+<text x="2085" y="591" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="400" fill="#172938">共同基础：11,852篇合格英文全文</text>
+<text x="2085" y="634" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">TF-IDF整篇 · 语义整篇 · 语义片段</text>
+<text x="2085" y="670" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">语义证据 · BERTopic</text>
+<polyline points="1760,697 2415,697" fill="none" stroke="#c9b2de" stroke-width="4"/>
+<text x="2085" y="726" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#172938">情感与立场审核：40篇文章 / 40条动作</text>
+<text x="2085" y="767" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#7442a2">结合语境辨别态度主体，用于内容解释与展示</text>
+<polyline points="970,829 970,863" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="970,863 961.3703403051244,847.2035138859733 978.6296596948756,847.2035138859733" fill="#125d9b"/>
+<rect x="28" y="863" width="2444" height="520" rx="20" fill="#f8fbfe" stroke="#173e6b" stroke-width="2"/>
+<rect x="28" y="863" width="205" height="520" rx="20" fill="#173e6b" stroke="#173e6b" stroke-width="2"/>
+<text x="130" y="911" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="55" font-weight="700" fill="white">03</text>
+<polyline points="73,951 187,951" fill="none" stroke="#b7d0e8" stroke-width="4"/>
+<text x="130" y="987" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">时间特征</text>
+<text x="130" y="1035" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">构建与</text>
+<text x="130" y="1083" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="white">预测实验</text>
+<rect x="400" y="885" width="1765" height="120" rx="14" fill="#edf6fc" stroke="#125d9b" stroke-width="2"/>
+<rect x="444" y="912" width="49" height="60" rx="5" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="455,928 483,928" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="455,941 483,941" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="455,954 483,954" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="444,930 493,930" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="540" y="924" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#172938">国家对周特征</text>
+<rect x="1000" y="902" width="1090" height="45" rx="10" fill="#dcecf8" stroke="#dcecf8" stroke-width="2"/>
+<text x="1545.0" y="924.5" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="37" font-weight="700" fill="#125d9b">42个有向国家对  |  14,784行周特征</text>
+<text x="1280" y="978" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="400" fill="#172938">过去7 / 30 / 90天：历史事件、候选新闻量、动作文章数、阶段与工具等文本信号</text>
+<rect x="400" y="1020" width="1765" height="42" rx="10" fill="#dcecf8" stroke="#dcecf8" stroke-width="2"/>
+<text x="1282.5" y="1041.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#125d9b">时间约束：仅使用观测时点及之前的信息；训练标签窗口先于测试起点；排除未完整结束的窗口</text>
+<polyline points="1280,1062 1280,1080 770,1080 770,1101" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="770,1101 761.3703403051244,1085.2035138859733 778.6296596948756,1085.2035138859733" fill="#125d9b"/>
+<polyline points="1280,1080 1855,1080 1855,1101" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1855,1101 1846.3703403051243,1085.2035138859733 1863.6296596948757,1085.2035138859733" fill="#125d9b"/>
+<rect x="315" y="1101" width="1000" height="255" rx="16" fill="#fffaf5" stroke="#d7823a" stroke-width="2"/>
+<rect x="318" y="1104" width="994" height="58" rx="10" fill="#fae5d0" stroke="#fae5d0" stroke-width="2"/>
+<text x="815.0" y="1133.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="35" font-weight="700" fill="#bd5d13">未来30天事件收录计数预测</text>
+<text x="340" y="1191" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="364" y="1191" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">目标：固定语料未来30天首次收录的事件数量</text>
+<text x="340" y="1227" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="364" y="1227" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">输入：579个核心七国间时间合格事件；新增、准备、缓和三阶段</text>
+<text x="340" y="1263" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="364" y="1263" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">方法：训练期均值、90天频率、3类泊松模型</text>
+<text x="340" y="1299" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="364" y="1299" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">比较：3阶段 × 3时期 × 5方法＝45组；评价MAE及时间曲线</text>
+<rect x="1370" y="1101" width="1020" height="255" rx="16" fill="#fffaf5" stroke="#d7823a" stroke-width="2"/>
+<rect x="1373" y="1104" width="1014" height="58" rx="10" fill="#fae5d0" stroke="#fae5d0" stroke-width="2"/>
+<text x="1880.0" y="1133.0" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="35" font-weight="700" fill="#bd5d13">未来30天已知正例排序</text>
+<text x="1395" y="1191" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="1419" y="1191" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">目标：依据已有信息，对候选国家对进行优先排序</text>
+<text x="1395" y="1227" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="1419" y="1227" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">方法：逻辑回归评分；标签为严格正例与未标记观测</text>
+<text x="1395" y="1263" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="1419" y="1263" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">预算：按10%向上取整，42个国家对选取前5个</text>
+<text x="1395" y="1299" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700" fill="#bd5d13">•</text>
+<text x="1419" y="1299" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">评价：已知正例召回率；未标记观测不等于真实负例</text>
+<rect x="28" y="1423" width="2444" height="178" rx="20" fill="#f8fbfe" stroke="#173e6b" stroke-width="2"/>
+<rect x="28" y="1423" width="205" height="178" rx="20" fill="#173e6b" stroke="#173e6b" stroke-width="2"/>
+<text x="130" y="1471" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="55" font-weight="700" fill="white">04</text>
+<polyline points="73,1511 187,1511" fill="none" stroke="#b7d0e8" stroke-width="4"/>
+<text x="130" y="1541" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700" fill="white">交互展示</text>
+<text x="130" y="1578" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="700" fill="white">证据追溯</text>
+<rect x="275" y="1460" width="2165" height="103" rx="15" fill="#eaf4fb" stroke="#125d9b" stroke-width="2"/>
+<polyline points="338,1487 312,1536 367,1536 338,1487" fill="none" stroke="#125d9b" stroke-width="4"/>
+<rect x="331" y="1480" width="14" height="14" rx="7" fill="white" stroke="#125d9b" stroke-width="2"/>
+<rect x="305" y="1529" width="14" height="14" rx="7" fill="white" stroke="#125d9b" stroke-width="2"/>
+<rect x="360" y="1529" width="14" height="14" rx="7" fill="white" stroke="#125d9b" stroke-width="2"/>
+<text x="398" y="1514" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#172938">国家关系图</text>
+<polyline points="705,1477 705,1547" fill="none" stroke="#a5c2d8" stroke-width="4"/>
+<rect x="737" y="1482" width="49" height="60" rx="5" fill="white" stroke="#125d9b" stroke-width="2"/>
+<polyline points="748,1498 776,1498" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="748,1511 776,1511" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="748,1524 776,1524" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="737,1500 786,1500" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="823" y="1514" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#172938">事件时间线</text>
+<polyline points="1130,1477 1130,1547" fill="none" stroke="#a5c2d8" stroke-width="4"/>
+<polyline points="1158,1499 1188,1482 1218,1499 1188,1516 1158,1499" fill="none" stroke="#167f82" stroke-width="4"/>
+<polyline points="1158,1514 1188,1497 1218,1514 1188,1531 1158,1514" fill="none" stroke="#167f82" stroke-width="4"/>
+<polyline points="1158,1529 1188,1512 1218,1529 1188,1546 1158,1529" fill="none" stroke="#167f82" stroke-width="4"/>
+<text x="1248" y="1514" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#172938">主题与态度分析</text>
+<polyline points="1555,1477 1555,1547" fill="none" stroke="#a5c2d8" stroke-width="4"/>
+<rect x="1583" y="1517" width="10" height="23" rx="1" fill="#125d9b" stroke="#125d9b" stroke-width="2"/>
+<rect x="1603" y="1502" width="10" height="38" rx="1" fill="#125d9b" stroke="#125d9b" stroke-width="2"/>
+<rect x="1623" y="1486" width="10" height="54" rx="1" fill="#125d9b" stroke="#125d9b" stroke-width="2"/>
+<text x="1673" y="1514" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#172938">预测结果</text>
+<polyline points="1980,1477 1980,1547" fill="none" stroke="#a5c2d8" stroke-width="4"/>
+<circle cx="2031" cy="1505" r="20" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polyline points="2047,1521 2068,1542" fill="none" stroke="#125d9b" stroke-width="4"/>
+<text x="2098" y="1514" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#172938">原文证据查询</text>
+<polyline points="770,1356 770,1403 730,1403 730,1460" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="730,1460 721.3703403051244,1444.2035138859733 738.6296596948756,1444.2035138859733" fill="#125d9b"/>
+<polyline points="1855,1356 1855,1403 1710,1403 1710,1460" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1710,1460 1701.3703403051243,1444.2035138859733 1718.6296596948757,1444.2035138859733" fill="#125d9b"/>
+<polyline points="2085,800 2460,800 2460,1411 1300,1411 1300,1460" fill="none" stroke="#7442a2" stroke-width="4" stroke-dasharray="12 10"/>
+<polygon points="1300,1460 1291.3703403051243,1444.2035138859733 1308.6296596948757,1444.2035138859733" fill="#7442a2"/>
+<text x="1250" y="1579" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#125d9b">统计结果 → 归并事件 → 政策动作 → 新闻原文与证据高亮</text>
+<rect x="40" y="1631" width="1610" height="51" rx="8" fill="white" stroke="#b9cbd6" stroke-width="2"/>
+<text x="845" y="1657" text-anchor="middle" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">解释边界：语料收录计数与候选排序 ≠ 现实事件发生概率；未收录事件 ≠ 确认无事件</text>
+<polyline points="1710,1657 1790,1657" fill="none" stroke="#125d9b" stroke-width="4"/>
+<polygon points="1790,1657 1774.2035138859733,1665.6296596948757 1774.2035138859733,1648.3703403051243" fill="#125d9b"/>
+<text x="1810" y="1657" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">预测主流程</text>
+<polyline points="2040,1657 2120,1657" fill="none" stroke="#7442a2" stroke-width="4" stroke-dasharray="12 10"/>
+<polygon points="2120,1657 2104.2035138859733,1665.6296596948757 2104.2035138859733,1648.3703403051243" fill="#7442a2"/>
+<text x="2140" y="1657" text-anchor="start" dominant-baseline="central" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="400" fill="#172938">辅助分析展示</text>
+</svg>

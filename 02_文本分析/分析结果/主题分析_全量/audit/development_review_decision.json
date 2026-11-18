@@ -1,0 +1,8 @@
+{
+  "review_source": "user qualitative feedback in chat",
+  "feedback": "整体合理，可以继续全量分析",
+  "decision": "Continue full eligible-corpus analysis with existing pilot parameters",
+  "scope": "development review only; not completed formal ratings or independent test evaluation",
+  "formal_rating_values": null,
+  "llm_calls": "deferred by user"
+}

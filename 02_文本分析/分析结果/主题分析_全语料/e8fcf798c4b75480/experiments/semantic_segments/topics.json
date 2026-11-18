@@ -1,0 +1,479 @@
+[
+  {
+    "topic": 0,
+    "label": "canada / canadian / said",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "canada",
+      "canadian",
+      "said",
+      "india",
+      "trudeau",
+      "canadians",
+      "government",
+      "minister",
+      "trump",
+      "tariffs",
+      "trade",
+      "indian",
+      "prime",
+      "prime minister",
+      "carney"
+    ],
+    "n_units": 3782,
+    "n_articles": 1190,
+    "representatives": [
+      {
+        "unit_id": "3f5e1b465c99b26678fa1f30",
+        "doc_id": "7ee4c87481e1918f78474aff13b9a815d31f2de0965229dbe8774665e9c8d47b",
+        "start": 1151,
+        "end": 2242,
+        "text": "There are plenty of flashing alarm signs that are inspiring Canada and Mexico, along with many other nervous allies, to reduce their dependence on the U.S. in the long term.\nCanadians' contempt for Trump 2.0 was on stark display this weekend: loud boos of the U.S. national anthem at sporting events, and a cross-partisan, cross-ideological effort to inflict economic pain on Americans. The social democratic premier of British Columbia said his province would stop buying alcohol from Republican-dominated states (e.g., Tennessee whiskey, Kentucky bourbon); the Conservative premier of Ontario threatened to rip up the province's contract with Starlink, the satellite internet service from Elon Musk's SpaceX; Liberal Prime Minister Justin Trudeau announced a graduated rollout of 25 percent countertariffs across $155 billion worth of U.S. goods. Those counterattacks are on pause for now, but New Brunswick is still planning to boycott American liquor for the foreseeable future. And dozens of mayors of U.S.–Canada border towns have formed an anti-tariff advocacy alliance of their own.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "749a1e92c2ae0390b39931fc",
+        "doc_id": "d06523a32050e5dc073f7051ef07bf82ca7885213ecc4072af862b2044acfe7a",
+        "start": 1087,
+        "end": 1883,
+        "text": "Canadian Foreign Minister Melanie Joly said: \"We will continue to engage privately because we think that diplomatic conversations are best when they remain private.\"\nIndia has accused Canada for years of giving free rein to Sikh separatists, including Nijjar.\nIndia has also canceled visas for Canadians. Canada has not retaliated for that. India previously expelled a senior Canadian diplomat after Canada expelled a senior Indian diplomat.\nTrudeau has also previously appeared to try to calm the clash, saying Canada is \"not looking to provoke or escalate\".\nThe allegation of India's involvement in the killing is based in part on the surveillance of Indian diplomats in Canada, including intelligence provided by a major ally, a separate Canadian official previously told The Associated Press.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "b47c899cb28ef05bd6382bfc",
+        "doc_id": "7c87a371d06bcfb21787435e1130f56575c4626acd0e3194e9d21d6061ea1258",
+        "start": 1163,
+        "end": 2165,
+        "text": "We urge Canada to immediately stop its unreasonable provocations.\"\nWang added that if Canada did not heed Beijing's warning and continues to \"act recklessly\", China will \"fight back resolutely and forcefully, and the Canadian side must bear all the consequences.\"\nDiplomatic tensions have been running high since the detention of Huawei Technologies executive Meng Wanzhou in 2018 and Beijing's subsequent arrest of two Canadians on spying charges. All three were freed in 2021.\nLast year, Beijing lifted a three-year ban on imports of canola, Canada's largest crop, from trading companies Richardson International and Viterra. The restrictions followed Meng's arrest, but China cited concerns about pests. China is also a major importer of Canadian potash and wheat.\nSpy agency Canadian Security Intelligence Service (CSIS) authored a report in 2021 about Chinese influence in Canada that included information about potential threats to Conservative Member of Parliament Michael Chong and his family.\n",
+        "action_ids": [
+          "act_b87f9163ad3c830bd9f4"
+        ]
+      },
+      {
+        "unit_id": "f58aca3a3653fe11da07cf53",
+        "doc_id": "62c3ba357bdbf15b3d7bac17b11822bf58527429ae607bc484f884adbaa8b138",
+        "start": 2977,
+        "end": 3286,
+        "text": "India-Canada ties soured in 2020 when Delhi accused Trudeau of interference after he spoke up in favour of thousands of farmers agitating for months to oppose the draft legislation they feared would turn them into paupers.\nLast week, Canada postponed its trade mission to India in October but gave no reasons.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "ef1344a36cb54eb0baaa6bd5",
+        "doc_id": "77f952e6b6fafab767c2820e69364c5f01af1bd2fa0501f11179377c0f430397",
+        "start": 2151,
+        "end": 3137,
+        "text": "According to a recent Pew Research Center survey, the number of Canadians willing to describe the U.S. as a “reliable partner” has dropped from 83 percent in 2022 to only 35 percent today.\nNo mystery here: Since the start of Trump’s second term, he has levied massive tariffs on Canadian goods, threatened Canadian sovereignty, and repeatedly insulted the Canadian people. Just last week, Canada rescinded its invitations to U.S. officials for the grand opening of the Michigan–Ontario Gordie Howe Bridge, days after Trump imposed new 50 percent tariffs on a wide range of Canadian goods and blamed the country for wildfire smoke drifting across America’s northern border. Trump’s threats to turn Canada into the “51st state” and references to Canadian Prime Minister Mark Carney as a “governor” only add insult to injury.\nBut actions have consequences. As Canadians sour on the prospect of visiting the U.S., the American people are losing tourist dollars to the tune of $3.3 billion.\n",
+        "action_ids": [
+          "act_2641c15b427be0c4b9e6",
+          "act_60c2a0c4635d88f3ae0c"
+        ]
+      },
+      {
+        "unit_id": "84f2ca363e61867e84ade235",
+        "doc_id": "4529903659ba144d9ba7119fbf6d6b11ad16140ebbc01d038b83e9425eeb2b37",
+        "start": 2245,
+        "end": 3254,
+        "text": "This has seen the two countries impose retaliatory tariffs, as well as a sharp fall in holiday traffic heading south, and Canadian liquor boards refusing to stock American rum at their stores.\nAccording to TD Bank, prior to the brinkmanship of the last year, Canada was the USA’s second largest trading partner after Mexico.\nThe deal announced over the weekend marks a major thaw in relations between Ottawa and Beijing, which have been frosty since 2017 when Meng Wanzhou, chief financial officer of Chinese communications giant Huawei, was arrested in Vancouver, at the request of American officials, for violating sanctions against Iran. In response China arrested two Canadians.\nIn 2024, towards the end of the Biden presidency, Canada followed the US in imposing a 100 per cent tariff on EVs made in China. During the 2025 Canadian election, Mr Carney nominated China as the country’s biggest security threat.\nWhile made-in-China have zero presence in Canada and the USA, they’ve made inroads in Mexico. ",
+        "action_ids": [
+          "act_7a11e3b9162e923c69a3"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 1,
+    "label": "china / chinese / said",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "chinese",
+      "said",
+      "ai",
+      "companies",
+      "trade",
+      "company",
+      "market",
+      "chips",
+      "year",
+      "nvidia",
+      "new",
+      "industry",
+      "global",
+      "supply"
+    ],
+    "n_units": 7056,
+    "n_articles": 2856,
+    "representatives": [
+      {
+        "unit_id": "950430ad1eec277f3d190a04",
+        "doc_id": "fc088e6a01df8685d9e6624223e788e52743c374d91f148838dba8054b67ed5c",
+        "start": 9654,
+        "end": 10769,
+        "text": "In early October 2022, the White House banned US companies from exporting to China chip-making equipment, which is essential for high-performance computing and supercomputers, as well as chips 14-nanometers and smaller, the key requirement of high-tech industries. De facto, the ban includes non-US companies, further restricting Beijing’s options. President Joe Biden even managed to win over the Netherlands, where ASML, a leading manufacturer of chip-making equipment, is located, and Japan, where Electron and Nikon are based. In January 2023, these three states signed a cooperation agreement endorsing the embargo. The US administration’s increasing restrictions have significantly sharpened Chinese interest in Taiwan, home to the world’s most valuable semiconductor production firm, Taiwan Semiconductor Manufacturing Company, which makes half of the world’s most advanced chips.\nThese tighter sanctions have hit a major, flourishing sector in China: in 2020 the country accounted for 9 percent of the global semiconductor market ($39.8 billion in total annual sales), compared to just 3.8 percent in 2015. ",
+        "action_ids": [
+          "act_65800301cde34542ab3f",
+          "act_87618e76c37857b549ed"
+        ]
+      },
+      {
+        "unit_id": "826a1126121a6a835a802826",
+        "doc_id": "26e253927520e2ca61b86c4d3ce350e7d5bbd091723470baa9cd65f1f56c7c78",
+        "start": 1192,
+        "end": 2264,
+        "text": "Beijing is furious about Canberra's call for an independent inquiry into the origins of the coronavirus, its moves to crack down on political interference by Chinese nationals, and an earlier ban on telco vendor Huawei from supplying equipment for 5G networks and the NBN.\nIn retaliation, China has targeted a range of Australian export industries with sanctions. They have mostly been soft commodities exports, but coal has been in the firing line and there is a belief copper could be next. Importantly, the business sector is broadly supportive of the government's approach to stand up to China on matters of principle.\nThe one industry China is yet to touch, though, is iron ore. If it were to do so, the relative calm about the situation in corporate Australia would surely dissipate, and quickly.\nThe key steelmaking ingredient is Australia's most lucrative export earner. At the moment, there is a prevailing belief that China can't afford to boycott Australian supply as it ramps up infrastructure projects to prop up its economy in the aftermath of the pandemic.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "ca8de5f35504b5c2b8503881",
+        "doc_id": "c8fb73df94636ac1778df200af349558e8ec1e313b84d503b9332f5661188f28",
+        "start": 2239,
+        "end": 3373,
+        "text": "Apple, Dell, Hewlett-Packard and others rely on Chinese factories to assemble most of their smartphones, computers and other consumer electronics.\nThose factories need processor chips and other components from the United States, Japan, Taiwan and Europe.\nThe disruption caused by moves including the Trump administration's curbs on Chinese tech giant Huawei's access to US components and technology threatens to disrupt those flows and cost suppliers, including Silicon Valley companies, billions of dollars in lost revenue.\nChina is also a top market for Apple and other US tech brands, and is increasingly becoming a technology competitor with its own brands in smartphones, medical equipment and other fields.\nThe United States often is the top market for China's highest-value-added goods. Beijing has been urging exporters to find other markets, but many say Asian and even European markets won't buy such high-value goods.\nWhile the US has long been the predominant military power in the Pacific, China now has two operational aircraft carriers and an arsenal of missiles seen as a threat to US vessels and bases in the region.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "18cb98d9ccbf993b10748164",
+        "doc_id": "a825e3808cc6b58d10b9be227b40d6662a5e6b3fc58a90a1b137e649f83536fe",
+        "start": 3456,
+        "end": 3964,
+        "text": "Canberra has said it has subsequently received interest from Europe, Japan, South Korea and Singapore.\nMonday's meeting comes days after reports that China had begun restricting exports to Japanese companies of rare earths and powerful magnets containing them, as well as banning exports of dual-use items to the Japanese military.\nThe meeting was planned well before that action, US officials said. China was still living up to its commitments to purchase US soybeans and ship critical minerals to US firms.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "8a39608c9659d36bf120e18c",
+        "doc_id": "32d923ce4d4da62df71f7fbb18f31775ab748065bc0eadb4eae724e1853936bd",
+        "start": 3288,
+        "end": 4344,
+        "text": "This also comes after China moved to restrict exports of raw materials such as gallium and germanium that are used in making chips.\nThe trade group said that further rule-tightening by US officials risks \"disrupting supply chains, causing significant market uncertainty and prompting continued escalatory retaliation by China\", according to Al Jazeera.\nThe industry group further said it wants \"the administration to refrain from further restrictions until it engages more extensively with industry and experts to assess the impact of current and potential restrictions to determine whether they are narrow and clearly defined, consistently applied and fully coordinated with allies\".\nChips are vital for everything from smartphones and self-driving cars to advanced computing and weapons manufacturing. US officials have talked about the move as a measure to protect national security interests. And to make it more effective the US needed other key suppliers, located in the Netherlands and Japan, to join them and they did.\nChina eventually retaliated. ",
+        "action_ids": []
+      },
+      {
+        "unit_id": "8a528a11040e4494fc9100c2",
+        "doc_id": "a3ec477fe65e562d9567c329801096225141aecf30fd9fb7d272adcf11a49952",
+        "start": 1082,
+        "end": 2275,
+        "text": "The broadcast showed the executive meeting with Ren Hongbin, the head of the China Council for Promotion of International Trade, host of the China International Supply Chain Expo, which Huang was attending. Nvidia is an exhibitor.\nNvidia has profited enormously from rapid adoption of AI, becoming the first company to have its market value surpass $4tn last week. However, the trade rivalry between the US and China has been weighing heavily on the company and the industry writ large.\nWashington has been tightening controls on exports of advanced technology to China for years, citing concerns that knowhow meant for civilian use could be deployed for military purposes. The emergence of China’s DeepSeek AI chatbot in January renewed concerns over how China might use the advanced chips to help develop its own AI capabilities that would compete with those from the US.\nIn January, before Trump began his second term in office, the Biden administration launched a new framework for exporting advanced computer chips used to develop artificial intelligence, an attempt to balance national security concerns about the technology with the economic interests of producers and other countries. ",
+        "action_ids": []
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "label": "said / trump / people",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "said",
+      "trump",
+      "people",
+      "state",
+      "new",
+      "president",
+      "year",
+      "time",
+      "government",
+      "like",
+      "just",
+      "news",
+      "house",
+      "city",
+      "federal"
+    ],
+    "n_units": 18739,
+    "n_articles": 5168,
+    "representatives": [
+      {
+        "unit_id": "938396ef0505926204ee3dcb",
+        "doc_id": "33f88b5f83b93da76ba10c944e88ed51e53cf2c040bc1b73c0f099ac2dfdf40d",
+        "start": 2205,
+        "end": 3259,
+        "text": "A day after an ICE officer fatally shot US citizen Renee Nicole Good in Minneapolis, Democrats on Capitol Hill have been demanding restraints on the agency Donald Trump has empowered to carry out his mass deportation campaign – and some are threatening to use the next funding deadline to force those changes.\nChris Murphy, a Democratic senator of Connecticut, wrote on X, sharing a video of the shooting: “Democrats cannot vote for a [Department of Homeland Security] budget that doesn’t restrain the growing lawlessness of this agency.”\nAxios reported on Thursday that Murphy was preparing to introduce a sweeping reform package that would require a warrant for arrests, ban agents from wearing masks during enforcement operations and limit border patrol agents from operating in cities far from the border.\nMany Democrats are loath to trigger another shutdown fight after a protracted showdown last year over healthcare subsidies, but public opinion has shifted as Trump escalates what has become an increasingly violent federal enforcement campaign.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "82a447776dafc23400ff7937",
+        "doc_id": "f5df878b68aa521e74233b65db7136be58fbfa0bf9c2e372c4e40e79c6f02757",
+        "start": 5750,
+        "end": 6511,
+        "text": "Trump in March asking him to work with Congress to find a long-term solution to TikTok's survival. The senators — Ed Markey of Massachusetts, Chris Van Hollen of Maryland and Cory Booker of New Jersey — said they opposed a TikTok ban, but called it \"unacceptable and unworkable\" for the Trump administration \"to continue ignoring the requirements in the law.\"\nTikTok challenged the law in court, but it was rejected by a unanimous Supreme Court days before it took effect. The Supreme Court's decision said the divest-or-ban law does not violate the free speech rights of TikTok or its 170 million users in the U.S., agreeing with the government's position that the platform could be used by China to collect a vast amount of sensitive information on Americans.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "d45026a4dcb91ef1476b4b6d",
+        "doc_id": "3779d1fabf158e78c907cc75fe70793efc0ec3ced9d541b36950c1cce1dd2fe9",
+        "start": 1178,
+        "end": 2086,
+        "text": "Sinn Fein is a vocal critic of Israel’s actions in Gaza, and last year the party boycotted traditional St Patrick’s Day events at the White House in protest at President Donald Trump’s support for Israel.\nMr Trump’s secretary of commerce Howard Lutnick is the former chairman and CEO of Cantor Fitzgerald.\nMr Buckley put it to Ms Archibald that positions adopted by her and her party had torpedoed the deal.\n“On 9/11, Cantor Fitzgerald lost 658 employees who died in the World Trade Centre,” he said.\n“There’s a serious concern that has been brought to me that the positions taken by you and your party may have impacted that decision not to invest.\n“So has your department or Invest NI (Stormont’s business support agency) received feedback from any US-based investors expressing concern about your political statements, your public commentary, or reputational issues associated from your political party?”\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "264e344e999a72d0bd292608",
+        "doc_id": "ee99dfe9fed53cef3a16c217301d743d6843133cb7b81731a76df365e938dcd9",
+        "start": 2295,
+        "end": 3216,
+        "text": "When the fires began, she was traveling abroad in Ghana. Biden and Vice President Kamala Harris, who is from California, canceled the final foreign trips of their terms to focus on the disaster response.\nCalifornia leaders have vowed to counter certain proposed policies from the incoming administration that they disagree with following Trump’s victory in the 2024 presidential election and the party’s gaining control of both houses of the 119th Congress.\nOn Dec. 2, Newsom convened a special session of the California Legislature to enact new laws to resist the policy agenda of the incoming Trump Administration. The session resulted in $50 million of taxpayer money being earmarked for two new legal defense funds—one to sue the new administration over policies affecting California, and another to defend illegal immigrants in the state against deportation and removal from the United States, among other purposes.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "d164dcc0498beca3869927dc",
+        "doc_id": "c9693a8d2bae9f9dbcf4c9b6583591afa1baafe273fe9b4b45d7d43ff21ebd33",
+        "start": 1183,
+        "end": 2289,
+        "text": "The decision drew a massive backlash with claims that this would have a huge impact on several global issues including global health, advocacy for democracy and disaster relief. \n'Good working with you'\nThough Marco Rubio did not mention Elon Musk, Musk replied to Rubio's post and commented that the decision to suspend 83 per cent USAID programs was tough but necessary. \"The important parts of USAID should always have been with Dept of Statem\" Elon Musk said adding that it was \"good\" working with Rubio. \nMarco Rubio and Elon Musk recently had a major faceoff in the Cabinet Room of the White House as Elon Musk accused Marco Rubio of failing to slash his staff. Elon Musk scornfully said Marco Rubio did not fire anyone from his staff and probably the only person he fired was a staff member of Elon Musk's DOGE. \nRubio did not keep silent and spoke about the 1,500 Stae Department officials who took early retirement. According to an account of the clash provided by the New York Times, Rubio asked Musk whether he wanted to rehire all of them so that Rubio could make a show of firing them again. \n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "8adb2f6c8675ab067ee94301",
+        "doc_id": "1df471c2ccc87d33d135686d9e8e067f50e1a182fce8bd710af5aa041ee507a1",
+        "start": 2249,
+        "end": 3331,
+        "text": "A spokesperson for President Donald Trump's campaign confirmed to USA TODAY the events, which included stops as part of Pence's \"Faith in America\" tour, were canceled \"out of an abundance of caution\" as cases climb in Florida and Arizona. On Tuesday, Pence was scheduled to give remarks at a \"Faith in America\" event in Tucson and to meet with Gov. Doug Ducey about the COVID-19 response. Pence had planned to travel to Florida on...\n- \n Donations to BLM Are Funneled Through Democrat Related ActBlue and Handled by Organization Led By Member of Weather Underground Terror Group EXCLUSIVE: Donations to BLM Are Funneled Through Democrat Related ActBlue and Handled by Organization Led By Member of Weather Underground Terrorist Group We reported on May 30th the recent riots in Democrat-led cities around the country were coordinated and related to three main groups: 1) US based Islamist Organizations 2) Domestic terrorists 3) Others related to the Democrat Party Today we uncover a fourth major contributor, a Clinton pardoned member of the Weather Underground, Susan Rosenberg. ",
+        "action_ids": []
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "label": "china / chinese / hong",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "chinese",
+      "hong",
+      "kong",
+      "sanctions",
+      "hong kong",
+      "said",
+      "beijing",
+      "xinjiang",
+      "rights",
+      "human",
+      "human rights",
+      "foreign",
+      "officials",
+      "government"
+    ],
+    "n_units": 7362,
+    "n_articles": 2907,
+    "representatives": [
+      {
+        "unit_id": "fbac790d73a491fe9927ae8f",
+        "doc_id": "221e86d90472300b978448e04dd166cf3cb353dc6db3c7b3e0f9a134e8527401",
+        "start": 3406,
+        "end": 4575,
+        "text": "Foreign Ministry spokesperson Hua Chunying told the media here that the behaviour of the US officials and politicians, and visa ban on some Chinese officials from Uyghur Muslim dominated Xinjiang province \"severely damaged China-US relations,\" and should be condemned.\nHua made the comments in response to US sanctions and visa restrictions on three senior officials of the ruling Chinese Communist Party from Xinjiang for alleged human rights abuses targeting Muslim Uyghurs.\nChina has decided to impose sanctions starting from Monday against US Congressional-Executive Commission on China (CECC), US Ambassador at Large for International Religious Freedom Samuel Brownback, Congressman Chris Smith and top US senators Marco Rubio and Ted Cruz.\nThe CECC is headed by Rubio, a vocal critic of China. The three are members of US President Donald Trump's Republican Party.\nAnnouncing the ban on US officials, Hua reiterated \"Xinjiang is entirely the internal affair of China, and the US has no right to interfere. The Chinese government's determination to protect its sovereignty, and crackdown against terrorism, separatism and extreme religious forces is unshakeable.\"\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "819ffd4e970ba571f99596d4",
+        "doc_id": "25804ef1df76476b73f43c203fc53fc9a457c1e7bfa153b1b6aee6d9f67d7298",
+        "start": 2291,
+        "end": 3162,
+        "text": "The order to close the consulate came the same day that the US justice department indicted two Chinese nationals for hacking governments, rights activists and companies, including some firms developing Covid-19 vaccines.\nA US government statement said China’s hacking, spying and influence-peddling operations had “increased markedly in scale and scope over the years”.\nThe Trump administration has clashed bitterly with China over a multitude of issues recently, including human rights in Hong Kong, Xinjiang and Tibet, trade imbalances, Huawei and the rollout of 5G networks, and China's territorial claims in the South China Sea.\nThe state department announced recently it was considering introducing a travel ban to the US for the more than 90 million members of the Chinese Communist Party and their family members, a move that would affect about 300 million people.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "0f7bd81c65a4d4b60036c54a",
+        "doc_id": "d2d6bffadc02bc18d8d6b921892b79c10ce1c35281ee4e315caca1239552668c",
+        "start": 4440,
+        "end": 5621,
+        "text": "The US Department of State announced the expansion of sanctions on Chinese officials citing the so-called \"Hong Kong Autonomy Act\".\nChina firmly opposes and strongly condemns such outrageous moves which grossly violate the basic norms of international law and international relations, and has taken necessary countermeasures against the US sanctions.\nOn March 18, Chinese State Councillor and Foreign Minister Wang Yi sternly criticised that the US escalation of sanctions on Hong Kong-related issues is a gross interference in China's internal affairs, which has aroused strong indignation among the Chinese people at the start of the high-level strategic dialogue with the US in the Alaskan city of Anchorage.\nExternal interference will never change China's determination to implement \"One country, Two systems\" and safeguard Hong Kong's long-term prosperity and stability. It is the Chinese people, including compatriots from Hong Kong, who really care about Hong Kong's long-term development and have a say in its future. Some Western countries’ attempt to hold back the reform of Hong Kong's electoral system is futile.\n* Lin Jing is the Consul General of China in Cape Town.\n",
+        "action_ids": [
+          "act_1aa3004d257c8558ede1"
+        ]
+      },
+      {
+        "unit_id": "c0d9fd12a03513d64f984fde",
+        "doc_id": "37e078254f056b3791bbbc4e1d3e690d65dc8bcee066c5dd1f782a2bf61bbfaf",
+        "start": 1192,
+        "end": 2029,
+        "text": "Taking to Twitter, secretary of state \nAntony Blinken\n said, \"We condemn the People's Republic of China's sanctions on two members of the independent and bipartisan @USCIRF (US Commission on International Religious Freedom). Beijing's attempt to silence criticism of serious human rights abuse in Xinjiang only contributes to growing international scrutiny.\"\nRecently in a press briefing, Trudeau slammed China's treatment of two of its nationals there, saying it threatens both 'respect for the rule of law' and Beijing's relationships with Western nations.\n\"China needs to understand that it is not just about two Canadians. It is about the respect for the rule of law and relationships with a broad range of Western countries that is at play with the arbitrary detention and the coercive diplomacy they have engaged in,\" said Trudeau.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "606ae98399f15923942561d9",
+        "doc_id": "791690579ab57718b817eba1fe34dad5e19be358488d29783022a632dccefc2d",
+        "start": 1153,
+        "end": 1952,
+        "text": "Beijing described the sanctions as \"deeply detrimental\" to mutual relations between the countries and warned that China would impose reciprocal measures on US officials and organizations.\nAs bilateral tensions escalate over matters ranging from the coronavirus, trade, the new Hong Kong security law and allegations of human rights violations against Uighurs in the Xinjiang region, the US government alerted American citizens on Saturday to \"exercise increased caution\" in China.\nEarlier, a Bloomberg report said Trump's top advisers weighed proposals to undermine the Hong Kong currency's peg to the US dollar, although the idea did not appear to have gained traction.\nChinese state lenders were revamping contingency plans over the threat of US sanctions, according to a Reuters report last week.",
+        "action_ids": [
+          "act_ab2b1813d6ee0159395f"
+        ]
+      },
+      {
+        "unit_id": "1f6e5c82953563f67b15bfc3",
+        "doc_id": "c026c0a52528fba3d51dcb8d7ac485104b682e6fc5c9b0925d4fbb49827ae9a8",
+        "start": 4161,
+        "end": 5241,
+        "text": "The law was passed in the backdrop of the US and EU countries slapping sanctions against a number of Chinese entities and officials over allegations of human rights violations against Muslim Uyghurs in Xinjiang and the imposition of China's national security law in Hong Kong.\nThe sanctions were introduced as a coordinated effort by the European Union, UK, US and Canada. China responded with its own sanctions on European officials.\nFor some time, out of political manipulation needs and ideological bias, some Western countries have used Xinjiang and Hong Kong-related issues as part of their pretexts to spread rumours on and smear, contain and suppress China, the office of the Legislative Affairs Commission of the NPC said.\nDefending the law, Chinese Foreign Ministry spokesman Wang Wenbin told a media briefing here on Thursday that to safeguard China's national sovereignty, dignity, and core interests and oppose western hegemonism and power politics, the Chinese government has announced counter measures against relevant individuals and entities of certain countries.\n",
+        "action_ids": []
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "label": "china / taiwan / chinese",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "china",
+      "taiwan",
+      "chinese",
+      "australia",
+      "said",
+      "beijing",
+      "japan",
+      "military",
+      "relations",
+      "countries",
+      "australian",
+      "trade",
+      "foreign",
+      "south",
+      "minister"
+    ],
+    "n_units": 9457,
+    "n_articles": 3069,
+    "representatives": [
+      {
+        "unit_id": "60c1014e06955f6526dd1fc4",
+        "doc_id": "ba6532fe484e18de494c4b6f71d3c254b146a8af998da3ff2e75dc9f61f5e9bf",
+        "start": 0,
+        "end": 1141,
+        "text": "Speaker Nancy Pelosi's visit to Taiwan has elicited a strong response from China: three days of simulated attack on Taiwan with further drills announced, plus a withdrawal from critical ongoing conversations with the US on climate change and the military.\nThis strong reaction was predictable. President Xi had earlier warned President Biden not \"to play with fire\". Of course, if Pelosi's visit hadn't gone ahead, the Biden administration would have faced a strong reaction from both parties in Congress for not standing up to China's threat to Taiwan or human rights issues regarding Tibet and Xinjiang, not to mention Hong Kong.\nSo where does it leave trade between the world's two leading powers?\nHow business trumped ideology\nConsider the not-too-distant past. The US supported the Republic of China against Japan in the Pacific war of 1941-45. When the Chinese leadership fled to Taiwan in 1949 following the victory of Mao Zedong's communists in the Chinese civil war, Washington continued to recognise the exiled regime as China's legitimate government, blocking the People's Republic of China (PRC) from joining the United Nations.\n",
+        "action_ids": []
+      },
+      {
+        "unit_id": "26d1135f939adba5d6c9cfb7",
+        "doc_id": "2c9abd1f09b1075d1400532c7573f59cd155c6fc9c1f475a0e7166e094bd4831",
+        "start": 3356,
+        "end": 4477,
+        "text": "'We still have reservations about lifting the sanctions against Australia,' said an editorial in China's Defence Times.\n'Although China and Australia have resumed dialogue, the Australian government has not shown the full sincerity we want to see in really wanting to improve relations.\n'On the contrary, it has become more and more cooperative [with the US] at the military level. The US wants to contain China's ambitions in the Asia-Pacific region.\nPrime Minister Anthony Albanese met with Chinese President Xi Jinping in November and Foreign Minister Penny Wong met with her counterpart in Beijing last month\n'The US always wants to deploy rockets, bombers and other armaments in Australia.\n'The Australian government's move is undoubtedly hurting the already fragile Sino-Australian relationship.'\nAmbassador Xiao insisted the outlook was still optimistic and hailed the new Chinese year of the rabbit as a chance to leap 'over obstacles and come into good luck.'\nHe said the attitude in Australia had 'turned around from falling behind to stability, and from stability perhaps to improvement and even development'.\n",
+        "action_ids": [
+          "act_da7a585eafec163ee141"
+        ]
+      },
+      {
+        "unit_id": "ff07df3a28e1f51524220085",
+        "doc_id": "e5563ef532183aff67f499395cf9184db06f19744bf757bdcc833e08b82473ad",
+        "start": 853,
+        "end": 1785,
+        "text": "It has therefore opened fire on almost all fronts against China, including human rights issues in the Xinjiang Uygur autonomous region and Hong Kong Special Administrative Region, trade and tariff war against Beijing, tech and financial war with Chinese entities, media and students war due to the so-called \"Chinese agents\", and challenging China's sovereignty rights in South China Sea, not to mention raising tensions across the Taiwan Straits.\nRecently, US Secretary of State Mike Pompeo made his \"iron curtain\" speech, labeling China as an \"abnormal country\"－and claiming its root cause lies with the top echelon of the Communist Party of China. Most strikingly, he has openly called for a change in Chinese leadership.\nThe US seems intent on triggering a new \"Cold War\", this time with China. Which is against the momentum of international relations, building trust and engagement to attain common development and prosperity.\n",
+        "action_ids": [
+          "act_cef83b68d74d1aca23a5",
+          "act_e31b5d3573d283653e0c"
+        ]
+      },
+      {
+        "unit_id": "e8ee0d7cf85a0def8c284853",
+        "doc_id": "a341b690178905e3b8880ffb3258597a78de6cbaae5cdf5f0633cae30407a9ed",
+        "start": 4267,
+        "end": 5421,
+        "text": "After the border clash with China, Indian officials said they planned to invite Australia to annual naval exercises alongside Japan and the US, signaling progress on the on-again, off-again security grouping of the four nations known as the Quad.\nIt will not be easy to coordinate efforts. Some China hawks in Trump’s inner circle still want to try and force a Soviet-style collapse of the Chinese Communist Party, an approach other nations would not support, one US official said.\nIn a June 15 meeting with US Secretary of State Mike Pompeo, EU High Representative for Foreign Affairs and Security Policy Josep Borrell suggested a dedicated dialogue with the US focused solely on China.\nHowever, an official close to French President Emmanuel Macron warned the EU should not become a mediator between Washington and Beijing, in part because Europe had its own agenda and proposals.\nMeanwhile, from Africa to Southeast Asia, China’s economic diplomacy — often in regions largely ignored by the Trump administration and US investors — makes ties with Beijing too valuable to throw out.\nIn some ways, Trump’s approach to China has created a vicious cycle. ",
+        "action_ids": []
+      },
+      {
+        "unit_id": "06adaff782d2bada8fe314f5",
+        "doc_id": "8ad33f0b7def239de524e357d04c2d41713d85bd474de364d7384d628757bbc4",
+        "start": 3279,
+        "end": 4466,
+        "text": "Since the San Francisco summit, experts have described the relationship between the two countries as being in a state of \"dynamic stability.\" While both nations are trying to maintain stability in a general sense, the US has not yet scaled back its intention to suppress China. Specifically, Washington has been actively challenging China's interests in the South China Sea and the Taiwan question.\nDiao said to tussle on one hand and cooperate on the other is and will be the new normal of China-US interactions, and Liu's visit is a reflection of such a scenario.\nLiu's trip to the US has attracted wide media coverage, especially in the island of Taiwan. Some Taiwan media speculate the Taiwan question will be a priority in the discussions as the Taiwan regional leader election will be held this weekend. \nOn Sunday, the Chinese Ministry of Foreign Affairs announced that China has decided to impose sanctions on five US defense companies over their arms sales to island of Taiwan. Citing a Pentagon release last month, Reuters reported that the US State Department has approved a $300 million sale of equipment to help maintain the island of Taiwan's tactical information systems.\n",
+        "action_ids": [
+          "act_9969589630743b7e2eb7"
+        ]
+      },
+      {
+        "unit_id": "c0a1b9c9bd97af20b016920f",
+        "doc_id": "7fcbd0b11f8dbb68becf1d75f6b54e10f2aefbe3ed50184c2b3630dfe36dca36",
+        "start": 1134,
+        "end": 2302,
+        "text": "\"Countries like Japan and Australia have been used as US tools,\" it said.\n\"It's fair to say Japan and Australia set a bad example by interpreting their biggest trading partner, China, as a 'security threat', acting at the behest of the US.\"\nMr Morrison has conducted talks with Japanese Prime Minister Yoshihide Suga in Tokyo, where Chinese expansionism, defence, trade and a coronavirus travel bubble are believed on the agenda.\nGlobal Times insisted China was interested in \"peaceful development\" in the Indo-Pacific, claiming: \"The US, Japan and Australia are forcing China to explore deeper military cooperation with others. \"\nCanberra's relationship with Beijing is at a frosty low, with China flexing its trade muscle to ban Australian imports of coal, beef, wine, timber, grain and lobsters.\nBeijing's building of islands in the South China Sea and its declaration of an air defence zone in waters of the East China Sea has unsettled the US and alarmed regional neighbours such as Japan.\nChina has slowly been consolidating its military presence on seven artificial islands in the South China Sea, bringing in defence systems and increasing radar capabilities.\n",
+        "action_ids": []
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "label": "sanctions / said / russia",
+    "label_source": "automatic_keywords",
+    "keywords": [
+      "sanctions",
+      "said",
+      "russia",
+      "iran",
+      "ukraine",
+      "russian",
+      "president",
+      "trump",
+      "united",
+      "israel",
+      "states",
+      "war",
+      "united states",
+      "nuclear",
+      "foreign"
+    ],
+    "n_units": 11022,
+    "n_articles": 3443,
+    "representatives": [
+      {
+        "unit_id": "23a15e35318b1ec4af576d08",
+        "doc_id": "40f7b61ed5696717a61b675f671aeb1e3ed4d295d415aaa22ee7c411dbc20ad1",
+        "start": 3134,
+        "end": 4043,
+        "text": "According to The Wall Street Journal, both Saudi Crown Prince Mohammed bin Salman and Abu Dhabi Crown Prince Sheikh Mohammed bin Zayed Al Nahyan have declined to speak by phone with President Biden in an attempt to draw American attention to the quid pro quo they are seeking — “more oil output for more arms and assistance in fighting” against the people of in Yemen.\nRussian President Vladimir Putin on February 24 ordered a “special military operation” in Ukraine’s Donbas region. Putin said his country was defending Russian-speaking communities through the \"demilitarisation and de-Nazification\" of Ukraine so that their neighbor became neutral and no longer threatened Russia.\nUS President Joe Biden, however, called the Russian action an \"unprovoked and unjustified attack,\" and the mainstream American media described it as the biggest assault on a European state since World War Two attack by Russia.",
+        "action_ids": []
+      },
+      {
+        "unit_id": "db8aaf9ce8cd06057498a4cd",
+        "doc_id": "f284ebf39f7f526cd24c6ffb3893457d0477137a44c7a6e442270b8c97063856",
+        "start": 1097,
+        "end": 1604,
+        "text": "The US announced sanctions in July on six individuals and entities in four countries, including China, for their roles in supporting the Islamic Revolutionary Guard Corps (IRGC) and its primary transport network, Mahan Air.\nWashington's campaign to isolate Tehran from the global financial system follows the US-Iran war, which began on Feb. 28.\nThe tensions also coincide with Chinese President Xi Jinping's scheduled reciprocal visit to the US following US President Donald Trump's trip to Beijing in May.",
+        "action_ids": [
+          "act_fa490609a7289882cc8c"
+        ]
+      },
+      {
+        "unit_id": "8d2b3e921648c45a0ba913a9",
+        "doc_id": "8ef61f035d3d2bee3c3dcc1e911a30a0845ef5059075f554ae58c91327e119ba",
+        "start": 3306,
+        "end": 4502,
+        "text": "On September 2, 2020, the United States government imposed sanctions on ICC prosecutor Fatou Bensouda in response to an investigation by the court into US war crimes in Afghanistan. Despite this, the Biden administration publicly welcomed a war crimes investigation by the ICC against Russian President Vladimir Putin over the war in Ukraine.\nEarly last month, Israel initiated the so-called “Generals’ Plan” in northern Gaza, and Israeli officials directly stated their intention to stop all food and water from entering into northern Gaza in an effort to force the population out through starvation. As part of the plan, anyone who remains is to be treated as an enemy combatant, subject to being killed.\nLater in October, US Secretary of State Antony Blinken traveled to Israel to meet with Netanyahu. During their meeting, the two sides explicitly discussed the so-called “Generals’ Plan.” After the discussion, Blinken issued a blanket endorsement of Israel’s war aims in an effective approval of the plan.\nSince then, the amount of food entering northern Gaza has fallen to the lowest level since the start of the invasion, with a UN panel warning that famine is imminent in northern Gaza. ",
+        "action_ids": [
+          "act_0041faad5e665aa5c453"
+        ]
+      },
+      {
+        "unit_id": "97811e8585d7bd0ab9951955",
+        "doc_id": "d3e443dd6f1815364e22d4879349a42323797d361924a3052ee83ca96a8bafbb",
+        "start": 14727,
+        "end": 15835,
+        "text": "Not in America's stead, Belarus perceives this meddling in their affairs not as freedom advocacy but as an assault on its sovereignty, which makes it even more skeptical towards the West.\nIn response to the presidential election, Donald Trump requested Congress to introduce the sanctions imposed on President Alexander Lukashenko, his inner circle, and state-run enterprises in Belarus. These sanctions are intended to assist the country's opposition and pressure the regime for human rights abuses and suppression of democracy.\nWhile the story of each country is unique and different from America's, the tension is similar: the superpower with global reach often leaves imprints to its actions-sometimes building alliances and sometimes long-standing rivalries.\nSanctions: The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) has imposed sanctions on 19 persons, 14 entities, and one aircraft. Their inclusion comprises individuals and entities whom OFAC found had been involved in the militarisation of Ukraine by producing military resources and transshipping goods into Russia. ",
+        "action_ids": [
+          "act_7b1de16f910c49844c06"
+        ]
+      },
+      {
+        "unit_id": "483afcccd7de62b58c63f6fc",
+        "doc_id": "e729f4d4b4fc4eb7b702ffc46d02a7f018c77c94c36eee2f9da789e0f1a5c2d4",
+        "start": 1101,
+        "end": 2117,
+        "text": "Trump also pressed Sharaa to expel Palestinian militants, control ISIS detainee camps, and support reconstruction and counterterrorism cooperation.\nSharaa, a former Islamist fighter who led the ouster of Bashar al-Assad in December, received no public commitment on normalization with Israel from Syria, though the Syrian foreign ministry praised the sanctions decision as “historic.”\nCelebrations erupted in Damascus following the announcement, though Syria remains on the US terror sponsor list.\nMeanwhile, controversy brewed as Trump prepared to visit Qatar, which offered a $400 million luxury jet as a potential Air Force One replacement that may later be gifted to Trump personally, prompting Democratic backlash over constitutional and security concerns.\nAmnesty Accuses Uganda of Violating South Sudan Arms Embargo\nAmnesty International called on the UN Security Council to enforce and renew the arms embargo on South Sudan, citing a breach involving the deployment of Ugandan troops and military equipment.\n",
+        "action_ids": [
+          "act_232546292b53aab37d34",
+          "act_e6f8a35ec134b4386263"
+        ]
+      },
+      {
+        "unit_id": "afa3c5d993914f6223ccc43a",
+        "doc_id": "52a412a2bf8d249f0bcae9bdfbc87d7cdd0b60135fbb2b300d56766d383c33fb",
+        "start": 1107,
+        "end": 2269,
+        "text": "Shortly before the joint announcement, Iran's foreign ministry spokesman Nasser Kanani said on X that \"spreading false and misleading news about the transfer of Iranian weapons to some countries\" was \"ugly propaganda\" and a lie.\nHe charged that it aimed to conceal \"the dimensions of the massive illegal arms support of the United States and some Western countries for the genocide in the Gaza Strip\", where Israel is at war with the Palestinian militant group Hamas.\nUS to impose sanctions\nUS Secretary of State Antony Blinken also announced that the United States would impose fresh sanctions on Iran soon.\nDuring a visit to London, he claimed that Iran has sent short-range missiles to Russia, expected to be used against Ukraine within weeks.\nBlinken asserted that dozens of Russian military personnel have trained in Iran using the Fath-360 missile, which has a range of 120 kilometers.\n\"We've warned Iran privately that taking this step would constitute a dramatic escalation,\" Blinken said at a news conference in London. \"Russia has now received shipments of these ballistic missiles and will likely use them within weeks in Ukraine against Ukrainians.\"\n",
+        "action_ids": [
+          "act_695447b974df83bc5049",
+          "act_bf8039f95e6adc01a642"
+        ]
+      }
+    ]
+  }
+]

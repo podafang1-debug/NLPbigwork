@@ -1,0 +1,17 @@
+{
+  "source_scope_id": "",
+  "confirmed_by_human": "",
+  "policy_definition": "Within the prespecified official source channels, a publicly announced new/expanded government economic restriction by source on target during (as_of_date, window_end].",
+  "official_channels_by_source": {
+    "AUS": [],
+    "CAN": [],
+    "CHN": [],
+    "JPN": [],
+    "KOR": [],
+    "MEX": [],
+    "USA": []
+  },
+  "window_search_protocol": "",
+  "coverage_limitations": "",
+  "complete": false
+}

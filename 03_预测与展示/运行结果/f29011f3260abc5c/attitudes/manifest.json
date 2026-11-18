@@ -1,0 +1,10 @@
+{
+  "data_version": "f29011f3260abc5c",
+  "article_records": 12243,
+  "action_records": 10849,
+  "directly_reviewed_articles": 40,
+  "directly_reviewed_actions": 40,
+  "unreviewed_actions": 10809,
+  "others": "Uncertain baseline outputs retained for reference; coursework stance conclusions use reviewed cases.",
+  "human_gold": false
+}

@@ -1,0 +1,23 @@
+{
+  "active_version": "f29011f3260abc5c",
+  "changed_actions": 8047,
+  "events": 743,
+  "features": 14784,
+  "ranking_folds": 3,
+  "count_forecast_comparisons": 45,
+  "source_quotes_and_utf16_verified": true,
+  "api_store_matches_active_version": true,
+  "forecast_versions_match": true,
+  "latest_ranking_rows": 42,
+  "actual_http_verified_for_active_version": true,
+  "browser_interaction_verified": true,
+  "assistant_review_coverage": 456,
+  "calibrated_true_event_risk_available": false,
+  "remaining": [
+    "Independent event coverage and confirmed negatives are unavailable.",
+    "Full-corpus stance prototypes remain exploratory; coursework conclusions are restricted to reviewed cases.",
+    "All available-evidence documents are included; missing source text stays unknown. Supplement rule labels are low-confidence, not equivalent to model-audited labels.",
+    "456 frozen review tasks do not cover every action; coursework review scope is explicitly documented.",
+    "AI-assisted review and corpus sampling limits are documented; independent gold is not a coursework requirement."
+  ]
+}

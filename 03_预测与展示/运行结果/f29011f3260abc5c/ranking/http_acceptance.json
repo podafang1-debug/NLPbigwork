@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "actual_http": true,
+  "events": 743,
+  "articles": 12243,
+  "data_version": "f29011f3260abc5c",
+  "checked": [
+    "health",
+    "pagination",
+    "contract aliases",
+    "graph",
+    "event",
+    "article",
+    "UTF16 evidence",
+    "ranking",
+    "analysis",
+    "topics",
+    "core7 filter",
+    "400 validation",
+    "HTML"
+  ],
+  "browser_interaction_tested": false,
+  "note": "This command checks HTTP; real browser checks are recorded separately in coursework/browser_acceptance.json."
+}

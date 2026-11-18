@@ -1,0 +1,6 @@
+# Rebuild reviewed tables, figures and the two local forecasting experiments.
+# The demo and data verification themselves need only Python 3.10+ standard library.
+numpy>=2.0,<3
+scipy>=1.13,<2
+scikit-learn>=1.7,<1.8
+matplotlib>=3.9,<4

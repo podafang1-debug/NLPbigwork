@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_bertopic/tables/source.csv",
+      "bytes": 63469434,
+      "sha256": "f51c5670c9c660681fe6c61fa8469e40a634053661afd65b15b1d28f41949c97",
+      "archive": "f51c5670c9c660681fe6.zip",
+      "archive_sha256": "3ce3ce701163262505e0ce19b133ad10a69cb35f44fda05f26b78afea0720267"
+    },
+    {
+      "path": "03_预测与展示/运行结果/f29011f3260abc5c/data/article_texts.jsonl",
+      "bytes": 122648692,
+      "sha256": "c2b803bd6d6efd122150d505ad121105b3b2a0a810422f4a4dbef5ebe2a9ab15",
+      "archive": "c2b803bd6d6efd122150.zip",
+      "archive_sha256": "f948aa25fc4c19b1ff7861fa69b428f0bb39e1eff5b8796910169915a2a34347"
+    },
+    {
+      "path": "03_预测与展示/运行结果/f29011f3260abc5c/topics/semantic_bertopic/reviewed/source.csv",
+      "bytes": 63469434,
+      "sha256": "f51c5670c9c660681fe6c61fa8469e40a634053661afd65b15b1d28f41949c97",
+      "archive": "f51c5670c9c660681fe6.zip",
+      "archive_sha256": "3ce3ce701163262505e0ce19b133ad10a69cb35f44fda05f26b78afea0720267"
+    },
+    {
+      "path": "03_预测与展示/运行结果/f29011f3260abc5c/topics/semantic_bertopic/source.csv",
+      "bytes": 63469434,
+      "sha256": "f51c5670c9c660681fe6c61fa8469e40a634053661afd65b15b1d28f41949c97",
+      "archive": "f51c5670c9c660681fe6.zip",
+      "archive_sha256": "3ce3ce701163262505e0ce19b133ad10a69cb35f44fda05f26b78afea0720267"
+    }
+  ]
+}

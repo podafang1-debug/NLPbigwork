@@ -1,0 +1,67 @@
+{
+  "files": {
+    "articles.jsonl": "978cc9344897145b306a64a40fd9449cdfa14448814a97895838912615fbd0f1",
+    "article_texts.jsonl": "595c3c02b470ad07b96fedea76453388f5d386f2c413e297e96a86f683127bef",
+    "policy_actions.jsonl": "f6bc510b18fdb8d01b12f3638c10186ca91906721187557d2dbcd6f8fac7b5ca",
+    "policy_events.jsonl": "2313ec5b64b88d092f40e1f003ab90ddf90f7ad0f5db1e335dc073fc9876b828"
+  },
+  "config": {
+    "release": "E:\\学习内容\\自然语言处理\\NLPbigwork\\NLP处理方案\\交付包",
+    "output": "E:\\学习内容\\自然语言处理\\NLPbigwork\\分析结果\\主题分析_全量",
+    "seed": 20261105,
+    "sample_size": 0,
+    "languages": [
+      "en"
+    ],
+    "scope": "related",
+    "start_date": "2020-01-01",
+    "end_date": "2026-09-30",
+    "segment_chars": 1200,
+    "evidence_context_chars": 250,
+    "near_duplicate_threshold": 0.92,
+    "k_values": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "selected_k": 6,
+    "svd_components": 50,
+    "max_features": 30000,
+    "seeds": [
+      20261105,
+      42,
+      137
+    ],
+    "min_group_size": 10,
+    "representatives": 6,
+    "bootstrap_repeats": 200,
+    "review_size": 60,
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "model_revision": null,
+    "device": "auto",
+    "batch_size": 4,
+    "max_seq_length": 512,
+    "local_files_only": true,
+    "mask_countries": false,
+    "min_cluster_size": 12,
+    "experiments": [
+      "tfidf_document",
+      "semantic_document",
+      "semantic_segments",
+      "semantic_evidence",
+      "semantic_bertopic"
+    ],
+    "robustness_refits": true,
+    "online_train_end": "2023-12-31",
+    "online_unknown_quantile": 0.05
+  },
+  "counts": {
+    "input": 1800,
+    "eligible": 1233,
+    "selected": 1233
+  },
+  "selection": "stratified exploration sample; not probability-weighted population estimates",
+  "language_boundary": "Upstream article.lang on exact full-body match; heuristic diagnostic only",
+  "evidence_quotes_verified": 4198
+}

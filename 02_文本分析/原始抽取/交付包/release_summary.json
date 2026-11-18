@@ -1,0 +1,112 @@
+{
+  "release_version": "1.0",
+  "documents": 1800,
+  "documents_with_actions": 1238,
+  "article_labels": {
+    "historical_only": 833,
+    "new_policy_action": 600,
+    "threat_or_preparation": 157,
+    "unrelated": 550,
+    "relief_or_reversal": 126,
+    "uncertain": 12
+  },
+  "action_records": 2858,
+  "verbatim_evidence_quotes": 4198,
+  "exact_evidence_alignment_rate": 1.0,
+  "policy_events": 420,
+  "event_phases": {
+    "relief": 80,
+    "preparation": 37,
+    "new_or_upgrade": 303
+  },
+  "event_nodes_used": [
+    "AUS",
+    "CAN",
+    "CHN",
+    "ECU",
+    "HKG",
+    "JPN",
+    "KHM",
+    "KOR",
+    "MEX",
+    "MYS",
+    "PLW",
+    "PRK",
+    "RUS",
+    "TWN",
+    "USA"
+  ],
+  "pacific_codebook_entries": 54,
+  "upstream_covered_countries": [
+    "AUS",
+    "CAN",
+    "CHN",
+    "JPN",
+    "KOR",
+    "MEX",
+    "USA"
+  ],
+  "new_or_upgrade_outcomes": 303,
+  "strict_dated_outcomes": 120,
+  "dyad_week_feature_rows": 14784,
+  "positive_labeled_feature_rows": 195,
+  "negative_labels_fabricated": 0,
+  "feature_observation_cutoff": "2026-09-30",
+  "article_temporal_ineligible": 84,
+  "explicit_dateline_date_corrections": 20,
+  "graph_exclusion_reasons": {
+    "target_outside_pacific_or_unknown": 929,
+    "historical_or_context_only": 1447,
+    "imposer_outside_pacific_or_unknown": 258,
+    "economic_instrument_not_specified": 1186,
+    "low_evidence_confidence": 185,
+    "conditional_or_negated": 110,
+    "self_dyad": 9,
+    "announcement_date_after_article": 2
+  },
+  "entity_scope_graph_normalizations": 98,
+  "audit_changes": {
+    "documents_rewritten": 1178,
+    "article_label_sets_changed": 529,
+    "action_counts_changed": 537
+  },
+  "audit_reasoning_routes": {
+    "low": 325,
+    "none": 1472,
+    "source_read": 3
+  },
+  "api_usage_successful_records": {
+    "audit_prompt_tokens": 6613281,
+    "audit_completion_tokens": 3069084,
+    "audit_total_tokens": 9682365,
+    "audit_prompt_cache_hit_tokens": 4247168,
+    "audit_prompt_cache_miss_tokens": 2366113,
+    "extract_prompt_tokens": 4997608,
+    "extract_completion_tokens": 827473,
+    "extract_total_tokens": 5825081,
+    "extract_prompt_cache_hit_tokens": 3123711,
+    "extract_prompt_cache_miss_tokens": 1873897
+  },
+  "extractor_models": {
+    "deepseek-flash": 1795,
+    "deepseek-v4-pro": 4,
+    "current-assistant-source-adjudication": 1
+  },
+  "source_read_audit_recoveries": 3,
+  "disagreement_reconciliation_documents": 53,
+  "disagreement_documents_restored": 36,
+  "scope_gate_excluded_actions": 258,
+  "scope_gate_exclusion_reasons": {
+    "domestic_regulation": 66,
+    "generic_context_only": 55,
+    "non_economic_measure": 40,
+    "private_or_consumer_action": 18,
+    "no_official_action": 44,
+    "aid_or_benefit": 25,
+    "unsupported_by_source": 9,
+    "ordinary_pricing": 1
+  },
+  "precision_recall_f1_against_human_gold": null,
+  "evaluation_boundary": "All labels are machine annotations. Cross-model audit and verbatim alignment are quality controls, not independent human-gold factual accuracy.",
+  "raw_source_scope": "1800 sampled candidates from supplied CAMEO161/162/163 full-text articles; not all raw news"
+}

@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "missing_event_date": 0,
+    "event_date_outside_declared_range": 0,
+    "not_both_core7": 0,
+    "article_rows": 24046,
+    "event_article_rows": 40022,
+    "self_dyad_rows": 16819,
+    "unique_event_ids": 40022,
+    "unique_full_canonical_articles": 12372
+  },
+  "article_quality": {
+    "full": 12405,
+    "empty": 10855,
+    "nav_like": 154,
+    "too_short": 514,
+    "paywall_partial": 116,
+    "error_page": 2
+  },
+  "full_article_languages": {
+    "en": 12391,
+    "es": 2,
+    "nl": 1,
+    "id": 1,
+    "ru": 2,
+    "de": 4,
+    "fr": 1,
+    "hi": 1,
+    "it": 2
+  },
+  "joined_event_quality": {
+    "empty": 17835,
+    "full": 20877,
+    "nav_like": 282,
+    "too_short": 827,
+    "paywall_partial": 198,
+    "error_page": 3
+  },
+  "event_date_min": "2020-01-01",
+  "event_date_max": "2026-09-30",
+  "cameo_counts": {
+    "161": 14230,
+    "162": 2489,
+    "163": 23078,
+    "1621": 158,
+    "1623": 19,
+    "1622": 48
+  },
+  "boundary": "Event dates differ from article publication/availability dates; CAMEO is a retrieval label."
+}

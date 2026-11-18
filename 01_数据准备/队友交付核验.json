@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-09",
+  "scope": "队友原始交付目录，与Git HEAD及既存来源摘要比较",
+  "current_directory": "01_数据准备\\上游语料",
+  "git_tracked_files": 13262,
+  "same_as_git": 13261,
+  "missing_before_restore": [],
+  "restored": [],
+  "changed_from_git": [
+    "数据/sanction_articles.csv"
+  ],
+  "large_file_hashes": [
+    {
+      "file": "01_数据准备/上游语料/数据\\sanction_articles.jsonl",
+      "matches_prior_sha256": true
+    },
+    {
+      "file": "01_数据准备/上游语料/数据\\sanction_event_article.jsonl",
+      "matches_prior_sha256": true
+    }
+  ],
+  "limitation": "只验证当前提供的交付包；未交付的上游src和原始GDELT下载不在误删检查范围。",
+  "csv_newline_only_difference": true,
+  "content_changed_from_git": [],
+  "inventory": {
+    "sanction_articles.jsonl": {
+      "records": 24046,
+      "bytes": 88694203
+    },
+    "sanction_event_article.jsonl": {
+      "records": 40022,
+      "bytes": 199452949
+    },
+    "sanction_events.jsonl": {
+      "records": 40022,
+      "bytes": 158678614
+    },
+    "article_text_txt_files": 13255
+  }
+}

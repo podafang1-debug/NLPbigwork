@@ -1,0 +1,76 @@
+[
+  {
+    "parent": "merge_0",
+    "children": [
+      "1",
+      "2"
+    ],
+    "leaf_topics": [
+      1,
+      2
+    ],
+    "average_cosine": 0.869520902633667,
+    "label": null
+  },
+  {
+    "parent": "merge_1",
+    "children": [
+      "0",
+      "3"
+    ],
+    "leaf_topics": [
+      0,
+      3
+    ],
+    "average_cosine": 0.8359730243682861,
+    "label": null
+  },
+  {
+    "parent": "merge_2",
+    "children": [
+      "merge_0",
+      "merge_1"
+    ],
+    "leaf_topics": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "average_cosine": 0.8094271719455719,
+    "label": null
+  },
+  {
+    "parent": "merge_3",
+    "children": [
+      "5",
+      "merge_2"
+    ],
+    "leaf_topics": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "average_cosine": 0.7696617990732193,
+    "label": null
+  },
+  {
+    "parent": "merge_4",
+    "children": [
+      "4",
+      "merge_3"
+    ],
+    "leaf_topics": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "average_cosine": 0.741296362876892,
+    "label": null
+  }
+]

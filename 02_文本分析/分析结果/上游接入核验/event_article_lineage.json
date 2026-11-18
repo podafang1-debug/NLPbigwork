@@ -1,0 +1,7 @@
+{
+  "candidate_event_links": 3380,
+  "found_links": 3380,
+  "missing": [],
+  "url_mismatches": [],
+  "boundary": "Event-to-article identity checked against joined upstream; body quality matched independently against article versions."
+}

@@ -1,0 +1,21 @@
+{
+  "candidate_articles": 1800,
+  "verified_exact_full_bodies": 1800,
+  "selected_articles": 1233,
+  "language_disagreements": 2,
+  "selected_doc_ids_unchanged": true,
+  "texts_unchanged": true,
+  "review_groups_unchanged": true,
+  "url_overlap_counts": {
+    "candidate_model_time_split": 0,
+    "full_review_development_test": 0,
+    "online_train_test": 0,
+    "pilot_review_development_test": 0
+  },
+  "core7_graph_actions": 398,
+  "core7_graph_action_articles": 280,
+  "analysis_actions_total": 2822,
+  "model_rerun_required": false,
+  "reason_no_rerun": "Language correction does not change selected documents, texts, groups or model parameters.",
+  "human_review20_status": "See review20/sampling_manifest.json; no assistant-generated human labels."
+}

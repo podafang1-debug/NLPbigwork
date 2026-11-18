@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "compared_parameters": [
+    "seed",
+    "languages",
+    "scope",
+    "start_date",
+    "end_date",
+    "segment_chars",
+    "evidence_context_chars",
+    "near_duplicate_threshold",
+    "k_values",
+    "selected_k",
+    "svd_components",
+    "max_features",
+    "seeds",
+    "min_group_size",
+    "model",
+    "model_revision",
+    "max_seq_length",
+    "mask_countries",
+    "min_cluster_size",
+    "experiments",
+    "robustness_refits"
+  ],
+  "differences": {},
+  "pilot_config_sha256": "45b00e550935e80e409ba76de32ef3bf1acf6258bc20cdf82655f99fafa9110d",
+  "full_config_sha256": "e8aba2fe4415246afcce324d8c54b88049289a00907bd317b38036ad8f24f75f",
+  "boundary": "Sample size and output differ intentionally; runtime device is recorded separately."
+}

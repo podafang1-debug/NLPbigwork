@@ -1,0 +1,7 @@
+{
+  "backend": "tfidf_svd",
+  "features": 30000,
+  "dimensions": 50,
+  "fit_scope": "retrospective_selected_units",
+  "unit_weighting": "per_document_total_one"
+}

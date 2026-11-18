@@ -1,0 +1,6 @@
+﻿method,topics,assigned_articles,articles,seed_ARI_low,seed_ARI_high,unit,boundary
+tfidf_document,6,1233,1233,0.4196071312348073,0.54170681859981,article,"ARI is partition stability, not accuracy; granularities differ."
+semantic_document,6,1233,1233,0.8883101250326169,0.8945802356964809,article,"ARI is partition stability, not accuracy; granularities differ."
+semantic_segments,6,1233,1233,0.7659439960288444,0.8473269499455243,source_unit,"ARI is partition stability, not accuracy; granularities differ."
+semantic_evidence,6,1221,1233,0.7737590104414551,0.8555961608586026,source_unit,"ARI is partition stability, not accuracy; granularities differ."
+semantic_bertopic,19,991,1233,0.7064146956361343,0.7140851166895408,article,"ARI is partition stability, not accuracy; granularities differ."

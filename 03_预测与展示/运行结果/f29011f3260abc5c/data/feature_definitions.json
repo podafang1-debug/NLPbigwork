@@ -1,0 +1,5 @@
+{
+  "candidate_article_count": "Distinct fixed-pool candidate articles by upstream_directed_pairs and available_date, independent of extracted action presence. Upstream directions are retrieval metadata, not verified policy labels.",
+  "action_article_count": "Distinct articles with analysis-eligible extracted actions for the directed country pair.",
+  "windows": "(as_of_date - window_days, as_of_date]; temporally eligible articles/actions only."
+}

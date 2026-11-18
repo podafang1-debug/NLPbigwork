@@ -1,0 +1,11 @@
+﻿left,right,common_articles,both_assigned,primary_topic_ARI,boundary
+tfidf_document,semantic_document,1233,1233,0.4418769235941679,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+tfidf_document,semantic_segments,1233,1233,0.3249685646000542,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+tfidf_document,semantic_evidence,1233,1221,0.39705659979739494,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+tfidf_document,semantic_bertopic,1233,991,0.35212346759859764,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+semantic_document,semantic_segments,1233,1233,0.49231597267565674,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+semantic_document,semantic_evidence,1233,1221,0.6601370458281715,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+semantic_document,semantic_bertopic,1233,991,0.404992874156195,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+semantic_segments,semantic_evidence,1233,1221,0.4114868393551632,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+semantic_segments,semantic_bertopic,1233,991,0.4123995285828422,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
+semantic_evidence,semantic_bertopic,1233,984,0.35363133175149325,Partition agreement on both-assigned articles; not multi-label accuracy or ranking.
