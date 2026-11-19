@@ -64,6 +64,20 @@ def verify(data_only=True):
             raise ValueError('Full-corpus topic methods incomplete')
         if any(r['articles']!=summary['frozen_topic_articles'] for r in acceptance['experiments_checked'].values()):
             raise ValueError('Topic methods do not cover current full-text input')
+    if manifest.get('fingerprint_schema')=='normalized-text-v2':
+        lineage=read_jsonl(data/'lineage.jsonl')
+        if {r['doc_id'] for r in lineage}!=article_ids or len(lineage)!=len(article_ids):
+            raise ValueError('Article lineage coverage mismatch')
+        recorded={a['action_id']:a['event_id'] for r in lineage for a in r['actions']}
+        if recorded!={a['action_id']:a['event_id'] for a in actions}:raise ValueError('Lineage action/event mismatch')
+        for fold in counts['semantic_folds']:
+            if fold['last_fit_document_date']>=fold['fit_cutoff']:raise ValueError('Semantic reduction used future documents')
+        from .git_largefiles import sha
+        vector_folder=topic_root(data)/'experiments/semantic_document'
+        current={name:sha(vector_folder/name) for name in ['units.jsonl','features.npy']}
+        if any(fold['source_sha256']!=current for fold in counts['semantic_folds']):
+            raise ValueError('Semantic vector inputs changed')
+        if len(counts['metrics'])!=63:raise ValueError('Seven-method count forecast incomplete')
     result={'passed':True,'data_version':directory.name,'counts':manifest['counts'],'source_quotes_verified':True,
             'prediction_input_versions_verified':True,'data_only':data_only,'external_model_calls':0}
     write_json(directory/'coursework/program_acceptance.json',result);print(json.dumps(result,ensure_ascii=False));return result
@@ -104,7 +118,7 @@ def package(destination=None):
             dirs[:]=[d for d in dirs if d not in omit]
             for name in names:
                 p=Path(current)/name
-                if p.suffix in {'.pyc','.zip','.validated'} or name.startswith('.') or name in {'features.npy','验收调试.png','压缩包校验.json'}:continue
+                if p.suffix in {'.pyc','.zip','.validated'} or name.startswith('.') or name in {'验收调试.png','压缩包校验.json'}:continue
                 if name=='预测明细.csv' and not p.is_relative_to(data.parent):continue
                 paths.append(p)
     for name in ['README.md','01_数据准备/README.md','02_文本分析/README.md','03_预测与展示/README.md','run.py','开始演示.cmd','重建结果.cmd','requirements-coursework.txt','restore_coursework.py','03_预测与展示/运行结果/active.json']:

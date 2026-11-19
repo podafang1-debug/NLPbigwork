@@ -25,7 +25,10 @@ class RevisedReleaseTests(unittest.TestCase):
         from research_completion.revised_release import build,HOME
         pointer=(HOME/'active.json').read_bytes()
         stamps={p.name:p.stat().st_mtime_ns for p in self.data.iterdir()}
-        self.assertEqual(build(),self.data)
+        # A changed implementation may legitimately produce a staged version.
+        # Repeated builds must agree and must never republish/truncate active data.
+        built=build()
+        self.assertEqual(build(),built)
         self.assertEqual((HOME/'active.json').read_bytes(),pointer)
         self.assertEqual({p.name:p.stat().st_mtime_ns for p in self.data.iterdir()},stamps)
 

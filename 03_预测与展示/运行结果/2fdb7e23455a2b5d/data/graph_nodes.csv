@@ -1,0 +1,55 @@
+﻿id,name_zh,name_en,upstream_covered,has_extracted_event,scope_rule
+ASM,美属萨摩亚,American Samoa,False,False,Pacific coast including marginal seas or Pacific island economy
+AUS,澳大利亚,Australia,True,True,Pacific coast including marginal seas or Pacific island economy
+BRN,文莱,Brunei,False,False,Pacific coast including marginal seas or Pacific island economy
+CAN,加拿大,Canada,True,True,Pacific coast including marginal seas or Pacific island economy
+CHL,智利,Chile,False,False,Pacific coast including marginal seas or Pacific island economy
+CHN,中国,China,True,True,Pacific coast including marginal seas or Pacific island economy
+COK,库克群岛,Cook Islands,False,False,Pacific coast including marginal seas or Pacific island economy
+COL,哥伦比亚,Colombia,False,False,Pacific coast including marginal seas or Pacific island economy
+CRI,哥斯达黎加,Costa Rica,False,False,Pacific coast including marginal seas or Pacific island economy
+ECU,厄瓜多尔,Ecuador,False,True,Pacific coast including marginal seas or Pacific island economy
+FJI,斐济,Fiji,False,False,Pacific coast including marginal seas or Pacific island economy
+FSM,密克罗尼西亚联邦,Micronesia,False,False,Pacific coast including marginal seas or Pacific island economy
+GTM,危地马拉,Guatemala,False,False,Pacific coast including marginal seas or Pacific island economy
+GUM,关岛,Guam,False,False,Pacific coast including marginal seas or Pacific island economy
+HKG,中国香港,Hong Kong,False,True,Pacific coast including marginal seas or Pacific island economy
+HND,洪都拉斯,Honduras,False,False,Pacific coast including marginal seas or Pacific island economy
+IDN,印度尼西亚,Indonesia,False,False,Pacific coast including marginal seas or Pacific island economy
+JPN,日本,Japan,True,True,Pacific coast including marginal seas or Pacific island economy
+KHM,柬埔寨,Cambodia,False,True,Pacific coast including marginal seas or Pacific island economy
+KIR,基里巴斯,Kiribati,False,False,Pacific coast including marginal seas or Pacific island economy
+KOR,韩国,South Korea,True,True,Pacific coast including marginal seas or Pacific island economy
+MAC,中国澳门,Macao,False,False,Pacific coast including marginal seas or Pacific island economy
+MEX,墨西哥,Mexico,True,True,Pacific coast including marginal seas or Pacific island economy
+MHL,马绍尔群岛,Marshall Islands,False,False,Pacific coast including marginal seas or Pacific island economy
+MNP,北马里亚纳群岛,Northern Mariana Islands,False,False,Pacific coast including marginal seas or Pacific island economy
+MYS,马来西亚,Malaysia,False,True,Pacific coast including marginal seas or Pacific island economy
+NCL,新喀里多尼亚,New Caledonia,False,False,Pacific coast including marginal seas or Pacific island economy
+NIC,尼加拉瓜,Nicaragua,False,False,Pacific coast including marginal seas or Pacific island economy
+NIU,纽埃,Niue,False,False,Pacific coast including marginal seas or Pacific island economy
+NRU,瑙鲁,Nauru,False,False,Pacific coast including marginal seas or Pacific island economy
+NZL,新西兰,New Zealand,False,False,Pacific coast including marginal seas or Pacific island economy
+PAN,巴拿马,Panama,False,False,Pacific coast including marginal seas or Pacific island economy
+PCN,皮特凯恩群岛,Pitcairn,False,False,Pacific coast including marginal seas or Pacific island economy
+PER,秘鲁,Peru,False,False,Pacific coast including marginal seas or Pacific island economy
+PHL,菲律宾,Philippines,False,False,Pacific coast including marginal seas or Pacific island economy
+PLW,帕劳,Palau,False,True,Pacific coast including marginal seas or Pacific island economy
+PNG,巴布亚新几内亚,Papua New Guinea,False,False,Pacific coast including marginal seas or Pacific island economy
+PRK,朝鲜,North Korea,False,True,Pacific coast including marginal seas or Pacific island economy
+PYF,法属波利尼西亚,French Polynesia,False,False,Pacific coast including marginal seas or Pacific island economy
+RUS,俄罗斯,Russia,False,True,Pacific coast including marginal seas or Pacific island economy
+SGP,新加坡,Singapore,False,False,Pacific coast including marginal seas or Pacific island economy
+SLB,所罗门群岛,Solomon Islands,False,False,Pacific coast including marginal seas or Pacific island economy
+SLV,萨尔瓦多,El Salvador,False,False,Pacific coast including marginal seas or Pacific island economy
+THA,泰国,Thailand,False,False,Pacific coast including marginal seas or Pacific island economy
+TKL,托克劳,Tokelau,False,False,Pacific coast including marginal seas or Pacific island economy
+TLS,东帝汶,Timor-Leste,False,False,Pacific coast including marginal seas or Pacific island economy
+TON,汤加,Tonga,False,False,Pacific coast including marginal seas or Pacific island economy
+TUV,图瓦卢,Tuvalu,False,False,Pacific coast including marginal seas or Pacific island economy
+TWN,中国台湾,Taiwan,False,True,Pacific coast including marginal seas or Pacific island economy
+USA,美国,United States,True,True,Pacific coast including marginal seas or Pacific island economy
+VNM,越南,Viet Nam,False,False,Pacific coast including marginal seas or Pacific island economy
+VUT,瓦努阿图,Vanuatu,False,False,Pacific coast including marginal seas or Pacific island economy
+WLF,瓦利斯和富图纳,Wallis and Futuna,False,False,Pacific coast including marginal seas or Pacific island economy
+WSM,萨摩亚,Samoa,False,False,Pacific coast including marginal seas or Pacific island economy

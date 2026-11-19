@@ -1,0 +1,123 @@
+{
+  "version": "2fdb7e23455a2b5d",
+  "fingerprint_schema": "normalized-text-v2",
+  "source_sha256": {
+    "articles.jsonl": "978cc9344897145b306a64a40fd9449cdfa14448814a97895838912615fbd0f1",
+    "policy_actions.jsonl": "f6bc510b18fdb8d01b12f3638c10186ca91906721187557d2dbcd6f8fac7b5ca",
+    "policy_events.jsonl": "2313ec5b64b88d092f40e1f003ab90ddf90f7ad0f5db1e335dc073fc9876b828",
+    "article_texts.jsonl": "595c3c02b470ad07b96fedea76453388f5d386f2c413e297e96a86f683127bef",
+    "annotations_1800.jsonl": "67260f5a9d49639f5dff11b81c0c5005247f8181b4bba5d77eb511aa8ded0ca2",
+    "graph_nodes.csv": "384d385d0e12adcca4e72504c3bd86cf42eab26f49aa00dffbc366118acedbeb"
+  },
+  "pipeline_sha256": {
+    "02_文本分析/research_completion/revised_release.py": "ad8b371873f045ea91f59953bc6b9aa4156bfe326e7bd3d872d953d844dd7f19",
+    "02_文本分析/research_completion/coursework_data.py": "06282626ee4bf9a861d12cce04623a3deab7757e792f7673d71fb2dede94fbbc",
+    "02_文本分析/research_completion/final_checks.py": "7f71c21568bb86e1cc78fe95bd642fa1e40e56fb43f321282ba08a222faf3f57",
+    "02_文本分析/research_completion/coursework_analysis.py": "72e3f49ed8532fc620d3b7efdb97cd23eb9ebc999c59f9f5860ba6dae8cdd2bf",
+    "02_文本分析/research_completion/coursework.py": "2cae39f7ebb6dd5cacca6be97ab525dd2cf3f6e4506339f90d180664c9e93259",
+    "02_文本分析/research_completion/full_corpus.py": "13d9b7876ed108cd45888d2d0086024e6cb83a731f48aa659af938ef3ebd497c",
+    "02_文本分析/topic_analysis/experiments.py": "e803b9a060603374c7ecf02d4e8abc30b640641c5bf1e8ea0ed547c51bcbf1db",
+    "02_文本分析/topic_analysis/models.py": "f272f27601c970336bfeb9db6c55457b14445705f5676b577de71a4bcce03e46",
+    "02_文本分析/topic_analysis/corpus.py": "02fccbf6988fddd426999ddd539190302e57274619a5e2b4f41244a926f8d215",
+    "run.py": "4125c81d78846ecb979e473324c5b9726e32b7d6b4b162ae0fbe3c6fe507ba48",
+    "02_文本分析/topic_analysis/analysis.py": "e74eaa75ce56716db0ee2c47a63c85e1908c03b5fd57adf74207d403750e4b35",
+    "03_预测与展示/downstream/count_forecast.py": "8790fa6364fa94c29a1b3839cb706569377e885af6bb17687f15b51239752423",
+    "03_预测与展示/downstream/forecast.py": "d2db7b3e2b1a57c9062fc1967bf7d31c0dd548b69b7cdebb47ae3a61c2a433ab",
+    "03_预测与展示/downstream/integration.py": "699d4dedc54f92a7f76b2b8e99270962d82a673475bd7455f1b8d2868fac5f3b",
+    "03_预测与展示/downstream/contracts.py": "6dba48e34fd1f05b8f8281be0410e45b0c143cdbc63f81a36c726bad4990d554",
+    "02_文本分析/research_completion/restoration.py": "9d0390f9b1606af86a8038e9abe45436f9398ed0477e644b47079c82ab66fcd8",
+    "02_文本分析/research_completion/git_largefiles.py": "c303462ef424a1b46c54f6fd9c6182a62b5359a3933c61a3127e37ab229e50b2",
+    ".gitattributes": "cc4cda4df59dce8a8e731b6a6a29d0ec1473f69151ebb8a39c4b63e31251f836",
+    "03_预测与展示/downstream/server.py": "b9d27ee280fb4c8b4aeb57dfec712ffa554a6bf07e5371984f0e76b09737242c",
+    "03_预测与展示/downstream/index.html": "4c5d351d48c1729244135606ad9f7aacb1961e423602549e40c4b1be00084c0d",
+    "03_预测与展示/downstream/coursework.js": "6e1b54f63bbaf17c29aacebd36196b3dd9168b1b0a46780a6fcf87f42f176f8b"
+  },
+  "review_sha256": {
+    "02_文本分析/research_completion/policy_identity_overrides.json": "5189d8b9c1b2bae992a89531f3722a71da1c0f4940d2666361d7327bef56e752",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/document_index.json": "67df29ac46d2115cc6b919ac159e70fc8a554eab8297b107d3b8f64467c16d4f",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/forecast_review.jsonl": "1c6dd798b73055d3703b5ab1ce2f7c9ba8a60159146817da54d24122ea4c3428",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/reading_packets.json": "6fb86823ef51cbac0b5013a86faeef218e618208ee06c038a77b025dd4ef6f7b",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/text_review.jsonl": "1be2a6dd2ce1ea5a4267924d689275f15f2a122d4d7ed7c5f4d84a9920c2e37e",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/topic_review.jsonl": "b5cb9fd1da42fd1f61b481878f3273e73966ff1e3038cce589e74815c1729bd1",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/upstream_review.jsonl": "79d57ee1415411e183d8c5a4b72d4c356077507ef215396bf775a28a69fe2f10",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/window_packets.json": "149efb21860f09bdb8e4d34870cfb242a4b456464e51447a88fac87a3d88dcfb",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/修正覆盖表.json": "9eab47b839580a95dd983c19d4e95ced1346d77c83b0c3b88b44614a79b4756b",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/全部456项审核结果.jsonl": "26d8541f6795182a76bae197ad3766325f3ea0ee103fb453c2788c6c923fbe42",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/审核完成状态.json": "e9108fe6e7f1aa51f7fb6f4e2a02e9118edfeed049f37a61e925c541083076d0",
+    "02_文本分析/分析结果/研究框架补全/assistant_audit/已阅读原文判断.json": "d6a02a1b4caf8a52ca116bf1a6d94cb86d5c6a9dce6f4c65a33de690df9d771d",
+    "02_文本分析/分析结果/研究框架补全/attitudes/action_attitudes.jsonl": "d6cbff21a2b56f44ba9d2cf3ca77374514863155807fafc9dfae86ee9f673972",
+    "02_文本分析/分析结果/研究框架补全/attitudes/article_sentiment.jsonl": "01d85fc5af88b8dc8c585d6831b6a32066d43ebf21dea6f1833acb8043ec30a1"
+  },
+  "supplement_sha256": {
+    "summary.json": "c59586928a3bb8ddfef1429fbd57a2353751300bc1533d9b96215e56bc4f7a59",
+    "数据包/manifest.json": "b9a8090fb678b131565548b461d83477630b90b926acbe4d6b3891432a26c4ce",
+    "candidates_remaining.jsonl": "63580dbc60f9b34d66cbeafb47fce80be770018b51e690ae7a26185d382abedc",
+    "程序判别/annotations_supplement.jsonl": "689732700e661bad6e2989446c399a6e1ea094113f4d4af36f44ccadddd125e5",
+    "程序判别/policy_actions_supplement.jsonl": "6df29dfe84752e46b823bfb19bf2b5790963ec89742a7f8c48501c032bf029e0",
+    "程序判别/source_article_coverage.jsonl": "db0c9da67d19e5e775df83e2a881054502ade71d4aa50baf0df331f4972fa54b",
+    "程序判别/source_event_coverage.jsonl": "dc7654c1041b455621f10a8d0aa1cc4010ad32ae9d8bff8c18f9d281aaf52c15"
+  },
+  "scope": "full_available_evidence",
+  "topic_directory": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480",
+  "source_coverage": {
+    "original_annotated_documents": 1800,
+    "reused_flash_documents": 320,
+    "local_program_documents": 10123,
+    "total_text_evidence_documents": 12243,
+    "supplement_documents_by_evidence_kind": {
+      "full_text": 10077,
+      "text_fragment": 303,
+      "title_only": 63
+    },
+    "supplement_actions": 7988,
+    "supplement_actions_by_evidence_kind": {
+      "full_text": 7888,
+      "text_fragment": 99,
+      "title_only": 1
+    },
+    "original_actions": 2858,
+    "source_article_rows": 24046,
+    "source_article_rows_without_usable_evidence": 10920,
+    "upstream_event_rows": 40022,
+    "event_alignment_statuses": {
+      "no_usable_article_evidence": 17957,
+      "linked_article_no_action_extracted": 12145,
+      "linked_article_has_actions": 8552,
+      "limited_article_evidence": 1185,
+      "same_direction_and_near_date_candidate": 183
+    },
+    "external_api_calls": 0
+  },
+  "data_sha256": {
+    "annotations.jsonl": "ab7e6fcf551f5934682b30195db5e451add0c336ceb946ebb3c0f4e1b63b513b",
+    "articles.jsonl": "b9c69587e749e7fcd428c025a3642b52da59fb92655d53661a7c5f4532d24126",
+    "article_texts.jsonl": "c2b803bd6d6efd122150d505ad121105b3b2a0a810422f4a4dbef5ebe2a9ab15",
+    "dyad_week_features.csv": "399035e15f085a143b05bbf1498341589567580750e7461d532fd6dfecac2617",
+    "feature_definitions.json": "ca671728c92e4e5a3c01a0c30de07333eef68f19c28e43737f03ab44f210acec",
+    "graph_edges.csv": "b75f9561d324529aa6356f1fa3d4fb191770c24c36450cb5dff2f7e075308cca",
+    "graph_nodes.csv": "384d385d0e12adcca4e72504c3bd86cf42eab26f49aa00dffbc366118acedbeb",
+    "lineage.jsonl": "a50b727d4d1050c382c9f58efef2e3bf5bc9bfb3386fbb0d6b7b4860be130244",
+    "policy_actions.jsonl": "a840e5197970eb6c04ac431c7151070835b69e922873fa8cb3ff85115285eb84",
+    "policy_events.jsonl": "eb27b480a10c72bdac789df89002639446db08d8af12f01e2d427354cba09e02",
+    "positive_outcomes.csv": "de7ac001307252e9500d0562c6de3281dbabea5c07d23a60d2997afbe7e4f9b2",
+    "source_article_coverage.jsonl": "6e01444c5a853ab36269f8d58304d6339093fa533a40f2deb92a6764976c4f95",
+    "source_event_coverage.jsonl": "19291d455211b7e34cb555454c8ce9d663ab1d6055a318f5119aed60c2456a23"
+  },
+  "counts": {
+    "articles": 12243,
+    "actions": 10849,
+    "events": 743,
+    "features": 14784,
+    "changed_actions": 8047,
+    "modified_existing_actions": 56,
+    "added_actions": 7991,
+    "supplement_actions": 7988,
+    "strict_positive_events": 214
+  },
+  "event_phases": {
+    "relief": 150,
+    "preparation": 82,
+    "new_or_upgrade": 511
+  },
+  "boundary": "Versioned assistant-reviewed subset corrections, not exhaustive truth verification; unknown outcomes remain unlabeled."
+}

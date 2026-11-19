@@ -1,10 +1,10 @@
 {
-  "active_version": "f29011f3260abc5c",
+  "active_version": "2fdb7e23455a2b5d",
   "changed_actions": 8047,
   "events": 743,
   "features": 14784,
   "ranking_folds": 3,
-  "count_forecast_comparisons": 45,
+  "count_forecast_comparisons": 63,
   "source_quotes_and_utf16_verified": true,
   "api_store_matches_active_version": true,
   "forecast_versions_match": true,

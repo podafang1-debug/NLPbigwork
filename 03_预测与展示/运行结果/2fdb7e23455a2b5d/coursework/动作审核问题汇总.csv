@@ -1,0 +1,4 @@
+﻿task,sample_size,yes,no,uncertain,affirmative_share,meaning
+authentic,40,23,3,14,0.575,Audit affirmation of original action or field; authenticity is not a model confusion-matrix accuracy.
+direction,40,30,0,10,0.75,Audit affirmation of original action or field; authenticity is not a model confusion-matrix accuracy.
+phase,40,35,1,4,0.875,Audit affirmation of original action or field; authenticity is not a model confusion-matrix accuracy.

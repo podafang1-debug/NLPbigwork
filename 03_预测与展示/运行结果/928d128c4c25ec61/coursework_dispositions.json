@@ -1,0 +1,717 @@
+{
+  "candidate_dispositions": [
+    {
+      "audit_doc_id": "D011",
+      "decision": "added_preparation",
+      "action_ids": [
+        "act_a81e628dc8af6f489689"
+      ],
+      "reason": "安大略省长的电力出口中断建议，记省级准备信号；不计已实施或联邦新增政策。"
+    },
+    {
+      "audit_doc_id": "D018",
+      "decision": "added_historical_enforcement",
+      "action_ids": [
+        "act_9335f7a8d167fef770db"
+      ],
+      "reason": "7月1日海关扣押属既有措施执法线索；不是本文新宣布的限制，不进入新增政策图和正例。"
+    },
+    {
+      "audit_doc_id": "D025",
+      "decision": "corrected_relief_and_added_historical_access_ban",
+      "action_ids": [
+        "act_b61ecdfd61f12bd4024a",
+        "act_ea5f00b211da7185cee1"
+      ],
+      "reason": "解除线索已在原动作中，修正阶段；补充华为历史准入禁令。两者均无新公告日，不计当日新增政策。"
+    }
+  ],
+  "text_dispositions": [
+    {
+      "action_id": "act_3518d201fe8cfdaf2023",
+      "doc_id": "3d8d1c3b604ce23b5e5f4072f9579260f9677e865249395d02689c75f6f02c5a",
+      "audit_doc_id": "D001",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "俄罗斯45家与中国58家应分项；许可要求不等于全面禁运，俄方动作不进七国核心表。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_7e1b2db375099c19aa73",
+      "doc_id": "11a9141a46bb8d49c91cd6f4d26b9f2287e8b3ce1bf93d44f068d245999b22b0",
+      "audit_doc_id": "D002",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "yes",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "duplicated_intro",
+        "note": "延后威胁可保留缓和，但加墨合并目标不可编码成一个国家。开头两段重复；专家建议的反制与可能情景不计已实施政策。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_7a5b9bb1c918b9b82076",
+      "doc_id": "9e4561ed714192c37b7bab6d6226e5145b18caabe64d092cd5f2b038d1550353",
+      "audit_doc_id": "D003",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "uncertain",
+        "quality": "readable",
+        "note": "政府关税与消费者自发抵制分开。文首称暂停、末段称已反制，当前实施状态需保留不确定；历史标签不能代替具体宣布日。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_cb0161002c24f929ff9b",
+      "doc_id": "5ef14da29c6490187d27346bd6fdfd27f05f26b28518aaab8f19d2e74571b51f",
+      "audit_doc_id": "D004",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "资产冻结和交易限制明确；正文不足以另加出口管制或出口实体清单工具，应删除该过具体工具标签。直接目标是CEIEC企业，不是全中国。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_a1a09b2dbfb1512316af",
+      "doc_id": "cae308685718f94083e669eac6ff295cc2c723b2ea619d0829a200d558b4cd31",
+      "audit_doc_id": "D005",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "报道主体是AI技术和市场影响；确有既有限制，不能将技术突破或模型发布计成新增制裁。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_fa06717010814dce36e1",
+      "doc_id": "2d771538f52726a29b03e9e7490cacaa323a7cccb808980f2a8fecfec1eaa57c",
+      "audit_doc_id": "D006",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "short_editorial_excerpt",
+        "note": "社论反对相关制裁；经济工具未说明，不能臆造资产冻结。历史11人和当前6人分开，香港与内地混合目标不强填单一国别。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_361a1d533c0ea385f388",
+      "doc_id": "8793a1c73da1ecceb0d2f45c40e1fb6b830cd04ad83c423acfe9b4008b9b3922",
+      "audit_doc_id": "D007",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "市场看涨不等于支持芯片禁令。沙特/阿联酋放松是准备，双边关税降低的方向不明确不强补。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_9a6691167228437b91b1",
+      "doc_id": "74658ae32c88c57be59d55f5fe2356ddca81d736b7e2eaa6d1eca26463f37865",
+      "audit_doc_id": "D008",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "yes",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "duplicated_intro",
+        "note": "作者反对未来对华LNG禁令；现有非FTA审批暂停、议员法案、假设全面禁运与1941年历史须分开。当前非FTA目标不可强填中国。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_86a3f84f8adb4eed292d",
+      "doc_id": "3cac1a088c7d636de3807409993248d39b97062e6030853b2996a1c53818a994",
+      "audit_doc_id": "D009",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "unrelated_leading_snippets",
+        "note": "具名码头制裁可保留，但工具未说明。开头两句疑为推荐新闻；软件管制与100%关税为将来信号，不作已生效。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_f9057ec326a62023eb51",
+      "doc_id": "043b2372ace2834b61f33494d4c528f6b90d83db9d3d698e8af3c3bf5bd6026a",
+      "audit_doc_id": "D010",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "yes",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "特朗普提出15至20%与澳方反对是不同说话者；新全球方案未实施。加拿大主导的主题名误导澳大利亚个案。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_e291bc04490c31ef0bcf",
+      "doc_id": "962f17cb1feca0691540a2ca953cb3ff0a11ba0f174ff7adcbd02523d19bd777",
+      "audit_doc_id": "D011",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "加拿大省长反对可能关税；25%尚未实施。已提取两条均为美对加，正文另有安省省长提出停止输电的反向准备信号，建议补查。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_f4eaed815ec351800dff",
+      "doc_id": "1f12fcc91184bb74139da34f799adfb1647c6feb88541a76ad03fa7a91b5314c",
+      "audit_doc_id": "D012",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "duplicated_article_and_metadata",
+        "note": "企业/北京反对既有出口限制，招聘增长不是政策解除。正文主体重复并混入站点联系方式，应在派生阅读视图去重；不改原始证据位置。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_1b85fc9b9c7b917c8d23",
+      "doc_id": "43741cecbd145d23971fda059fd166be091ed026fce5674f2572f521393ff908",
+      "audit_doc_id": "D013",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "author_bio_tail",
+        "note": "虽有具名公司被制裁报道，但发行主体、工具及国别缺失，保持低置信与非图记录；不能凭常识补美国或出口清单。尾部作者简介不参与议题推断。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_dcb30c4f36d36424f3d9",
+      "doc_id": "9ebeb2ad2c78ddbb68b0c3163919d24bf61968c90eb93254209c6492193ed6db",
+      "audit_doc_id": "D014",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "财报中确有出口管制，不应按市场报道整体排除。分析师称blessing评价财务结果，不等于赞同限制的政治立场；合规A800也不是管制解除。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_7dbfeeeb6f4d99c8fdfb",
+      "doc_id": "4529779ec7669c57269751ddb609d16a6f0efda8d5759c0d952d5dddc0ce8734",
+      "audit_doc_id": "D015",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "不能把哈萨克国内拘留当作经济制裁；末句美国制裁为具体官员群体背景，但工具未说明，严格经济图继续排除。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_44830e734869231df4bb",
+      "doc_id": "748db462a10ee080925bba62883943cd54206af5105909ff4099eed7223b488a",
+      "audit_doc_id": "D016",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "readable_submission",
+        "note": "人权观察明确支持定向制裁。对中国官员的建议不是澳政府已实施；伊朗/俄/以的宽泛历史概述不足以拆造具名新事件。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_8c9ba309b684d92b1b5b",
+      "doc_id": "353ea3524164516b9ede803fe8410a8a3273ece8557f04a59975942b88d4dc1e",
+      "audit_doc_id": "D017",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "uncertain",
+        "phase": "uncertain",
+        "quality": "short_excerpt_with_duplicate_tail",
+        "note": "仅有摘要与宽泛多国制裁，不能细化经济工具。首次新闻时间与本周新宣布混合，不宜自动归为历史；俄罗斯不在七国。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_f9896220a15efd0d3ffc",
+      "doc_id": "65df98278c95295f737aa2a5a659f78863f5d0d9fe444521d4ce344784100867",
+      "audit_doc_id": "D018",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "no",
+        "direction": "yes",
+        "phase": "uncertain",
+        "quality": "readable_with_copyright_header",
+        "note": "刘晓明反对英方可能制裁，但反应未明确为经济措施，选中动作不应当作具体经济威胁。另有海关扣押新疆产品的具体线索待补查。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_76750408df8c8a009197",
+      "doc_id": "d4cb0f1c3f68e30e9d3237e872ce26af840371f3fc2c5481ecf15cb256efed24",
+      "audit_doc_id": "D019",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "选中的是CETC部分子公司的历史泛称，工具不明；新24家实体清单已有单独动作。签证措施不计经济工具，CNOOC准备不能写成已列名。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_ffd86035aa376c2c7796",
+      "doc_id": "620d233da15beb1195968662204faa659d01a038fdd8441ac6c53a98e8188388",
+      "audit_doc_id": "D020",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "no",
+        "direction": "yes",
+        "phase": "no",
+        "quality": "readable",
+        "note": "已宣布制裁与《环球时报》推测禁供稀土必须分开。may ban仅媒体假设，不构成官方威胁；改为context并排除政策动作计数。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_8d0395f9aa6a0a5f27a3",
+      "doc_id": "2e5f0d78dd4c905ee5d4e8e52eb004a6e3a372c4980b81a0758f852e0e024a68",
+      "audit_doc_id": "D021",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable_opinion",
+        "note": "被引评论用legitimate支持该禁令。但排除华为参与澳5G建设是本地市场/采购准入限制，不是正文支持的出口管制；应改工具归类。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_c1b2eb1517af44bbb07b",
+      "doc_id": "aea9a9c99e60ceea8e8baaf3f05507c2c82b6ebd196be8acb99ff59cc71751b3",
+      "audit_doc_id": "D022",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "中国对美国四名委员的资产冻结明确；签证并非唯一工具。赵对美措施的反对，不代表其反对中国自身反制；此条按事实描述。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_93b2dc3abad392d3f0a1",
+      "doc_id": "386c86c968b4cecf29840299f732e91d57e93849756fb7ab564d4499c009acd8",
+      "audit_doc_id": "D023",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "总统为27%关税给出正当化理由。宣布不等于已生效；厄瓜多尔不在核心七国，保留背景、不进七国主表。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_fea270712a70027488ab",
+      "doc_id": "66b86ecd2016b4f4a5fa92cd956e8c69376f16af26780420ae5385cd1a50457c",
+      "audit_doc_id": "D024",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "no",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "选中2021年议会小组制裁在本文明确为旅行制裁，不能认定经济动作。更明显的问题是全文仅说降低油菜籽/海鲜关税，现有CHN→CAN动作却记new_or_upgrade，须改为relief。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_11a0dd8d427ccf143077",
+      "doc_id": "d659b78feff0ca96cf4aa6e49c49d17782288743a07d18ee45c2030d8e7ea26b",
+      "audit_doc_id": "D025",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "yes",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "强制撤资明确，但Chinese-linked不能直接认定五家企业的注册国。已提取动作未覆盖正文已解除多类贸易壁垒及旧华为准入禁令，作为历史/解除候选补查。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_e442333bb7fdb4470a09",
+      "doc_id": "1ba5cd2333c960d05555d84e3cde188d39537b19db7732db029bc098bc5f7ef6",
+      "audit_doc_id": "D026",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "title_body_frame_mismatch",
+        "note": "制裁对象与时间有报道，但工具未说明。标题称fake不等于已证伪，正文多为各方指控；中国反对单边制裁与美方支持施压须区分。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_c9f64a395c259e070f69",
+      "doc_id": "155aa525e7b06a9d677c396c7db67660673fe0b3b295551cc0a5169ed0b9b879",
+      "audit_doc_id": "D027",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable_opinion",
+        "note": "撤销核合作豁免是历史线索，要求重发是欧洲外交人士建议而非美方已解除。原文不足以把该豁免精确归为出口管制，应降为工具不确定。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_01516068afc0d0f9340b",
+      "doc_id": "2f16c173cb16840bd76569736e88138b1478069ea2ca9847a0c7ec7b237f6a9e",
+      "audit_doc_id": "D028",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "王文涛对美半导体政策表达担忧，不能把雷蒙多对Micron措施的反对挪到美方自身管制上。两方向已分别提取，工具详略应保留。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_3867d61f0fe55d5257ee",
+      "doc_id": "c206096a04ec9f8e99c21cc8adcbae49fe4d8a3153d998034544ce0abf5d3795",
+      "audit_doc_id": "D029",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "所示2021年动作工具保持不确定；文中2022年10月管制、8月GPU限制及WTO诉讼不同层次，诉讼不是反向制裁。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_16981b942b5b4203cdd7",
+      "doc_id": "d376ac0398e0c3921d51706cd053221ca3f23d4a4cda6a0df4c13719b9e539e2",
+      "audit_doc_id": "D030",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "partial_paywall_like_excerpt",
+        "note": "只有两段与Loading，虽然可确认旧贸易限制及商品群，但不足以核查全文遗漏；上游full标签不等于全文完整。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_22f71dc899aa65dba17b",
+      "doc_id": "489d592a51e7cbdaa53ebf216dc7da2371f95b8791d16dea6e2bc66df3b767b6",
+      "audit_doc_id": "D031",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable_legal_summary",
+        "note": "本文具体说明加拿大资产/交易冻结，不能把加拿大工具说明移植成美国2020年两人的工具。保留美方历史具名制裁与不确定工具。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_1de036843b86515ab6f5",
+      "doc_id": "156ae51a3e79af6b189140225dbb7c02784c9e18a7226da8087775987dcb876d",
+      "audit_doc_id": "D032",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "日本官员明确反对俄方海产限制；Russia→Japan域外不进七国核心，但China→Japan旧禁令已单列。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_090b129a3da70da49a7b",
+      "doc_id": "75d50efaf831a8ce9a84f57c23d59331a971786f2384ec3c8bc035c9a719ffd6",
+      "audit_doc_id": "D033",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "recommendation_snippets_inside_article",
+        "note": "新增媒体机构制裁与60亿美元受限资金释放同时存在，不应按整篇单一升级。俄罗斯仅末段无人机背景，证据主题扩成俄制裁需警惕。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_0e1d1a61bd1bae4cf454",
+      "doc_id": "5007952a1786d1c8391e0211cee0ac4cf6ac25a56eb1665fef7c461afb12fc42",
+      "audit_doc_id": "D034",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable_market_opinion",
+        "note": "选中旧对加关税可保留历史。另一条法院裁决被编码为USA→USA解除，目标国错置；撤销本国授权不等于对本国加/减关税，应改未定外国目标或经证据拆分。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_87b2934afb7df8da67d8",
+      "doc_id": "49a05ebe407a6417127cfe573ffe1d64a158474dd501e536b5b4d9ff84ce46ac",
+      "audit_doc_id": "D035",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "有条件H200许可放松不等于取消全部芯片管制。对阿里/OBON的指控与否认并存，不能把涉嫌走私当既定事实。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_76b10fe347a0e867a617",
+      "doc_id": "5d98657ceb567df0086a86bf2234eced45689ed1d5eb75d203976a6541914622",
+      "audit_doc_id": "D036",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "反对党拟提出的制裁动议不是政府已实施；党派对该提议为支持。官员制裁工具未说明，华为5G动议已有单列，不把疫情封控或WE调查计为制裁。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_40c429b4af962ded8f98",
+      "doc_id": "ae1197e31662fb8dc61afb97cb661d94a1d5bbcfdf15d91c876f97ade9d71c16",
+      "audit_doc_id": "D037",
+      "decision": "retain_background_only_existing_graph_exclusion",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "菲律宾明确不跟随美国黑名单，不能生成PHL→CHN措施。美国既有24家公司制裁保留，但本文工具未说明。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_27ac68c81d3680ace981",
+      "doc_id": "c321ca2c33f5d174d1fce0cb9da9a2d9b224cc001601c927452f7736eb846886",
+      "audit_doc_id": "D038",
+      "decision": "retain_with_source_review",
+      "review": {
+        "authentic": "yes",
+        "direction": "yes",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "企业盼解除限制；煤炭已解除、对大麦解除是期望，历史贸易壁垒与投资阻止已有分项，不混成当次新增。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_ed48c8e44ceee1e35cbb",
+      "doc_id": "2f85cb8bf28812a867a91f3dab0d1e0b159d2df445e6cb46fdcdcec197821beb",
+      "audit_doc_id": "D039",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "uncertain",
+        "phase": "uncertain",
+        "quality": "duplicated_2021_article_with_2025_metadata",
+        "note": "正文明确2021年且重复两遍，可用日期却2025-01-01；不能作为2025新增制裁或严格时间样本。泛指多国对华制裁工具不明，反制明示签证而非经济。",
+        "source": "current_assistant_direct_reading"
+      }
+    },
+    {
+      "action_id": "act_56b8ade8381435f3c62f",
+      "doc_id": "cccb6fd244562198ebf6e0459146e4f00a15e92dc5b809ddfc8b3cecf4d4928a",
+      "audit_doc_id": "D040",
+      "decision": "exclude_directional_policy_computation",
+      "review": {
+        "authentic": "uncertain",
+        "direction": "uncertain",
+        "phase": "yes",
+        "quality": "readable",
+        "note": "出版物以economic warfare反对制裁语境。泛称西方制裁及美国制裁中俄不能补造工具或将中俄经贸合作视作新制裁。",
+        "source": "current_assistant_direct_reading"
+      }
+    }
+  ],
+  "quality_dispositions": [
+    {
+      "doc_id": "11a9141a46bb8d49c91cd6f4d26b9f2287e8b3ce1bf93d44f068d245999b22b0",
+      "audit_doc_id": "D002",
+      "finding": "duplicated_intro",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_exact_duplicate_paragraph"
+      ],
+      "note": "延后威胁可保留缓和，但加墨合并目标不可编码成一个国家。开头两段重复；专家建议的反制与可能情景不计已实施政策。"
+    },
+    {
+      "doc_id": "3cac1a088c7d636de3807409993248d39b97062e6030853b2996a1c53818a994",
+      "audit_doc_id": "D009",
+      "finding": "unrelated_leading_snippets",
+      "excluded_from_clean_topics": true,
+      "transformations": [],
+      "note": "具名码头制裁可保留，但工具未说明。开头两句疑为推荐新闻；软件管制与100%关税为将来信号，不作已生效。"
+    },
+    {
+      "doc_id": "74658ae32c88c57be59d55f5fe2356ddca81d736b7e2eaa6d1eca26463f37865",
+      "audit_doc_id": "D008",
+      "finding": "duplicated_intro",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_exact_duplicate_paragraph"
+      ],
+      "note": "作者反对未来对华LNG禁令；现有非FTA审批暂停、议员法案、假设全面禁运与1941年历史须分开。当前非FTA目标不可强填中国。"
+    },
+    {
+      "doc_id": "1f12fcc91184bb74139da34f799adfb1647c6feb88541a76ad03fa7a91b5314c",
+      "audit_doc_id": "D012",
+      "finding": "duplicated_article_and_metadata",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_exact_duplicate_paragraph"
+      ],
+      "note": "企业/北京反对既有出口限制，招聘增长不是政策解除。正文主体重复并混入站点联系方式，应在派生阅读视图去重；不改原始证据位置。"
+    },
+    {
+      "doc_id": "353ea3524164516b9ede803fe8410a8a3273ece8557f04a59975942b88d4dc1e",
+      "audit_doc_id": "D017",
+      "finding": "short_excerpt_with_duplicate_tail",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_exact_duplicate_paragraph"
+      ],
+      "note": "仅有摘要与宽泛多国制裁，不能细化经济工具。首次新闻时间与本周新宣布混合，不宜自动归为历史；俄罗斯不在七国。"
+    },
+    {
+      "doc_id": "65df98278c95295f737aa2a5a659f78863f5d0d9fe444521d4ce344784100867",
+      "audit_doc_id": "D018",
+      "finding": "readable_with_copyright_header",
+      "excluded_from_clean_topics": false,
+      "transformations": [
+        "removed_site_boilerplate"
+      ],
+      "note": "刘晓明反对英方可能制裁，但反应未明确为经济措施，选中动作不应当作具体经济威胁。另有海关扣押新疆产品的具体线索待补查。"
+    },
+    {
+      "doc_id": "d659b78feff0ca96cf4aa6e49c49d17782288743a07d18ee45c2030d8e7ea26b",
+      "audit_doc_id": "D025",
+      "finding": "readable",
+      "excluded_from_clean_topics": false,
+      "transformations": [
+        "removed_site_boilerplate"
+      ],
+      "note": "强制撤资明确，但Chinese-linked不能直接认定五家企业的注册国。已提取动作未覆盖正文已解除多类贸易壁垒及旧华为准入禁令，作为历史/解除候选补查。"
+    },
+    {
+      "doc_id": "1ba5cd2333c960d05555d84e3cde188d39537b19db7732db029bc098bc5f7ef6",
+      "audit_doc_id": "D026",
+      "finding": "title_body_frame_mismatch",
+      "excluded_from_clean_topics": true,
+      "transformations": [],
+      "note": "制裁对象与时间有报道，但工具未说明。标题称fake不等于已证伪，正文多为各方指控；中国反对单边制裁与美方支持施压须区分。"
+    },
+    {
+      "doc_id": "d376ac0398e0c3921d51706cd053221ca3f23d4a4cda6a0df4c13719b9e539e2",
+      "audit_doc_id": "D030",
+      "finding": "partial_paywall_like_excerpt",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_site_boilerplate"
+      ],
+      "note": "只有两段与Loading，虽然可确认旧贸易限制及商品群，但不足以核查全文遗漏；上游full标签不等于全文完整。"
+    },
+    {
+      "doc_id": "75d50efaf831a8ce9a84f57c23d59331a971786f2384ec3c8bc035c9a719ffd6",
+      "audit_doc_id": "D033",
+      "finding": "recommendation_snippets_inside_article",
+      "excluded_from_clean_topics": true,
+      "transformations": [],
+      "note": "新增媒体机构制裁与60亿美元受限资金释放同时存在，不应按整篇单一升级。俄罗斯仅末段无人机背景，证据主题扩成俄制裁需警惕。"
+    },
+    {
+      "doc_id": "2f85cb8bf28812a867a91f3dab0d1e0b159d2df445e6cb46fdcdcec197821beb",
+      "audit_doc_id": "D039",
+      "finding": "duplicated_2021_article_with_2025_metadata",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_exact_duplicate_paragraph"
+      ],
+      "note": "正文明确2021年且重复两遍，可用日期却2025-01-01；不能作为2025新增制裁或严格时间样本。泛指多国对华制裁工具不明，反制明示签证而非经济。"
+    },
+    {
+      "doc_id": "58af5fd160362318359a5785cf09e1a0a766d3af573164527eef44ea08c09593",
+      "audit_doc_id": "D071",
+      "finding": "duplicated_tail",
+      "excluded_from_clean_topics": true,
+      "transformations": [
+        "removed_exact_duplicate_paragraph"
+      ],
+      "note": "资产冻结与旅行禁令明确，当前与旧12家承包商分开。正文后半重复、姓名疑有转写错误；保留来源写法，不自动归并规范人名。"
+    },
+    {
+      "doc_id": "f90f65f669f44478a78537284d4e0bfc0d04dcb4d5568ce9a9182f1e5c998fef",
+      "audit_doc_id": "D090",
+      "finding": "concatenated_distinct_articles",
+      "excluded_from_clean_topics": true,
+      "transformations": [],
+      "note": "一页拼接两位作者的不同报道。前半媒体审查/脊灰叙事与后半中澳贸易新闻应分开，匿名消息列举未来行业不算已实施。"
+    }
+  ],
+  "review_source": "current_assistant_direct_reading",
+  "external_model_calls": 0
+}

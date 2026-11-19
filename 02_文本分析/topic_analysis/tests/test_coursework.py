@@ -52,7 +52,7 @@ class CourseworkTests(unittest.TestCase):
 
     def test_feature_increments_compare_nested_poisson_models(self):
         rows=self.summary['same_model_feature_increments']
-        self.assertEqual(len(rows),18)
+        self.assertEqual(len(rows),45)
         for r in rows:
             self.assertTrue(r['baseline_method'].startswith('poisson_'))
             self.assertTrue(r['augmented_method'].startswith('poisson_'))

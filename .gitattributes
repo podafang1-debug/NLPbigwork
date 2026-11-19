@@ -1,0 +1,15 @@
+# Source files have consistent line endings on every platform.
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+# Frozen evidence, manifests and predictions must retain their exact bytes.
+*.json -text
+*.jsonl -text
+*.csv -text
+*.tsv -text
+*.npy -text
+*.zip -text
+*.txt -text

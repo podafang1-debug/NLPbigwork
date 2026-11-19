@@ -14,8 +14,7 @@ from sklearn.metrics import mean_absolute_error, mean_poisson_deviance
 from topic_analysis.common import ROOT, digest, read_jsonl, write_csv, write_json
 from research_completion.attitudes import OUT
 
-CORE = {'CHN','USA','JPN','KOR','AUS','CAN','MEX'}
-PHASES = ['new_or_upgrade','preparation','relief']
+from .contracts import CORE, PHASES
 END = '2026-09-30'
 
 
@@ -55,8 +54,15 @@ def run(data_directory=None, output_directory=None):
     write_csv(folder / '月度已收录事件.csv', [{'month': k[0], 'source': k[1], 'target': k[2], 'phase': k[3], 'observed_events': n}
               for k,n in sorted(monthly.items())])
     news_fields = [f for f in rows[0] if f.startswith('candidate_article_count_')]
-    llm_fields = [f for f in rows[0] if '_mentions_' in f or f.startswith('action_article_count_')]
+    text_fields = [f for f in rows[0] if '_mentions_' in f or f.startswith('action_article_count_')]
     if not news_fields:raise ValueError('Candidate news counts missing; rebuild current features')
+    from .integration import SemanticFeatures
+    semantic=SemanticFeatures(data)
+    semantic_by_split={};semantic_audit=[]
+    for split in ['validation','historical_test','latest_period_diagnostic']:
+        cutoff=min(r['as_of_date'] for r in rows if r['time_split']==split)
+        fields,values,audit=semantic.transform_fold(rows,cutoff)
+        semantic_by_split[split]=(fields,values);semantic_audit.append(audit)
     forecasts, metrics = [], []
     for phase in PHASES:
         enriched = []
@@ -69,16 +75,20 @@ def run(data_directory=None, output_directory=None):
             enriched.append({**r, **past, 'observed_count_next30d': between(members,day.isoformat(),end),
                              'label_window_end': end, 'complete': end <= END})
         for split in ['validation','historical_test','latest_period_diagnostic']:
-            test = [r for r in enriched if r['time_split'] == split and r['complete']
+            semantic_fields,semantic_values=semantic_by_split[split]
+            fold_rows=[{**r,**v} for r,v in zip(enriched,semantic_values)]
+            test = [r for r in fold_rows if r['time_split'] == split and r['complete']
                     and r['split_safe_for_evaluation'] == 'True']
             cutoff = min(r['as_of_date'] for r in enriched if r['time_split'] == split)
-            train = [r for r in enriched if r['as_of_date'] < cutoff and r['label_window_end'] < cutoff and r['complete']]
+            train = [r for r in fold_rows if r['as_of_date'] < cutoff and r['label_window_end'] < cutoff and r['complete']]
             y = np.asarray([r['observed_count_next30d'] for r in train])
             truth = np.asarray([r['observed_count_next30d'] for r in test])
             lag_fields = ['past_events_7d','past_events_30d','past_events_90d']
             features = {'poisson_event_lags': lag_fields,
                         'poisson_news': lag_fields + news_fields,
-                        'poisson_llm_signals': lag_fields + news_fields + llm_fields}
+                        'poisson_reliable_signals':lag_fields+news_fields+['reliable_action_mentions_30d'],
+                        'poisson_structured_signals': lag_fields + news_fields + text_fields,
+                        'poisson_semantic_signals':lag_fields+news_fields+text_fields+semantic_fields}
             for method in ['training_mean','trailing_90d'] + list(features):
                 used = features.get(method, [])
                 def matrix(items):
@@ -121,11 +131,12 @@ def run(data_directory=None, output_directory=None):
         'zero_meaning':'No registered event in this corpus; not evidence of no real event.',
         'time_basis':'first_available_date; model-derived discovery date, not verified occurrence date',
         'news_feature_basis':'Candidate articles assigned through upstream retrieval directions; independent of extracted actions.',
-        'llm_feature_basis':'Action-bearing article counts and extracted action mentions; separate from candidate-news counts.',
+        'structured_feature_basis':'Action-bearing article counts and extracted action mentions; separate from candidate-news counts.',
+        'semantic_folds':semantic_audit,
         'phases':PHASES,'event_risk_available':False,
         'limitations':['Candidate sampling and missing news change observation rates.',
                        'Future 30-day windows overlap; sums are not distinct event counts.',
-                       'Pretrained LLM extraction may contain hindsight; these are retrospective diagnostics.',
+                       'Frozen pretrained extraction/embeddings may contain hindsight; these are retrospective diagnostics.',
                        'Five-week block intervals summarize dataset loss variability, not population uncertainty.']})
     return metrics
 

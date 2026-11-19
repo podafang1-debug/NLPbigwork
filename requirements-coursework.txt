@@ -1,5 +1,7 @@
 # Rebuild reviewed tables, figures and the two local forecasting experiments.
-# The demo and data verification themselves need only Python 3.10+ standard library.
+# Demo, restore-data and frozen-result verification need only Python 3.10+ standard library.
+# The packages below are needed for rebuilding the frozen forecasting experiments and running all tests.
+# Training new topic models additionally requires the model environment and weights described in 02_文本分析/README.md.
 numpy>=2.0,<3
 scipy>=1.13,<2
 scikit-learn>=1.7,<1.8

@@ -1,15 +1,15 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>环太平洋经济制裁 · 证据查询</title><style>
 body{margin:0;background:#f1f4f8;color:#203147;font:15px/1.7 system-ui,sans-serif}header{background:#18374c;color:white;padding:24px 5%}h1{margin:0;font-size:26px}main{max-width:1400px;margin:24px auto;padding:0 24px}form,.panel{background:white;border:1px solid #d5dfe7;border-radius:12px;padding:18px;margin-bottom:18px}form{display:flex;gap:12px;flex-wrap:wrap}input,select,button{padding:8px;border:1px solid #b8cad5;border-radius:5px}button{cursor:pointer;color:#123b54;background:#e6f2f7}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}svg{width:100%;max-height:480px}article{border-bottom:1px solid #ddd;padding:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 system-ui}blockquote{border-left:3px solid #438d99;padding-left:12px}small{color:#536b7a}.scroll{max-height:650px;overflow:auto}mark{background:#ffeda8}a{color:#176383}.notice{background:#fff1cf;padding:12px;border-radius:8px}@media(max-width:800px){.grid{grid-template-columns:1fr}} .edge{cursor:pointer}.edge:hover{stroke:#cc7b32!important}
-*{box-sizing:border-box}.grid>*{min-width:0}.panel,article,details{overflow-wrap:anywhere}select,input{max-width:100%}svg{max-width:100%}@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:0 12px}} </style><header><h1>环太平洋经济制裁 · 证据查询</h1><div>国家关系、事件时间线与新闻原文联动</div></header><main>
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:7px;border-bottom:1px solid #ddd}*{box-sizing:border-box}.grid>*{min-width:0}.panel,article,details{overflow-wrap:anywhere}select,input{max-width:100%}svg{max-width:100%}@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:0 12px}} </style><header><h1>环太平洋经济制裁 · 证据查询</h1><div>国家关系、事件时间线与新闻原文联动</div></header><main>
 <div class="notice">覆盖来自候选新闻与模型抽取。无数据不等于无事件；当前没有经过校准的30天风险概率。</div>
 <form id="filters"><label>施加方 <select id="source"><option value="">全部</option></select></label><label>目标方 <select id="target"><option value="">全部</option></select></label><label>阶段 <select id="phase"><option value="">全部</option><option value="new_or_upgrade">新增或升级</option><option value="preparation">准备信号</option><option value="relief">缓和</option></select></label><label>工具 <select id="measure_type"><option value="">全部</option></select></label><label>起始 <input type="date" id="start"></label><label>结束 <input type="date" id="end"></label><label><input id="core7" type="checkbox" checked>仅核心七国</label><label><input id="temporal_eligible" type="checkbox" checked>仅日期合格</label><button>筛选</button><button type="button" id="reset">清空筛选</button></form>
 <p id="status" role="status">正在读取本地数据…</p><div class="grid"><section class="panel"><h2>国家有向图</h2><small>点击连线查看对应国家对；实体定向措施按所属国聚合，非对该国全面制裁。</small><svg id="graph" viewBox="0 0 650 480" aria-label="国家关系图"></svg></section><section class="panel"><h2>事件时间线</h2><div class="scroll" id="events"></div><button id="more" hidden>继续加载</button></section></div>
-<section class="panel"><h2>事件及证据详情</h2><div id="detail">选择时间线事件以查看原文证据。</div></section><section class="panel"><h2>最新观测信号排序实验</h2><p>以下分数预测“被当前语料标记为已知正例”的倾向，不能解释为制裁发生概率。</p><div id="rank"></div></section></main>
+<section class="panel"><h2>事件及证据详情</h2><div id="detail">选择时间线事件以查看原文证据。</div></section><section class="panel" id="prediction-panel"><h2>预测与历史回测</h2><p>主任务：未来30天语料收录数量；辅助任务：观测信号排序。以下展示历史实验，不是实时风险预警。</p><label>预测基准日期 <select id="forecast-date"><option value="">最新共同回测日期</option><option value="__latest_ranking__">单独查看最新排序</option></select></label> <label>计数方法 <select id="forecast-method"></select></label><p id="forecast-scope">预测跟随上方国家对；计数另跟随阶段。历史起止日期、工具和日期合格开关只作用于事件查询。排序仅针对新增／升级，不随阶段变化。预测范围仅为核心七国；“最新排序”模式下两项任务的日期可能不同。</p><h3>主任务：未来30天收录数量</h3><div id="counts"></div><h3>辅助：观测信号排序</h3><p>以下分数预测“被当前语料标记为已知正例”的倾向，不能解释为制裁发生概率。</p><div id="rank"></div></section></main>
 <script>
-const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';let query={},offset=0;
+const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';let query={},offset=0,viewRequest=0,detailRequest=0,paginationBusy=false,commonForecastDate='',defaultForecastMethod='';
 function el(tag,text,parent){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(parent)parent.append(n);return n}
-async function api(path){const r=await fetch(path);if(!r.ok)throw Error('接口返回 '+r.status);return r.json()}
+async function api(path){const r=await fetch(path);let data;try{data=await r.json()}catch{throw Error('接口响应无效（'+r.status+'）')}if(!r.ok)throw Error(data.error||'接口返回 '+r.status);return data}
 function params(extra={}){return new URLSearchParams({...query,...extra}).toString()}
 const phase={new_or_upgrade:'新增或升级',preparation:'准备信号',relief:'缓和'};
 function svg(tag,attrs,parent){const n=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs))n.setAttribute(k,String(v));parent.append(n);return n}
@@ -17,11 +17,107 @@ function graph(g){const root=$('graph');root.replaceChildren();const defs=svg('d
 const pos={};g.nodes.forEach((n,i)=>{const a=2*Math.PI*i/Math.max(1,g.nodes.length);pos[n.id]=[325+250*Math.cos(a),235+190*Math.sin(a)]});const pairs=new Map();g.edges.forEach(e=>{const key=e.source+'|'+e.target;pairs.set(key,(pairs.get(key)||0)+1)});
 for(const [pair,count]of pairs){const [s,t]=pair.split('|'),a=pos[s],b=pos[t];if(!a||!b)continue;const dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1;const line=svg('line',{x1:a[0]+dx/l*25,y1:a[1]+dy/l*25,x2:b[0]-dx/l*27,y2:b[1]-dy/l*27,stroke:'#7195aa','stroke-opacity':.65,'stroke-width':Math.min(7,1+Math.sqrt(count)),'marker-end':'url(#arrow)',class:'edge',tabindex:0},root);svg('title',{},line).textContent=s+' → '+t+'：'+count+'个事件';const choose=()=>{$('source').value=s;$('target').value=t;load()};line.onclick=choose;line.onkeydown=e=>{if(e.key==='Enter')choose()}}
 g.nodes.forEach(n=>{const p=pos[n.id];svg('circle',{cx:p[0],cy:p[1],r:24,fill:'#e3f1f5',stroke:'#3f7e98'},root);svg('text',{x:p[0],y:p[1]+5,'text-anchor':'middle',fill:'#143d53','font-size':12},root).textContent=n.id})}
-async function timeline(append=false){const data=await api('/v1/events?'+params({offset,limit:40}));if(!append)$('events').replaceChildren();data.items.forEach(e=>{const a=el('article',undefined,$('events'));el('small',(e.first_available_date||'日期未知')+' · '+(phase[e.phase]||e.phase),a);const b=el('button',e.display_label||e.source+' → '+e.target,a);b.onclick=()=>detail(e.event_id).catch(fail);el('div',(e.measure_types||[]).join('、'),a)});offset+=data.items.length;$('more').hidden=offset>=data.total;$('status').textContent='当前筛选：'+data.total+'个事件；时间按首次可用日期。'}
-async function detail(id){const e=await api('/v1/events/'+encodeURIComponent(id)),d=$('detail');d.replaceChildren();el('h3',e.display_label,d);el('p','阶段：'+phase[e.phase]+'；政策日期：'+(e.policy_date||'未明确')+'；首次可用：'+e.first_available_date,d);el('p','目标范围：'+e.target_scope+'；直接目标：'+e.target_entity,d);if(e.target_scope==='entity_country')el('p','针对企业或个人，按所属国汇总。',d);if(!e.temporal_eligible)el('p','时间质量未通过，仅用于资料浏览。',d);
-for(const ev of e.evidence){const box=el('article',undefined,d);el('small','文章ID：'+ev.doc_id,box);for(const q of ev.quotes)el('blockquote',q.quote,box);const link=el('a','新闻来源',box);try{const u=new URL(ev.source_url);if(['https:','http:'].includes(u.protocol)){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer'}}catch{}const b=el('button','读取全文并高亮证据',box);b.onclick=async()=>{b.disabled=true;try{const a=await api('/v1/articles/'+encodeURIComponent(ev.doc_id));const pre=el('pre',undefined,box),text=a.text;let cursor=0;for(const q of [...ev.quotes].sort((x,y)=>x.start_utf16-y.start_utf16)){const s=q.start_utf16,t=q.end_utf16;if(!Number.isInteger(s)||s<cursor||text.slice(s,t)!==q.quote)continue;pre.append(document.createTextNode(text.slice(cursor,s)));el('mark',text.slice(s,t),pre);cursor=t}pre.append(document.createTextNode(text.slice(cursor)))}catch(err){fail(err);b.disabled=false}}}}
+async function timeline(append=false,request=viewRequest,snapshot={...query}){
+ if(request!==viewRequest||(append&&paginationBusy))return;
+ paginationBusy=true;$('more').disabled=true;const start=append?offset:0;
+ try{
+  const data=await api('/v1/events?'+new URLSearchParams({...snapshot,offset:start,limit:40}));
+  if(request!==viewRequest)return;
+  if(!append)$('events').replaceChildren();
+  data.items.forEach(e=>{const a=el('article',undefined,$('events'));a.dataset.eventId=e.event_id;
+   el('small',(e.first_available_date||'日期未知')+' · '+(phase[e.phase]||e.phase),a);
+   const button=el('button',e.display_label||e.source+' → '+e.target,a);button.onclick=()=>detail(e.event_id).catch(fail);
+   el('div',(e.measure_types||[]).join('、'),a)});
+  offset=start+data.items.length;$('more').hidden=!data.next_cursor;
+  $('status').textContent='当前筛选：'+data.total+'个事件；时间按首次可用日期。';
+ }catch(error){if(request===viewRequest)fail(error)}
+ finally{if(request===viewRequest){paginationBusy=false;$('more').disabled=false}}
+}
+async function detail(id){
+ const request=++detailRequest,view=viewRequest,d=$('detail');d.textContent='正在读取事件…';
+ try{
+  const e=await api('/v1/events/'+encodeURIComponent(id));
+  if(request!==detailRequest||view!==viewRequest)return;
+  d.replaceChildren();el('h3',e.display_label,d);
+  el('p','阶段：'+phase[e.phase]+'；政策日期：'+(e.policy_date||'未明确')+'；首次可用：'+e.first_available_date,d);
+  el('p','目标范围：'+e.target_scope+'；直接目标：'+e.target_entity,d);
+  if(e.target_scope==='entity_country')el('p','针对企业或个人，按所属国汇总。',d);
+  if(!e.temporal_eligible)el('p','时间质量未通过，仅用于资料浏览。',d);
+  if(typeof renderEventFields==='function')renderEventFields(e,d);
+  for(const ev of e.evidence){
+   const box=el('article',undefined,d);el('small','文章ID：'+ev.doc_id,box);
+   for(const q of ev.quotes)el('blockquote',q.quote,box);
+   const link=el('a','新闻来源',box);try{const u=new URL(ev.source_url);if(['https:','http:'].includes(u.protocol)){link.href=u.href;link.target='_blank';link.rel='noopener noreferrer'}}catch{}
+   const button=el('button','读取全文并高亮证据',box);
+   button.onclick=async()=>{button.disabled=true;try{
+    const a=await api('/v1/articles/'+encodeURIComponent(ev.doc_id));
+    if(request!==detailRequest||view!==viewRequest||!box.isConnected)return;
+    if(a.lineage)el('p','交付来源：'+a.lineage.source_delivery+'；关联上游记录 '+a.lineage.upstream_event_ids.length+' 条；提取动作 '+a.lineage.actions.length+' 条；可用日期 '+(a.lineage.available_date||'未知'),box);
+    const pre=el('pre',undefined,box),text=a.text;let cursor=0;
+    for(const q of [...ev.quotes].sort((a,b)=>a.start_utf16-b.start_utf16)){
+     const start=q.start_utf16,end=q.end_utf16;if(!Number.isInteger(start)||start<cursor||text.slice(start,end)!==q.quote)continue;
+     pre.append(document.createTextNode(text.slice(cursor,start)));el('mark',text.slice(start,end),pre);cursor=end
+    }pre.append(document.createTextNode(text.slice(cursor)));
+   }catch(error){if(request===detailRequest&&view===viewRequest){fail(error);button.disabled=false}}};
+  }
+ }catch(error){if(request===detailRequest&&view===viewRequest){d.textContent='事件读取失败，请重新选择事件重试。';fail(error)}}
+}
 function fail(e){$('status').textContent='读取失败：'+e.message}
-async function load(){query={};for(const k of ['source','target','phase','measure_type','start','end'])if($(k).value)query[k]=$(k).value;if($('core7').checked)query.core7='true';if($('temporal_eligible').checked)query.temporal_eligible='true';offset=0;try{const g=await api('/v1/graph?'+params());graph(g);await timeline()}catch(e){fail(e)}}
-$('filters').onsubmit=e=>{e.preventDefault();load()};$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call($('filters'));load()};$('more').onclick=()=>timeline(true).catch(fail);
-(async()=>{const g=await api('/v1/graph');for(const n of g.nodes)for(const k of ['source','target']){const o=el('option',n.id+' '+n.name_zh,$(k));o.value=n.id}for(const t of [...new Set(g.edges.flatMap(e=>e.measure_types))].sort()){const o=el('option',t,$('measure_type'));o.value=t}await load();const p=await api('/v1/predictions');if(!p.items.length){$('rank').textContent='实验结果尚未生成；没有风险预测。';return}const list=el('ol',undefined,$('rank'));p.items.sort((a,b)=>b.observation_ranking_score-a.observation_ranking_score).slice(0,10).forEach(r=>el('li',r.imposer_country_iso3+' → '+r.target_country_iso3+' · '+r.as_of_date+' · 排序分数 '+r.observation_ranking_score.toFixed(3)+' · 风险概率：未校准',list))})().catch(fail);
+let predictionRequest=0;
+async function loadPredictions(snapshot={...query},view=viewRequest){
+ const request=++predictionRequest;const current=()=>request===predictionRequest&&view===viewRequest;
+ $('counts').textContent='正在读取计数回测…';$('rank').textContent='正在读取排序…';
+ try{
+  const q=new URLSearchParams();for(const k of ['source','target'])if(snapshot[k])q.set(k,snapshot[k]);
+  const selected=$('forecast-date').value,latest=selected==='__latest_ranking__';
+  const asOf=latest?'':selected||commonForecastDate;
+  const cq=new URLSearchParams(q);if(asOf)cq.set('as_of_date',asOf);
+  if(snapshot.phase)cq.set('phase',snapshot.phase);
+  if($('forecast-method').value)cq.set('method',$('forecast-method').value);
+  const c=await api('/v1/count-predictions?'+cq);if(!current())return;
+  if(!latest&&c.as_of_date)q.set('as_of_date',c.as_of_date);
+  const p=await api('/v1/predictions?'+q);if(!current())return;
+  $('counts').replaceChildren();$('rank').replaceChildren();
+  el('p','计数基准日期：'+(c.as_of_date||'无')+'；预测之后30天，按首次收录日计算。',$('counts'));
+  if(!c.items.length)el('p',c.message||'该筛选条件没有可用计数回测。',$('counts'));
+  else{
+   const table=el('table',undefined,$('counts')),head=el('tr',undefined,table);
+   for(const t of ['国家对','阶段','预测收录数','实际收录数'])el('th',t,head);
+   for(const r of c.items){const tr=el('tr',undefined,table);for(const v of [r.source+' → '+r.target,phase[r.phase]||r.phase,r.expected_observed_count.toFixed(2),r.observed_count])el('td',String(v),tr)}
+  }
+  el('p','排序基准日期：'+(p.as_of_date||'无')+'；正例按明确政策日期。'+(latest?'此为最新排序，可能与计数回测日期不同。':'两项任务按相同日期查看。'),$('rank'));
+  if(!p.items.length){el('p',p.message||'该筛选条件没有可用排序。',$('rank'));return}
+  const list=el('ol',undefined,$('rank'));
+  p.items.sort((a,b)=>b.observation_ranking_score-a.observation_ranking_score).slice(0,10).forEach(r=>el('li',r.imposer_country_iso3+' → '+r.target_country_iso3+' · '+r.as_of_date+' · 排序分数 '+r.observation_ranking_score.toFixed(3),list));
+ }catch(error){if(current()){$('counts').textContent='预测读取失败：'+error.message+'。可重新选择日期或点击筛选重试。';$('rank').textContent='排序尚未加载。';fail(error)}}
+}
+async function load(){
+ const request=++viewRequest;++detailRequest;++predictionRequest;
+ const snapshot={};for(const k of ['source','target','phase','measure_type','start','end'])if($(k).value)snapshot[k]=$(k).value;
+ if($('core7').checked)snapshot.core7='true';if($('temporal_eligible').checked)snapshot.temporal_eligible='true';
+ query=snapshot;offset=0;paginationBusy=false;$('more').disabled=true;$('more').hidden=true;
+ $('events').replaceChildren();$('graph').replaceChildren();$('detail').textContent='选择当前筛选下的事件以查看原文证据。';
+ $('status').textContent='正在读取当前筛选…';$('counts').textContent='正在读取计数回测…';$('rank').textContent='正在读取排序…';
+ try{
+  const g=await api('/v1/graph?'+new URLSearchParams(snapshot));if(request!==viewRequest)return;
+  graph(g);await Promise.all([timeline(false,request,snapshot),loadPredictions(snapshot,request)]);
+ }catch(error){if(request===viewRequest){fail(error);$('counts').textContent='筛选未加载，请更正条件后点击筛选重试。';$('rank').textContent='排序尚未加载。'}}
+}
+$('filters').onsubmit=e=>{e.preventDefault();load()};
+$('reset').onclick=()=>{HTMLFormElement.prototype.reset.call($('filters'));$('forecast-date').value='';$('forecast-method').value=defaultForecastMethod;load()};
+$('more').onclick=()=>timeline(true);
+(async()=>{
+ const [g,counts,ranking]=await Promise.all([api('/v1/graph'),api('/v1/count-predictions'),api('/v1/predictions')]);
+ for(const n of g.nodes)for(const k of ['source','target']){const option=el('option',n.id+' '+n.name_zh,$(k));option.value=n.id}
+ for(const t of [...new Set(g.edges.flatMap(e=>e.measure_types))].sort()){const option=el('option',t,$('measure_type'));option.value=t}
+ const common=counts.available_dates.filter(d=>ranking.available_dates.includes(d)).sort().reverse();commonForecastDate=common[0]||'';
+ $('forecast-date').options[0].textContent='最新共同回测日期'+(commonForecastDate?'（'+commonForecastDate+'）':'（无）');
+ for(const day of common){const option=el('option',day,$('forecast-date'));option.value=day}
+ if(!commonForecastDate){$('forecast-date').options[0].disabled=true;$('forecast-date').value='__latest_ranking__'}
+ const names={training_mean:'训练均值',trailing_90d:'90天频率',poisson_event_lags:'历史事件',poisson_news:'加入新闻量',poisson_reliable_signals:'较可靠动作',poisson_structured_signals:'全部结构化文本',poisson_semantic_signals:'加入语义信号',poisson_llm_signals:'历史抽取信号'};
+ for(const m of counts.methods){const option=el('option',names[m]||m,$('forecast-method'));option.value=m}
+ defaultForecastMethod=counts.method;$('forecast-method').value=defaultForecastMethod;
+ $('forecast-date').onchange=()=>loadPredictions();$('forecast-method').onchange=()=>loadPredictions();
+ await load();
+})().catch(fail);
 </script><script src="/coursework-ui.js"></script></html>

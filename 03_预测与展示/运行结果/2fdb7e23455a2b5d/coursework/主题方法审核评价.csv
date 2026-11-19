@@ -1,0 +1,6 @@
+﻿method,method_zh,reviewed_articles,supported,partial,unsupported,unassigned,fully_supported_share,supported_or_partial_share,clean_statistic_articles,assigned_after_review_and_quality,basis,evaluation_scope
+tfidf_document,词频整篇,60,35,18,7,0,0.5833333333333334,0.8833333333333333,11852,11852,Existing assistant judgments accepted as coursework review; partial is not fully correct.,historical_1800_corpus_only_not_current_full_corpus_fit
+semantic_document,语义整篇,60,30,24,6,0,0.5,0.9,11852,11852,Existing assistant judgments accepted as coursework review; partial is not fully correct.,historical_1800_corpus_only_not_current_full_corpus_fit
+semantic_segments,语义片段,60,33,21,6,0,0.55,0.9,11852,11852,Existing assistant judgments accepted as coursework review; partial is not fully correct.,historical_1800_corpus_only_not_current_full_corpus_fit
+semantic_evidence,语义证据,60,35,19,5,1,0.5833333333333334,0.9,11852,4722,Existing assistant judgments accepted as coursework review; partial is not fully correct.,historical_1800_corpus_only_not_current_full_corpus_fit
+semantic_bertopic,BERTopic,60,36,9,5,10,0.6,0.75,11852,8324,Existing assistant judgments accepted as coursework review; partial is not fully correct.,historical_1800_corpus_only_not_current_full_corpus_fit

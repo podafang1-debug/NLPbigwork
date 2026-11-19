@@ -17,16 +17,16 @@ def topic_root(data=None):
         from .revised_release import active_data
         data=active_data()
     manifest=read_json(Path(data).parent/'manifest.json')
-    return ROOT/manifest['topic_directory'] if manifest.get('topic_directory') else LEGACY_TOPICS
+    return ROOT/manifest['topic_directory'].replace('\\','/') if manifest.get('topic_directory') else LEGACY_TOPICS
 
 
-def topic_input_signature(data):
+def topic_input_signature(data, portable=True):
     data=Path(data)
     base=read_json(LEGACY_TOPICS/'effective_config.json')
     parameters={k:base[k] for k in ['model','model_revision','max_seq_length','seed','selected_k','segment_chars',
                                   'evidence_context_chars','min_cluster_size','mask_countries','experiments','max_features','svd_components']}
     parameters.update(scope='all-english-full-text-v1',torch_dtype='bfloat16')
-    implementations=[(name,digest((ROOT/'02_文本分析/topic_analysis'/name).read_bytes())) for name in ['models.py','experiments.py','corpus.py']]
+    implementations=[(name,digest((ROOT/'02_文本分析/topic_analysis'/name).read_bytes().replace(b'\r\n',b'\n') if portable else (ROOT/'02_文本分析/topic_analysis'/name).read_bytes())) for name in ['models.py','experiments.py','corpus.py']]
     return digest([parameters,implementations,[(name,digest((data/name).read_bytes())) for name in ['articles.jsonl','article_texts.jsonl','policy_actions.jsonl']]])
 
 
@@ -34,8 +34,14 @@ def reusable_topics(data):
     signature=topic_input_signature(data)
     for folder in sorted((ROOT/'02_文本分析/分析结果/主题分析_全语料').glob('*')):
         marker=folder/'audit/input_manifest.json'
-        if marker.exists() and read_json(marker).get('clustering_input_sha256')==signature:
-            return folder
+        if marker.exists():
+            info=read_json(marker)
+            if info.get('portable_clustering_input_sha256')==signature or info.get('clustering_input_sha256')==signature:return folder
+            if info.get('clustering_input_sha256')==topic_input_signature(data,portable=False):
+                # Verified same code and data: register the newline-independent identity.
+                info['portable_clustering_input_sha256']=signature
+                write_json(marker,info)
+                return folder
     return None
 
 
@@ -105,7 +111,9 @@ def prepare_topics(data):
     cfg.update(output=str(out),release=str(data.parent),sample_size=0,scope='all',
                cache_directory=str(ROOT/'02_文本分析/分析结果/.topic_cache'),batch_size=64,encode_group_size=64,resume_completed=True,torch_dtype='bfloat16',
                robustness_refits=False,seeds=[cfg['seed']],k_values=[cfg['selected_k']],bootstrap_repeats=50)
-    if (out/'acceptance.json').exists():return out
+    if (out/'acceptance.json').exists():
+        write_json(out/'effective_config.json',cfg)
+        return out
     articles=read_jsonl(data/'articles.jsonl');texts={r['doc_id']:r['text'] for r in read_jsonl(data/'article_texts.jsonl')}
     old={r['doc_id']:r for r in read_jsonl(LEGACY_TOPICS/'prepared/articles.jsonl')}
     actions=read_jsonl(data/'policy_actions.jsonl');by_doc=defaultdict(list)
@@ -133,7 +141,7 @@ def prepare_topics(data):
     write_json(out/'effective_config.json',cfg)
     write_json(out/'audit/input_manifest.json',{'counts':{'input':len(articles),'eligible':len(selected),'selected':len(selected)},
         'selection':'All English full-text documents; no action/relevance prefilter or random subsampling.',
-        'data_version':data.parent.name,'clustering_input_sha256':topic_input_signature(data),'excluded':excluded})
+        'data_version':data.parent.name,'clustering_input_sha256':topic_input_signature(data),'portable_clustering_input_sha256':topic_input_signature(data),'excluded':excluded})
     return out
 
 

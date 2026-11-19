@@ -119,9 +119,9 @@ def run():
         for split in ['validation','historical_test','latest_period_diagnostic']:
             group=[r for r in count_metrics if r['phase']==phase and r['split']==split]
             baseline=next(r for r in group if r['method']=='trailing_90d')
-            llm=next(r for r in group if r['method']=='poisson_llm_signals');best=min(group,key=lambda r:r['mae'])
-            comparisons.append({'phase':phase,'split':split,'trailing_90d_mae':baseline['mae'],'llm_signals_mae':llm['mae'],
-                'llm_relative_to_trailing_pct':100*(baseline['mae']-llm['mae'])/baseline['mae'],
+            llm=next(r for r in group if r['method']=='poisson_structured_signals');best=min(group,key=lambda r:r['mae'])
+            comparisons.append({'phase':phase,'split':split,'trailing_90d_mae':baseline['mae'],'structured_signals_mae':llm['mae'],
+                'structured_relative_to_trailing_pct':100*(baseline['mae']-llm['mae'])/baseline['mae'],
                 'lowest_mae_method':best['method'],'minimum_mae':best['mae'],
                 'interpretation':'Descriptive comparison; no post-test method selection or tuning.'})
     write_csv(dest/'计数预测增量比较.csv',comparisons)
@@ -132,7 +132,10 @@ def run():
         for split in ['validation','historical_test','latest_period_diagnostic']:
             group={r['method']:r for r in count_metrics if r['phase']==phase and r['split']==split}
             for before,after,added in [('poisson_event_lags','poisson_news','news_counts'),
-                                       ('poisson_news','poisson_llm_signals','structured_text_signals')]:
+                                       ('poisson_news','poisson_reliable_signals','reliable_text_signals'),
+                                       ('poisson_news','poisson_structured_signals','structured_text_signals'),
+                                       ('poisson_reliable_signals','poisson_structured_signals','all_candidates_vs_reliable_only'),
+                                       ('poisson_structured_signals','poisson_semantic_signals','fold_local_semantic_signals')]:
                 left,right=group[before],group[after]
                 if (left['train_rows'],left['test_rows'],left['test_start'])!=(right['train_rows'],right['test_rows'],right['test_start']):
                     raise ValueError('Incremental comparison requires identical evaluation samples')
@@ -175,18 +178,18 @@ def charts(dest,metrics,overview,stance,comparisons,directory):
     for key,label,color in [('supported','支持','#28798a'),('partial','部分支持','#e3b354'),('unsupported','不支持','#b85d58'),('unassigned','未分配','#b6bec8')]:
         values=np.array([r[key] for r in overview]);ax.barh([r['method_zh'] for r in overview],values,left=left,label=label,color=color);left+=values
     ax.set(xlabel='历史样本审核数量，每种方法60篇',title='原1,800篇版本主题审核（不评价全量重训结果）');ax.legend(ncol=4,loc='upper center',bbox_to_anchor=(.5,1.18));fig.tight_layout();fig.savefig(dest/'topic_review.png',dpi=160);plt.close(fig)
-    methods=['training_mean','trailing_90d','poisson_event_lags','poisson_news','poisson_llm_signals']
+    methods=['training_mean','trailing_90d','poisson_event_lags','poisson_news','poisson_reliable_signals','poisson_structured_signals','poisson_semantic_signals']
     fig,axes=plt.subplots(1,3,figsize=(13,4.8),sharey=False)
     for ax,phase in zip(axes,PHASES):
         matrix=np.array([[next(r['mae'] for r in metrics if r['phase']==phase and r['split']==split and r['method']==m) for split in ['validation','historical_test','latest_period_diagnostic']] for m in methods])
-        ax.imshow(matrix,cmap='YlGnBu',aspect='auto');ax.set_title(PHASES[phase]);ax.set_xticks(range(3),['2023','2024—25','2026']);ax.set_yticks(range(5),['训练均值','90天频率','事件滞后','加入新闻量','加入抽取信号'])
-        for i in range(5):
+        ax.imshow(matrix,cmap='YlGnBu',aspect='auto');ax.set_title(PHASES[phase]);ax.set_xticks(range(3),['2023','2024—25','2026']);ax.set_yticks(range(len(methods)),['训练均值','90天频率','事件滞后','加入新闻量','较可靠动作','全部抽取信号','加入语义信号'])
+        for i in range(len(methods)):
             for j in range(3):ax.text(j,i,f'{matrix[i,j]:.3f}',ha='center',va='center',color='black' if matrix[i,j]<matrix.max()*.6 else 'white')
     fig.suptitle('未来30天语料收录数量预测 MAE越低越好');fig.tight_layout();fig.savefig(dest/'count_mae.png',dpi=160);plt.close(fig)
     forecasts=load_csv(directory/'count_forecast/预测明细.csv')
     selected=[r for r in forecasts if r['source']=='USA' and r['target']=='CHN' and r['phase']=='new_or_upgrade' and r['split']=='latest_period_diagnostic']
     fig,ax=plt.subplots(figsize=(10,4.4))
-    for method,label in [('trailing_90d','90天频率'),('poisson_llm_signals','加入抽取信号')]:
+    for method,label in [('trailing_90d','90天频率'),('poisson_structured_signals','加入抽取信号')]:
         rr=sorted([r for r in selected if r['method']==method],key=lambda r:r['as_of_date']);x=np.arange(len(rr));ax.plot(x,[float(r['expected_observed_count']) for r in rr],label=label,lw=2)
         if method=='trailing_90d':
             ax.plot(x,[float(r['observed_count']) for r in rr],label='窗口内实际收录',lw=1.5,color='#333333');ticks=list(range(0,len(rr),max(1,len(rr)//5)));ax.set_xticks(ticks,[rr[i]['as_of_date'][5:] for i in ticks])

@@ -11,7 +11,8 @@ os.environ['PYTHONPATH']=os.pathsep.join(paths+[os.environ.get('PYTHONPATH','')]
 def main():
     command=sys.argv[1] if len(sys.argv)>1 else 'web'
     if command in {'restore-data','untrack-large'}:
-        from research_completion.git_largefiles import restore,untrack
+        from research_completion.restoration import restore
+        from research_completion.git_largefiles import untrack
         (restore if command=='restore-data' else untrack)()
         return
     if command=='test':

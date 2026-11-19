@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "data_version": "2fdb7e23455a2b5d",
+  "counts": {
+    "articles": 12243,
+    "actions": 10849,
+    "events": 743,
+    "features": 14784,
+    "changed_actions": 8047,
+    "modified_existing_actions": 56,
+    "added_actions": 7991,
+    "supplement_actions": 7988,
+    "strict_positive_events": 214
+  },
+  "source_quotes_verified": true,
+  "prediction_input_versions_verified": true,
+  "data_only": true,
+  "external_model_calls": 0
+}

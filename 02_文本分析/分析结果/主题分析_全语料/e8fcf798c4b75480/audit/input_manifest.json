@@ -1572,5 +1572,6 @@
       "doc_id": "fc947747d09154bc6c5f54d2fefaf04fb9055e9780ae98b3bd5dd54526abfb4f",
       "reason": "limited_evidence"
     }
-  ]
+  ],
+  "portable_clustering_input_sha256": "34df5d909455a8d30167ee2f5ec965367c19e4b7893537aaef99a9fd9bfdcf27"
 }

@@ -1,11 +1,693 @@
 {
   "files": [
     {
+      "path": "01_数据准备/上游语料/数据/sanction_articles.jsonl",
+      "bytes": 88694203,
+      "sha256": "7880d6bd3b7226730379c04e3cd39c7538ea47303bf467cba0099cdd67ef3136",
+      "parts": [
+        {
+          "archive": "935d95e8610237137365.zip",
+          "archive_sha256": "ea297c463c7d577553221ad15629ba143c03c564fdd2c24a470ad0134d54ae58",
+          "sha256": "935d95e861023713736516e2586abfa1019d870426561e8fbdaf5a25fdbe5294",
+          "bytes": 41943040
+        },
+        {
+          "archive": "8d5b88b3a798cd73284f.zip",
+          "archive_sha256": "156b8d8a463591ecb052c6b13b6f8fea36cd9786e8a178b6e159ea04399a18d2",
+          "sha256": "8d5b88b3a798cd73284f9df94caa5f32d37f5486b7bf713b36b387a04ba03736",
+          "bytes": 41943040
+        },
+        {
+          "archive": "69e04bf5bf45d5980c6f.zip",
+          "archive_sha256": "6b10ff7dbf3710359ba5f78861adaf660b1768dc61b27a7bcde28977b30a8060",
+          "sha256": "69e04bf5bf45d5980c6fcb1c57c99546be9968b06fc19eb5c53ace20e337bef5",
+          "bytes": 4808123
+        }
+      ]
+    },
+    {
+      "path": "01_数据准备/上游语料/数据/sanction_event_article.jsonl",
+      "bytes": 199452949,
+      "sha256": "68ec3f3099b9924754018eb6b8f9a011e55860f5b7349d4b7952c14cc61cfc0b",
+      "parts": [
+        {
+          "archive": "f20825207772953388a8.zip",
+          "archive_sha256": "8747bab59fb8d49e5093f0321caad6aa659b69ff6a5509b7fe78d3aea1d18700",
+          "sha256": "f20825207772953388a8436e89f426c6e1f77da03a846bc8ed794eb34cea3d72",
+          "bytes": 41943040
+        },
+        {
+          "archive": "3384627b15ba8ea1e5bf.zip",
+          "archive_sha256": "66fa908d6a4e51a7f899b7b8bac7ac365cf711ab887214efdb157982dd213f78",
+          "sha256": "3384627b15ba8ea1e5bf09e55d7625052046730462afd2033b55b61ee9f22edd",
+          "bytes": 41943040
+        },
+        {
+          "archive": "52cc8173fd75526d7b88.zip",
+          "archive_sha256": "51819b2ee349e15f068ebd7f8f84661da5e764f6e672eb831a514cd9fcbc61fa",
+          "sha256": "52cc8173fd75526d7b88b22c219bb392d4db839b3a1734a39e4c4304b2e35a54",
+          "bytes": 41943040
+        },
+        {
+          "archive": "e6f1e90af17a602feae6.zip",
+          "archive_sha256": "d17fda9c6c57aba79326c51bd8af15c306b230dab7a4c5688d2458ac4deacaa8",
+          "sha256": "e6f1e90af17a602feae6bc08948f1fe6ed2e3755dded07dc93d7eaa4910e8fc2",
+          "bytes": 41943040
+        },
+        {
+          "archive": "aebce8eaef32ab82f33e.zip",
+          "archive_sha256": "c2ba7f2e6641cbdce90de9ba467e83993181da1a69abeaa0ba17b88360800f81",
+          "sha256": "aebce8eaef32ab82f33e9ceb79d48691629435f7eadd57717b59463217da31ec",
+          "bytes": 31680789
+        }
+      ]
+    },
+    {
+      "path": "01_数据准备/上游语料/数据/sanction_events.jsonl",
+      "bytes": 158678614,
+      "sha256": "3bd5f305b663a828a73f2c45d21931ad11e8cbabd1e08500aec91572d4a6a203",
+      "parts": [
+        {
+          "archive": "edbfe0d61dfc5e413536.zip",
+          "archive_sha256": "66ce487784dc55a1f731a6d307f6066b8299152bae1d3e292826b9c85a403072",
+          "sha256": "edbfe0d61dfc5e4135364cfdd8f298a88ef6bd53cc584a7bdcef934fc9d22706",
+          "bytes": 41943040
+        },
+        {
+          "archive": "45fba8dab201eff65d1a.zip",
+          "archive_sha256": "26b3414591fd58edcbfdeef8c0c917398adde0fa91f96d6bd6175bd0409dea28",
+          "sha256": "45fba8dab201eff65d1aefe1e5548c2070effe2abeaf9262c841ba7aac9b77e4",
+          "bytes": 41943040
+        },
+        {
+          "archive": "92e8240518a89a23be79.zip",
+          "archive_sha256": "4b3f74884920bd91a682cad683fa731b87fa19a6b00f7be2ccc3ec400022ac17",
+          "sha256": "92e8240518a89a23be79d7ffc53dd2548b4207b33b81c9c497c6db709b204400",
+          "bytes": 41943040
+        },
+        {
+          "archive": "4f422e2b3da042fede3a.zip",
+          "archive_sha256": "e80cc858fd728f09fbdb48c38d18ac5d8573507acc54db7252bbade90d9c9393",
+          "sha256": "4f422e2b3da042fede3a6b1ceb893c4ee2d8b41f2bcf7c38a476fb6170591ba2",
+          "bytes": 32849494
+        }
+      ]
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/attitude_proposals/action_attitudes.jsonl",
+      "bytes": 8249400,
+      "sha256": "c0241e3156854a40344fe0ba3ad544f8efe1c52cc1f1cf75f1e10eec0902bd8a",
+      "archive": "c0241e3156854a40344f.zip",
+      "archive_sha256": "c70c02064f4f8980179b15e611018e72920767e4caf2ff576cb679206c895781"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/attitude_proposals/article_sentiment.jsonl",
+      "bytes": 4660145,
+      "sha256": "adc4297c654246a33f2cfb5e18650cb2246fd686192b4d760b7b18bfbf1b3396",
+      "archive": "adc4297c654246a33f2c.zip",
+      "archive_sha256": "6d3383e75ceeaabde1fc31216e7f6d5bb5ba3738d8adc4317d9a6c6192b7b5a0"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_bertopic/article_topics.jsonl",
+      "bytes": 3213095,
+      "sha256": "b8ade31452f1bef0a7a9b1fa9069b32a57bc9e494db744ef7d051102f37cfd75",
+      "archive": "b8ade31452f1bef0a7a9.zip",
+      "archive_sha256": "c9e382cb1e3aca09793570a82cc0f322dd1a93d543042c1f067d5f5ada2f574c"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_bertopic/features.npy",
+      "bytes": 48545920,
+      "sha256": "9a2e6b67ff774ee5f47a0e4b9eb1c843d9a68b1c31980f1a25374406080d4969",
+      "archive": "9a2e6b67ff774ee5f47a.zip",
+      "archive_sha256": "7b985121719011ed7e05f357c2da720bd1edf1b9ef1e35172dc510cca4542eda"
+    },
+    {
       "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_bertopic/tables/source.csv",
       "bytes": 63469434,
       "sha256": "f51c5670c9c660681fe6c61fa8469e40a634053661afd65b15b1d28f41949c97",
       "archive": "f51c5670c9c660681fe6.zip",
       "archive_sha256": "3ce3ce701163262505e0ce19b133ad10a69cb35f44fda05f26b78afea0720267"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_bertopic/units.jsonl",
+      "bytes": 121062147,
+      "sha256": "a674352baf28315314587254f83b9baa6000d65a5fcf29b7e95233650d2e248c",
+      "parts": [
+        {
+          "archive": "171af87904e1da696960.zip",
+          "archive_sha256": "36073e688d70e6e1645cab1c9ec081b301a5293906d0bd51cc1f8ee21de4acbc",
+          "sha256": "171af87904e1da696960c7b7065733fd6c976f1f884b4e900cfbf98a506e3b70",
+          "bytes": 41943040
+        },
+        {
+          "archive": "28e9795d05893fdd4bd8.zip",
+          "archive_sha256": "fc931918ff020c0a4018a981e9a9bcdb1a25e41f0447532a62fa5381f2924678",
+          "sha256": "28e9795d05893fdd4bd891ec3fd893c42e3108c9c84c4ca014e07e0485107e01",
+          "bytes": 41943040
+        },
+        {
+          "archive": "6e673c63e13b6061a5d9.zip",
+          "archive_sha256": "1df946c90954890b63de9f91fe09b1cf49db2139369144e4c4b9038689bcedca",
+          "sha256": "6e673c63e13b6061a5d9d37fba55f467cc3e26f325540ce51eddb45de12bf53c",
+          "bytes": 37176067
+        }
+      ]
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_document/article_topics.jsonl",
+      "bytes": 3211892,
+      "sha256": "41afccf1c228af6707b8b552499a382b3bb6606fe52febd18cb67c19ed87e660",
+      "archive": "41afccf1c228af6707b8.zip",
+      "archive_sha256": "1e594818a4c1e51f30e2d2a0eef6fc33f2e414e0eb4ba54053c7401368bee52d"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_document/features.npy",
+      "bytes": 48545920,
+      "sha256": "9a2e6b67ff774ee5f47a0e4b9eb1c843d9a68b1c31980f1a25374406080d4969",
+      "archive": "9a2e6b67ff774ee5f47a.zip",
+      "archive_sha256": "7b985121719011ed7e05f357c2da720bd1edf1b9ef1e35172dc510cca4542eda"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_document/units.jsonl",
+      "bytes": 121051162,
+      "sha256": "fd64f116aeba3ac9dbd69f51bfa75d57aadbaeeb2ea4cbe584752273621cde6f",
+      "archive": "fd64f116aeba3ac9dbd6.zip",
+      "archive_sha256": "47802164dd1b72dbec40f00448733e55a9f694a644434762308fc5baa52eb0f0"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_evidence/article_topics.jsonl",
+      "bytes": 3245691,
+      "sha256": "d7f5b341fc34d846b15b76799df8b54abe5166677e858ad31e600d0ebc6dee85",
+      "archive": "d7f5b341fc34d846b15b.zip",
+      "archive_sha256": "7ad3b7af9559a7e348d1333aa7ff23ae30820812b8c4cff888ff38b41959ef6b"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_evidence/features.npy",
+      "bytes": 33046656,
+      "sha256": "60c00a19254f9041529f5448245704406c93a106167cb64b8dcd29190624b141",
+      "archive": "60c00a19254f9041529f.zip",
+      "archive_sha256": "0501825c93814c30c559fec53749d0a2a8515f49662d03a01f749e623dfce5d7"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_evidence/units.jsonl",
+      "bytes": 14051310,
+      "sha256": "18121f3659778b00812f98bd3bdaba66a4ed5eee18a79002d9b6044fe9f225a6",
+      "archive": "18121f3659778b00812f.zip",
+      "archive_sha256": "b13a29341fa6ad477e3c2b1d07ac96aa588fe407a322b9436999afdb14ac9c80"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_segments/article_topics.jsonl",
+      "bytes": 3484463,
+      "sha256": "d246d4033340cc86033d1009d6521c5fd50bc81d39a5ffd6136215415c94e056",
+      "archive": "d246d4033340cc86033d.zip",
+      "archive_sha256": "ecf4f9da58f3e26ac8e32af99a6405a675587ea309eb1737a9560fc18202ee84"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_segments/features.npy",
+      "bytes": 235184256,
+      "sha256": "dd04d5b55b3cc7fc14f6fe07f4e6db0c9ba1b96771696d3d2da74ab1c94e0d1c",
+      "parts": [
+        {
+          "archive": "3b2c25d313ba0fdb1031.zip",
+          "archive_sha256": "41d44c313f215443d92f07fb669758f370fd11efed7741bd4da819482d00d7d7",
+          "sha256": "3b2c25d313ba0fdb1031dbe639d92ace1503cbb6ba532ba0b3929d0306b6983c",
+          "bytes": 41943040
+        },
+        {
+          "archive": "f4b3d370234def08f521.zip",
+          "archive_sha256": "3c14c85b70c451b403edd41b31ea1cc6703261ff66a4c8ff0d2935a2ecf5d99d",
+          "sha256": "f4b3d370234def08f521e22b5a712b908b37014083f86608013f295252074be8",
+          "bytes": 41943040
+        },
+        {
+          "archive": "62b31360cb71dd621d3e.zip",
+          "archive_sha256": "d14ef33d0e57d674e2460675ff33ca2b3ea93b37b213fd2ea60c47cf9618d4a7",
+          "sha256": "62b31360cb71dd621d3ed18d371691abb6d1dafc5478d686fa5c9d2addc625f2",
+          "bytes": 41943040
+        },
+        {
+          "archive": "ef2390095d157948d866.zip",
+          "archive_sha256": "f573204a1873f53ee8148b43659b2394c6e8bd623238aae545e861ff80d2a575",
+          "sha256": "ef2390095d157948d8665517b41d75c638a2ec48a9acdc91219d5599b5bf9f81",
+          "bytes": 41943040
+        },
+        {
+          "archive": "19eb8eff19d726d49399.zip",
+          "archive_sha256": "59a939627156745a47e8099e12e09c37709571912cb2dc2814c4b428a7094889",
+          "sha256": "19eb8eff19d726d493990387866bf196f5ae37ec8f752540ec4582af28ada26c",
+          "bytes": 41943040
+        },
+        {
+          "archive": "b79a8ccef8e22450b5ca.zip",
+          "archive_sha256": "7afb5974815ca9a32083f57d283703326a839cea71dd45157d46c55d5f97970a",
+          "sha256": "b79a8ccef8e22450b5caedcf8eb1c471af959879ff7621fee3447621a43cc171",
+          "bytes": 25469056
+        }
+      ]
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/semantic_segments/units.jsonl",
+      "bytes": 132643894,
+      "sha256": "f2ba5c3a5c3d8eac83320ec169f52c1a5a7ffbc1f74215c07d4ffba9921bd6dd",
+      "parts": [
+        {
+          "archive": "aae814474cf75deb2a4f.zip",
+          "archive_sha256": "f8049bc885599490a815edb3c5f9d7742dcad76de512b88a4b19734ff9def16e",
+          "sha256": "aae814474cf75deb2a4fe320bfbeda75f99411752b4ad55c10ca6e0b3ae0562a",
+          "bytes": 41943040
+        },
+        {
+          "archive": "9aff4480d6ae1ef18d43.zip",
+          "archive_sha256": "b56fe009a6cab2b3373655ea56f8881b6c2b63c7bb2d463eebf5a21394e52f50",
+          "sha256": "9aff4480d6ae1ef18d43966dc9f063068e993392be01960ca332adcc6c923e87",
+          "bytes": 41943040
+        },
+        {
+          "archive": "070c9cf2a7ff108da8ad.zip",
+          "archive_sha256": "39df78a60b7e881f68b45b385c7b0453d12be07fb5099bbe9335cbb0cb6400d5",
+          "sha256": "070c9cf2a7ff108da8adb4f8488ad24d547b4c85e3ae031c7e86dde23bea0c84",
+          "bytes": 41943040
+        },
+        {
+          "archive": "f3f32c53397b84e5444e.zip",
+          "archive_sha256": "ce6d80409fdb048568d2b293b582752891d8e503b64d81c64fcb5bad3eeaa8ae",
+          "sha256": "f3f32c53397b84e5444e061e819bdb6b0d1d629e71d7f6eb8f44bc2a1fca4d73",
+          "bytes": 6814774
+        }
+      ]
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/tfidf_document/article_topics.jsonl",
+      "bytes": 3211892,
+      "sha256": "bd589bad1b5aed703be202fc85b405d6b17fec1b952c327f1bc6deea6aedc232",
+      "archive": "bd589bad1b5aed703be2.zip",
+      "archive_sha256": "70c4caabc53f83d64156ea3e6a66f63ce9da88fef30aeaa6147bbda2a3dec493"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/tfidf_document/features.npy",
+      "bytes": 4740928,
+      "sha256": "3a66d6603ebda40af05290a45893c8613469e91a4846bb1989ad742cd70a6b98",
+      "archive": "3a66d6603ebda40af052.zip",
+      "archive_sha256": "42131cdb4525a1425b5176069232b1a24137b39d144f84108602be2141bc042d"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/experiments/tfidf_document/units.jsonl",
+      "bytes": 121051162,
+      "sha256": "9a13a4827d8edefb883dbabbdd1e074156c601ba7f96c4851cf3a703260355f6",
+      "parts": [
+        {
+          "archive": "c7acd11237f7e531b746.zip",
+          "archive_sha256": "c24c1e5d0c393132050f09e884c85370577b2f6ec920c7abf8500f8a5b06857c",
+          "sha256": "c7acd11237f7e531b746ba9e9df1d2808fbb2322add2aef3da0999eb48ae57de",
+          "bytes": 41943040
+        },
+        {
+          "archive": "afe9a187861345888418.zip",
+          "archive_sha256": "fe44d6a1f5ba405b2ad87b1a3c80cd47b0451ed32116df77b319edd58be0bd50",
+          "sha256": "afe9a187861345888418843c67fd647bb77bc924a504a096c39221d3a637f888",
+          "bytes": 41943040
+        },
+        {
+          "archive": "fe1624d2c0a0dff0a2e3.zip",
+          "archive_sha256": "fd8aa2fe57f12fa320964a64241801fb43a2015fe8302d271cf8c9b1bfbb22a0",
+          "sha256": "fe1624d2c0a0dff0a2e3ff6b7d3df0e9f9173bf33e302e94eecab33c625583a1",
+          "bytes": 37165082
+        }
+      ]
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/prepared/articles.jsonl",
+      "bytes": 140003164,
+      "sha256": "4d0c2cc0bfb2a2c832a9abf643e8c45c11f519a2a963fb85a8b85b52d1e347c2",
+      "parts": [
+        {
+          "archive": "deeed71dd72759a97001.zip",
+          "archive_sha256": "9f444b2f5e29d62f45e8ae26e08dfe6b4124a1f57f5fd2db1ea663e542f6eee3",
+          "sha256": "deeed71dd72759a97001840acd6e1fe508b8dd38a7870b369e659ea359cdca61",
+          "bytes": 41943040
+        },
+        {
+          "archive": "5114c04c581032b056db.zip",
+          "archive_sha256": "0ac72dc92f819cbf8b0f1c22c942481a74f17dd19a5e1981ab128c5430b91669",
+          "sha256": "5114c04c581032b056db4230b01c4906c7a030d494be5f8360f74db443330517",
+          "bytes": 41943040
+        },
+        {
+          "archive": "8c28a30c95a47a848a90.zip",
+          "archive_sha256": "f01a0baf7987d1d3d18ee55b43a6edd420a1ac54541ee8037fe56cf29b66c667",
+          "sha256": "8c28a30c95a47a848a907f64f41965f5c9a7d1a814b679fd3361c9a441cf1e74",
+          "bytes": 41943040
+        },
+        {
+          "archive": "10ef6858fc6438fd62d4.zip",
+          "archive_sha256": "d9e8c1612c95bfd8f63a48e07194f6983210903d1dbcdee67462785f47d2cbff",
+          "sha256": "10ef6858fc6438fd62d4475f49d7bb13821f6f295cd8fe8d5fc9e4b981d5d0d1",
+          "bytes": 14174044
+        }
+      ]
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全语料/e8fcf798c4b75480/prepared/events.jsonl",
+      "bytes": 1558334,
+      "sha256": "eb27b480a10c72bdac789df89002639446db08d8af12f01e2d427354cba09e02",
+      "archive": "eb27b480a10c72bdac78.zip",
+      "archive_sha256": "3346febefdf05eea5541e07858f0d2f016086d6d0d56dfff2409a6204962c519"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/audit/review_split.jsonl",
+      "bytes": 223939,
+      "sha256": "92861f998be3e42373c0ae331906eaa2cee24e56796e266e8ac43d5a51f4fe9d",
+      "archive": "92861f998be3e42373c0.zip",
+      "archive_sha256": "44c39a606f0089cf11d8b6d1947174ef85c4d4774ed1f53f158f7adaa2753b01"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/audit/upstream_lineage.jsonl",
+      "bytes": 974036,
+      "sha256": "d83a6a580e4c7f2c09f543cdebb676191228abb08452694fad25a38280a89653",
+      "archive": "d83a6a580e4c7f2c09f5.zip",
+      "archive_sha256": "620724db404eaaae4d10831559c74da9bcea135dcdc8e915ffa7291839224fa1"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_bertopic/article_topics.jsonl",
+      "bytes": 333270,
+      "sha256": "9f743f465a132794e83b867bc404368587586b810924ca63fe8c64670309b3d5",
+      "archive": "9f743f465a132794e83b.zip",
+      "archive_sha256": "221799d33171fa7efda7e6433aba820b25ef13156047a72fb61b524822490e90"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_bertopic/features.npy",
+      "bytes": 5050496,
+      "sha256": "eaa757532d9e3140cc4fefa1dc08992799113790f9227a9e82ac8f5fcff72c98",
+      "archive": "eaa757532d9e3140cc4f.zip",
+      "archive_sha256": "8a1913f53474f121f042055639411f2ada2f660d9261435017a2d16ad488af1d"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_bertopic/units.jsonl",
+      "bytes": 10732873,
+      "sha256": "55a349f7ea6e25c6de7aef9f61065689067cdfb5bbdcdb48d205d9f429644cfc",
+      "archive": "55a349f7ea6e25c6de7a.zip",
+      "archive_sha256": "dc8e174771b52edf21222abda182425ffac609b324a16a10c6b46f567976f241"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_document/article_topics.jsonl",
+      "bytes": 334143,
+      "sha256": "d9881fe36d905926a19834b1f9c3703a16f2d2255f183891df30552dffbd3e97",
+      "archive": "d9881fe36d905926a198.zip",
+      "archive_sha256": "1a54f6ab0586057ff2cf58c1fec16050371e5c6958b49a76374a8a0d1c9a06e4"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_document/features.npy",
+      "bytes": 5050496,
+      "sha256": "eaa757532d9e3140cc4fefa1dc08992799113790f9227a9e82ac8f5fcff72c98",
+      "archive": "eaa757532d9e3140cc4f.zip",
+      "archive_sha256": "8a1913f53474f121f042055639411f2ada2f660d9261435017a2d16ad488af1d"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_document/units.jsonl",
+      "bytes": 10732438,
+      "sha256": "1b6f8a8ea8b4359910043185ac0c72e91c8484b1509b5027b05b448057494e9b",
+      "archive": "1b6f8a8ea8b435991004.zip",
+      "archive_sha256": "19f906880ee654dad269b0ea15a49070ab2cc187fde951268f1972cfe8915f00"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_evidence/article_topics.jsonl",
+      "bytes": 341088,
+      "sha256": "0c6fc7b132f41ff4bcc7544c0124a9ee0394b38eaeae94c89e546fc524bab766",
+      "archive": "0c6fc7b132f41ff4bcc7.zip",
+      "archive_sha256": "1b1cc41fd96e5d19e3fb3ef4bb2d9a244dfc919a044d65cea87c6d844614049a"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_evidence/features.npy",
+      "bytes": 8597632,
+      "sha256": "0986b1097df2fdcdfa728b7017a1d90f4207dbec53fe5a4e93720fec5adeaa97",
+      "archive": "0986b1097df2fdcdfa72.zip",
+      "archive_sha256": "7fb340286b7ef807b2a32d6f4c0ddf1488ef6bc85ae8e3841648bdfd4d2e1852"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_evidence/units.jsonl",
+      "bytes": 3746952,
+      "sha256": "0b46de669f4d275257d67c6a6adbe5cc566448e0fb5b2e4a27322dfd8524ff2d",
+      "archive": "0b46de669f4d275257d6.zip",
+      "archive_sha256": "f6bc8bdd445edf43586b9ff7433716e5e79516b55e3bcd8b54cd1376ed79d663"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_segments/article_topics.jsonl",
+      "bytes": 361078,
+      "sha256": "20ec5955f2bef7e9eb8bf1ef689b361f66a2ffacbb7e4d461dc0b45162f4978f",
+      "archive": "20ec5955f2bef7e9eb8b.zip",
+      "archive_sha256": "b4790f0e34ad15eac89d7be4c6077f69d9f7c973cca26d6c39fd63c08b6e6be4"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_segments/features.npy",
+      "bytes": 20996224,
+      "sha256": "d77db7a0cc9b8053c4e417bed6d6208b74b7cd0486c32cdaf677cb4ebd66f26b",
+      "archive": "d77db7a0cc9b8053c4e4.zip",
+      "archive_sha256": "c85a6928a431884b39417629a7adc6072c41cb10368b1f5c265a1d72adf0c0f5"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/semantic_segments/units.jsonl",
+      "bytes": 11730571,
+      "sha256": "8aec8743a6c217209284bbc072e96a6e81e77df12c68933daff585094ceea178",
+      "archive": "8aec8743a6c217209284.zip",
+      "archive_sha256": "3685ed2a5e9413ca76368598135c668256445f9c763a2101c8986447799c7f23"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/tfidf_document/article_topics.jsonl",
+      "bytes": 334143,
+      "sha256": "044978515a28da41c64822239855065ac86a70d6a78a2e9dc884859007de8e81",
+      "archive": "044978515a28da41c648.zip",
+      "archive_sha256": "c2980b0d58975982231e4e8e5d3dce325d21a8d0995c2da9e99e947b703f9f24"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/tfidf_document/features.npy",
+      "bytes": 493328,
+      "sha256": "9f78c2b77f2a53d6b70ab6a19007d319d7dbba830340c5c1e1195e1348f2b126",
+      "archive": "9f78c2b77f2a53d6b70a.zip",
+      "archive_sha256": "da2ec43425449ee7a868d399942ea2da1bceee76ee117fb6416ae54a0dbe5134"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/experiments/tfidf_document/units.jsonl",
+      "bytes": 10732438,
+      "sha256": "9fc1dc62894342735260cd3c494fbabb04c291de77315d2eec6821e7b9a1b6b5",
+      "archive": "9fc1dc62894342735260.zip",
+      "archive_sha256": "3b0d4adbe5606dd02cad07d7a6deefa24c431a5239efddcd1b83ef2ff3a19ecd"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_bertopic_discover.jsonl",
+      "bytes": 139081,
+      "sha256": "f6c786238d237a6ef6bef5cf51ba13170af8f09c70e9bc8714bfef5e0e9360a0",
+      "archive": "f6c786238d237a6ef6be.zip",
+      "archive_sha256": "93d1c9d572db1a27d468e3215c4c79d1acf29a3b7f02ecfad6c0b8c7ef83c8c6"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_bertopic_judge.jsonl",
+      "bytes": 700336,
+      "sha256": "f666013850dbe83d4a207559563687a6718340b49ba778cc83029763d8425c2e",
+      "archive": "f666013850dbe83d4a20.zip",
+      "archive_sha256": "e5d10a3d8ab843e164e7a312f15f76e03082a14f1110c675a2220d376879792a"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_bertopic_label.jsonl",
+      "bytes": 696004,
+      "sha256": "37ebb6e88869957907fa384cc39b6793a9fce86ccd00942e07946f0a98222516",
+      "archive": "37ebb6e88869957907fa.zip",
+      "archive_sha256": "eb1b2b302046c07acccf38eb791e9846bf404ebaf7b93fd62a0aad2582b1e078"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_bertopic_summary.jsonl",
+      "bytes": 145492,
+      "sha256": "7982791e2cee94cd5e270aecb030652ee29338c481591e41c7d18ff0cb08c426",
+      "archive": "7982791e2cee94cd5e27.zip",
+      "archive_sha256": "4485433a9fbe023d8c4cd01454eb8bc0f3bf62217d97af6791038b339f154862"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_document_discover.jsonl",
+      "bytes": 139073,
+      "sha256": "6b9993fd622bdcd0ccea7ec6a8bece5b09c27a5803f362fd5b8e37222a0b5d5b",
+      "archive": "6b9993fd622bdcd0ccea.zip",
+      "archive_sha256": "40e200e021f2665301c8e9d66e638f99764e33457728dc81c2deaa316e17574c"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_document_judge.jsonl",
+      "bytes": 348223,
+      "sha256": "a7bb6c637a606a89df3f26c1dc425839aad6570ddcccd50a417a0e9184447342",
+      "archive": "a7bb6c637a606a89df3f.zip",
+      "archive_sha256": "2e640ad8a7e436973742c2ca07f2e6f349be38be1ae0503ea8b5ea519cee40d0"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_document_label.jsonl",
+      "bytes": 346944,
+      "sha256": "2810f7d321cefafdbfa7aa2b5180bbe9570b51d47f68497c455adbcf36f93903",
+      "archive": "2810f7d321cefafdbfa7.zip",
+      "archive_sha256": "e7e79bd8840a7efea74984c7897e5eb9955985318a97b71a065bb698384c4853"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_document_summary.jsonl",
+      "bytes": 57051,
+      "sha256": "f77e53dbe5d4afa62ffa8f2f4b7d6b128d7a44056411e2b95dbba7c264a7315b",
+      "archive": "f77e53dbe5d4afa62ffa.zip",
+      "archive_sha256": "2b2a0bf363f2ed8949d11c32764f19ab93f01a92d5b79ed18b80aaf7dcadde18"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_evidence_discover.jsonl",
+      "bytes": 28590,
+      "sha256": "8da4956b69891417bfb731f3cbddb9b55e63fba4914cf85f34b09d170ec2c822",
+      "archive": "8da4956b69891417bfb7.zip",
+      "archive_sha256": "ed9faedc696f26e8a82489707395d9f0755b08e538bab7350b7e81cd135ac1ac"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_evidence_judge.jsonl",
+      "bytes": 46041,
+      "sha256": "900b332b34ed16d34b7e6fc2e8613d52b459881e6aa20761ca07345982257364",
+      "archive": "900b332b34ed16d34b7e.zip",
+      "archive_sha256": "771573ad32b8b099371a9f9b3adfd11decd542c28c657b91a939d052b237cd24"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_evidence_label.jsonl",
+      "bytes": 44718,
+      "sha256": "2797e1e63d9bf4dc5235dc3fbb56c4496a0a66f5692657fc8ab350d1ca60b900",
+      "archive": "2797e1e63d9bf4dc5235.zip",
+      "archive_sha256": "991952d46622564ddc56c8396c59103b0b26a8a76712da795fc246670e72da2e"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_evidence_summary.jsonl",
+      "bytes": 60918,
+      "sha256": "864e2c0838b3c3190fbd50741cd29d53428d0cc8d2e9bb5a1759dc606fd5346a",
+      "archive": "864e2c0838b3c3190fbd.zip",
+      "archive_sha256": "d24e423fb2697e82450891f2473b3267788e32e86eab11efaecc9935f747eec7"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_segments_discover.jsonl",
+      "bytes": 42909,
+      "sha256": "2631ed283fee75faa16aafb95b6b8cfee1f0dfdc6bbe54c7427fd3d2a4709e2e",
+      "archive": "2631ed283fee75faa16a.zip",
+      "archive_sha256": "9b7a95b04af09ddff39995a9fcbb371a7a83b58f51253bf62abcca560117b79c"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_segments_judge.jsonl",
+      "bytes": 47709,
+      "sha256": "2a7bef6dcb7822270548c96938c947cfa4d6850eca563b91fb6e536454eeb9d6",
+      "archive": "2a7bef6dcb7822270548.zip",
+      "archive_sha256": "0878b75dc60a49c1055d6ad3b19bf354afc091d21ea316df87e351bce93ab22b"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_segments_label.jsonl",
+      "bytes": 46421,
+      "sha256": "5b74bb57d69afac87703f96d613f3408af09dddef24db83f74101c5c08e8afbf",
+      "archive": "5b74bb57d69afac87703.zip",
+      "archive_sha256": "d5edfbe0468343c9082149b8937b2925298032cbf7b491ff1ca30c7725ad3315"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/semantic_segments_summary.jsonl",
+      "bytes": 59352,
+      "sha256": "69161e3f3202b7a7287680b4e0ac5a8e7bdd870e143a91803c95a96dae57023d",
+      "archive": "69161e3f3202b7a72876.zip",
+      "archive_sha256": "d4126a7ebf806e5ab070ae3f7d2f58b0fe1ab5f94f5b94f98990ae36f257f2d1"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/tfidf_document_discover.jsonl",
+      "bytes": 139073,
+      "sha256": "c5ed94d713e5b69e2297d9b14b2ffad1def0e8298ebb2c9f466c5d68877abb33",
+      "archive": "c5ed94d713e5b69e2297.zip",
+      "archive_sha256": "934eccaec204c72057e668839469918c21cc8363a5b3d47201860960cc9ce5c2"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/tfidf_document_judge.jsonl",
+      "bytes": 291854,
+      "sha256": "f5862ec2bb78eef04a78847cde95a4bfa45de2ac4147615415b3b877327514f5",
+      "archive": "f5862ec2bb78eef04a78.zip",
+      "archive_sha256": "6b2b49338578d6b1f46671b7728831a185a92105d9b24fe5ecfe49d2ded3ff09"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/tfidf_document_label.jsonl",
+      "bytes": 290570,
+      "sha256": "2ac0405db5abb8f954edf2c0dca6f1bb42a1ce79ece5e574b8e254c77f00a33e",
+      "archive": "2ac0405db5abb8f954ed.zip",
+      "archive_sha256": "11d3ed2061f3b6e7e111261874a55a5d5e00daba562ba444e5c69612c0abee77"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/llm_requests/tfidf_document_summary.jsonl",
+      "bytes": 49214,
+      "sha256": "5bcb17d7f6642a7ef4f7af7865c78283b3a885756abc26a4417f20ab832e9ff8",
+      "archive": "5bcb17d7f6642a7ef4f7.zip",
+      "archive_sha256": "d58ffa57f8d7af78dec79f6a2915db5c93a9b38077253fcffd4b0d132eb3d1e9"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/online/assignments.jsonl",
+      "bytes": 135128,
+      "sha256": "1890b7ed2ee0a22a0d51e737f0e49fbb49579beed74a05bbb89aab70eb05f952",
+      "archive": "1890b7ed2ee0a22a0d51.zip",
+      "archive_sha256": "d81c1b6dea72a1f1693c7ec8767c0f3e2c896abfe803747cdd9fa92488595f22"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/online/excluded_cross_boundary.jsonl",
+      "bytes": 134,
+      "sha256": "f40cf90ec3a8eb2d8232341e8ecc8a54d2732309faa5f05cb05e9d20365ad889",
+      "archive": "f40cf90ec3a8eb2d8232.zip",
+      "archive_sha256": "99ccdd5529d494fae80ef5c2cddc63aad941973c6717237f8351be6e21c2164f"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/prepared/actions.jsonl",
+      "bytes": 4780492,
+      "sha256": "d9a8969757f2fb3e788995a564f3d14b2c77c40438ad4b5c69c696db793103d5",
+      "archive": "d9a8969757f2fb3e7889.zip",
+      "archive_sha256": "7b01cc99f0152d7ac6af9f2837f71cb5626b99aecae467314cd3c92428e82b33"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/prepared/articles.jsonl",
+      "bytes": 14012065,
+      "sha256": "279eff3871cdab7f739ea8c0dedc9f99151249f385e541ebe0386c66bf372e35",
+      "archive": "279eff3871cdab7f739e.zip",
+      "archive_sha256": "d799a5e7b74fa8f41c47d8a298a742431578df6dfac2173d31a2190ffb8e365d"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/prepared/events.jsonl",
+      "bytes": 787732,
+      "sha256": "91d3655c973014a2698dcc02061e494b847cf0c10071e312ab2dead7d484692f",
+      "archive": "91d3655c973014a2698d.zip",
+      "archive_sha256": "b8bc38ada214034564a9053529d3930fec6c2f739f2b1cee7e4c35163d9ee500"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/review/PRIVATE_method_key.jsonl",
+      "bytes": 43920,
+      "sha256": "71eaf20f2c96ecb2e2e03532909837aee62f79e5e32ae577386b95f893567367",
+      "archive": "71eaf20f2c96ecb2e2e0.zip",
+      "archive_sha256": "b99a80f62ec547fe81ba1b29bd86202b0cb6e6613d53e9e731fa8b000628781f"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/review/blind_tasks.jsonl",
+      "bytes": 1446972,
+      "sha256": "c51ad104b28360832ed5c39ab1c04162788cf13558494ae63bee07ed43660be6",
+      "archive": "c51ad104b28360832ed5.zip",
+      "archive_sha256": "6655d73c576302bb167f9a714124b107407ac908764a7662ca5f5edf7b261f24"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/review/excluded_sample.jsonl",
+      "bytes": 128689,
+      "sha256": "daba8f8b3e8a3e8a364c68fbe682a4d66d208f636a1be6cbdde052ef8be7fa5b",
+      "archive": "daba8f8b3e8a3e8a364c.zip",
+      "archive_sha256": "a151ba8976652a48243a69ac59f43a0d6c7ea179a716858a8fa379e773e324a8"
+    },
+    {
+      "path": "02_文本分析/分析结果/主题分析_全量/review/gold_template.jsonl",
+      "bytes": 264260,
+      "sha256": "2b83a4585df46314cfe8c930ba07650107f13a019460a0e914f5ffd4de889e00",
+      "archive": "2b83a4585df46314cfe8.zip",
+      "archive_sha256": "bec168231059f7dc6b63381c8c5b8c04e37c444f591edcf82bc95e2f0f26dbe9"
+    },
+    {
+      "path": "03_预测与展示/运行结果/2fdb7e23455a2b5d/data/article_texts.jsonl",
+      "bytes": 122648692,
+      "sha256": "c2b803bd6d6efd122150d505ad121105b3b2a0a810422f4a4dbef5ebe2a9ab15",
+      "archive": "c2b803bd6d6efd122150.zip",
+      "archive_sha256": "f948aa25fc4c19b1ff7861fa69b428f0bb39e1eff5b8796910169915a2a34347"
+    },
+    {
+      "path": "03_预测与展示/运行结果/928d128c4c25ec61/data/article_texts.jsonl",
+      "bytes": 122648692,
+      "sha256": "c2b803bd6d6efd122150d505ad121105b3b2a0a810422f4a4dbef5ebe2a9ab15",
+      "archive": "c2b803bd6d6efd122150.zip",
+      "archive_sha256": "f948aa25fc4c19b1ff7861fa69b428f0bb39e1eff5b8796910169915a2a34347"
     },
     {
       "path": "03_预测与展示/运行结果/f29011f3260abc5c/data/article_texts.jsonl",

@@ -24,6 +24,12 @@ def run(base='http://127.0.0.1:8765'):
     graph=get('/v1/graph?source=USA&from=2024-01-01');assert 'coverage' in graph
     assert all(e['source']=='USA' and e['first_available_date']>='2024-01-01' for e in graph['edges'])
     pred=get('/v1/predictions');assert pred['items'] and all(r['risk_next30d'] is None for r in pred['items'])
+    counts=get('/v1/count-predictions?source=USA&target=CHN&phase=relief')
+    assert counts['items'] and all((r['source'],r['target'],r['phase'])==('USA','CHN','relief') for r in counts['items'])
+    selected=get('/v1/predictions?source=USA&target=CHN&as_of_date='+counts['as_of_date'])
+    assert len(selected['items'])==1
+    assert get('/v1/processing')['counts']['articles']==health['articles']
+    assert article['lineage']['doc_id']==evidence['doc_id']
     analysis=get('/v1/analysis');assert analysis['version']==health['data_version']
     assert get('/v1/topics')['items']
     assert len(get('/v1/graph?core7=true')['nodes'])==7
@@ -32,7 +38,7 @@ def run(base='http://127.0.0.1:8765'):
     with urlopen(base+'/',timeout=10) as response:assert '证据查询' in response.read().decode('utf-8')
     result={'passed':True,'actual_http':True,'events':health['events'],'articles':health['articles'],
             'data_version':health['data_version'],
-            'checked':['health','pagination','contract aliases','graph','event','article','UTF16 evidence','ranking','analysis','topics','core7 filter','400 validation','HTML'],
+            'checked':['health','pagination','contract aliases','graph','event','article','UTF16 evidence','ranking','count forecast filters','lineage','processing','analysis','topics','core7 filter','400 validation','HTML'],
             'browser_interaction_tested':False,'note':'This command checks HTTP; real browser checks are recorded separately in coursework/browser_acceptance.json.'}
     from research_completion.revised_release import active_predictions
     write_json(active_predictions()/'http_acceptance.json',result)

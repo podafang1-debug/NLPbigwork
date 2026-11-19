@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "data_version": "2fdb7e23455a2b5d",
+  "copied_files": 14105,
+  "ignored_inputs_absent_before_restore": true,
+  "source_checkout_line_endings": "LF",
+  "restore": {
+    "verified_files": 92,
+    "restored_files": 75,
+    "external_calls": 0
+  },
+  "idempotent_restore": true,
+  "stdlib_verify_and_store": true,
+  "offline_rebuild": true,
+  "version_unchanged": true,
+  "destination": "E:\\学习内容\\自然语言处理\\NLPbigwork\\tmp\\clean_checkout_20261119",
+  "scope": "Git delivery export; no .venv, .gpu_runtime or ignored local data copied.",
+  "http_browser_verified": true,
+  "service_site_packages_disabled": true
+}

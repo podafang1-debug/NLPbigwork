@@ -139,8 +139,14 @@ def rebuild_events(actions,texts,names):
     return events
 
 
+def text_fingerprint(path):
+    """Ignore platform newline differences in implementation/review identities."""
+    return digest(Path(path).read_bytes().replace(b"\r\n",b"\n"))
+
+
 def rebuild_features(actions,events,articles=()):
     pairs=defaultdict(list);outcomes=defaultdict(list);news=defaultdict(list)
+    article_lookup={a["doc_id"]:a for a in articles}
     for article in articles:
         if not article.get('temporal_eligible') or not article.get('available_date'):continue
         for pair in set(article.get('upstream_directed_pairs',[])):
@@ -173,6 +179,8 @@ def rebuild_features(actions,events,articles=()):
                     for ph in ['new_or_upgrade','preparation','relief','historical','context']:
                         row[f'{ph}_mentions_{window}d']=sum(a['phase']==ph for a in group)
                 tail=series[bisect.bisect_right(days,t-timedelta(days=30)):right]
+                row['reliable_action_mentions_30d']=sum(a['action']['confidence'] in {'high','medium'} and not a['action']['conditional_or_negated'] for a in tail)
+                row['supplement_action_mentions_30d']=sum('annotation_origin' in article_lookup.get(a['doc_id'],{}) for a in tail)
                 row['conditional_or_negated_mentions_30d']=sum(a['action']['conditional_or_negated'] for a in tail)
                 row['low_confidence_mentions_30d']=sum(a['action']['confidence']=='low' for a in tail)
                 for tool in tools:row[f'{tool}_mentions_30d']=sum(tool in a['action']['measure_types'] for a in tail)
@@ -202,7 +210,7 @@ def active_data():
         return folder
     pointer=HOME/'active.json'
     if not pointer.exists():raise FileNotFoundError('Current release is missing; run: python run.py rebuild')
-    info=read_json(pointer);folder=(ROOT/info['data_directory']).resolve()
+    info=read_json(pointer);folder=(ROOT/info['data_directory'].replace('\\','/')).resolve()
     if HOME.resolve() not in folder.parents:raise ValueError('Active data path leaves revised release root')
     manifest=read_json(folder.parent/'manifest.json')
     if manifest['version']!=info['version']:raise ValueError('Active release version mismatch')
@@ -215,7 +223,7 @@ def active_predictions():
     if STAGED_DATA.get() is not None:return active_data().parent/'ranking'
     pointer=HOME/'active.json'
     data=active_data()
-    folder=(ROOT/read_json(pointer)['ranking_directory']).resolve()
+    folder=(ROOT/read_json(pointer)['ranking_directory'].replace('\\','/')).resolve()
     if folder!=data.parent/'ranking':raise ValueError('Predictions must belong to the current release')
     return folder
 
@@ -231,9 +239,9 @@ def publish_release(data):
         # Reverify outputs now, rather than trusting an older acceptance receipt.
         from .coursework import verify
         verify()
-    pointer={'version':directory.name,'data_directory':str(data.relative_to(ROOT)),
-             'ranking_directory':str((directory/'ranking').relative_to(ROOT)),
-             'count_forecast_directory':str((directory/'count_forecast').relative_to(ROOT))}
+    pointer={'version':directory.name,'data_directory':data.relative_to(ROOT).as_posix(),
+             'ranking_directory':(directory/'ranking').relative_to(ROOT).as_posix(),
+             'count_forecast_directory':(directory/'count_forecast').relative_to(ROOT).as_posix()}
     with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=HOME,suffix='.json',delete=False) as stream:
         import json
         json.dump(pointer,stream,ensure_ascii=False,indent=2);temporary=Path(stream.name)
@@ -307,15 +315,17 @@ def build():
                     Path(__file__).with_name('full_corpus.py'),ROOT/'02_文本分析/topic_analysis/experiments.py',
                     ROOT/'02_文本分析/topic_analysis/models.py',ROOT/'02_文本分析/topic_analysis/corpus.py',ROOT/'run.py',
                     ROOT/'02_文本分析/topic_analysis/analysis.py',ROOT/'03_预测与展示/downstream/count_forecast.py',
-                    ROOT/'03_预测与展示/downstream/forecast.py']
-    pipeline_sha256={str(p.relative_to(ROOT)).replace('\\','/'):digest(p.read_bytes()) for p in pipeline_files}
+                    ROOT/'03_预测与展示/downstream/forecast.py',ROOT/'03_预测与展示/downstream/integration.py',
+                    ROOT/'03_预测与展示/downstream/contracts.py',Path(__file__).with_name('restoration.py'),
+                    Path(__file__).with_name('git_largefiles.py'),ROOT/'.gitattributes',ROOT/'03_预测与展示/downstream/server.py',ROOT/'03_预测与展示/downstream/index.html',ROOT/'03_预测与展示/downstream/coursework.js']
+    pipeline_sha256={str(p.relative_to(ROOT)).replace('\\','/'):text_fingerprint(p) for p in pipeline_files}
     review_files=[Path(__file__).with_name('policy_identity_overrides.json')]
     review_files+=list((ROOT/'02_文本分析/分析结果/研究框架补全/assistant_audit').glob('*.json'))
     review_files+=list((ROOT/'02_文本分析/分析结果/研究框架补全/assistant_audit').glob('*.jsonl'))
     review_files+=list((ROOT/'02_文本分析/分析结果/研究框架补全/attitudes').glob('*.jsonl'))
-    review_sha256={str(p.relative_to(ROOT)).replace('\\','/'):digest(p.read_bytes()) for p in sorted(review_files)}
-    supplement_sha256={str(p.relative_to(SUPPLEMENT)):digest(p.read_bytes()) for p in [SUPPLEMENT/'summary.json',SUPPLEMENT/'数据包/manifest.json',SUPPLEMENT/'candidates_remaining.jsonl',*sorted((SUPPLEMENT/'程序判别').glob('*.jsonl'))]}
-    version=digest([fingerprints,patches,doc39,sorted(relative_ids),pipeline_sha256,review_sha256,supplement_sha256,'full-corpus-v1'])[:16]
+    review_sha256={str(p.relative_to(ROOT)).replace('\\','/'):text_fingerprint(p) for p in sorted(review_files)}
+    supplement_sha256={str(p.relative_to(SUPPLEMENT)).replace('\\','/'):text_fingerprint(p) for p in [SUPPLEMENT/'summary.json',SUPPLEMENT/'数据包/manifest.json',SUPPLEMENT/'candidates_remaining.jsonl',*sorted((SUPPLEMENT/'程序判别').glob('*.jsonl'))]}
+    version=digest([fingerprints,patches,doc39,sorted(relative_ids),pipeline_sha256,review_sha256,supplement_sha256,'integrated-full-corpus-v2'])[:16]
     directory=HOME/version;data=directory/'data';data.mkdir(parents=True,exist_ok=True)
     if (directory/'coursework/program_acceptance.json').exists():
         # Re-running identical code/inputs must not truncate a published dataset.
@@ -336,6 +346,16 @@ def build():
         record['coursework_data_version']=version
         record['coursework_review_source']='AI辅助审核与原始模型标注，未冒称真人逐条标注'
     write_jsonl(data/'annotations.jsonl',annotations)
+    supplement_doc_ids={r['doc_id'] for r in supplement_annotations}
+    write_jsonl(data/'lineage.jsonl',({'doc_id':a['doc_id'],
+        'upstream_event_ids':a.get('upstream_event_ids',[]),
+        'upstream_directed_pairs':a.get('upstream_directed_pairs',[]),
+        'source_delivery':'02_文本分析/全量补标' if a['doc_id'] in supplement_doc_ids else '02_文本分析/原始抽取/交付包',
+        'annotation_origin':a.get('annotation_origin',{'kind':'original_model_annotations_with_review_overrides'}),
+        'available_date':a['available_date'],'temporal_eligible':a['temporal_eligible'],
+        'actions':[{'action_id':x['action_id'],'event_id':x['event_id'],
+                    'graph_eligible':x['graph_eligible'],'exclusion_reasons':x.get('graph_exclusion_reasons',[])} for x in by_doc[a['doc_id']]]}
+        for a in articles))
     import shutil
     for name in ['source_article_coverage.jsonl','source_event_coverage.jsonl']:
         shutil.copyfile(SUPPLEMENT/'程序判别'/name,data/name)
@@ -348,7 +368,9 @@ def build():
     write_json(data/'feature_definitions.json',{
         'candidate_article_count':'Distinct fixed-pool candidate articles by upstream_directed_pairs and available_date, independent of extracted action presence. Upstream directions are retrieval metadata, not verified policy labels.',
         'action_article_count':'Distinct articles with analysis-eligible extracted actions for the directed country pair.',
-        'windows':'(as_of_date - window_days, as_of_date]; temporally eligible articles/actions only.'})
+        'windows':'(as_of_date - window_days, as_of_date]; temporally eligible articles/actions only.',
+        'reliable_action_mentions_30d':'High/medium confidence non-conditional analysis-eligible actions; not independent verified truth.',
+        'supplement_action_mentions_30d':'Actions from teammate supplement; source is not a confidence grade.'})
     positives=[{'event_id':e['event_id'],'imposer_country_iso3':e['source'],'target_country_iso3':e['target'],
         'target_scope':e['target_scope'],'event_date':e['label_date'],'date_basis':e['label_date_basis'],
         'first_available_date':e['first_available_date'],'strict_outcome_eligible':e['strict_outcome_eligible'],
@@ -357,16 +379,17 @@ def build():
     write_jsonl(directory/'applied_changes.jsonl',changes)
     from .full_corpus import reusable_topics
     topic_out=reusable_topics(data) or ROOT/'02_文本分析/分析结果/主题分析_全语料'/version
-    manifest={'version':version,'source_sha256':fingerprints,'pipeline_sha256':pipeline_sha256,'review_sha256':review_sha256,
+    supplement_doc_ids={r['doc_id'] for r in supplement_annotations}
+    manifest={'version':version,'fingerprint_schema':'normalized-text-v2','source_sha256':fingerprints,'pipeline_sha256':pipeline_sha256,'review_sha256':review_sha256,
         'supplement_sha256':supplement_sha256,'scope':'full_available_evidence',
-        'topic_directory':str(topic_out.relative_to(ROOT)),
+        'topic_directory':topic_out.relative_to(ROOT).as_posix(),
         'source_coverage':read_json(SUPPLEMENT/'summary.json'),
         'data_sha256':{p.name:digest(p.read_bytes()) for p in data.iterdir()},
         'counts':{'articles':len(articles),'actions':len(actions),'events':len(events),'features':len(features),
                   'changed_actions':len(changes),
                   'modified_existing_actions':sum(c['before'] is not None for c in changes),
                   'added_actions':sum(c['before'] is None for c in changes),
-                  'supplement_actions':7988,
+                  'supplement_actions':sum(a['doc_id'] in supplement_doc_ids for a in actions),
                   'strict_positive_events':sum(e['strict_outcome_eligible'] for e in positives)},
         'event_phases':dict(Counter(e['phase'] for e in events)),
         'boundary':'Versioned assistant-reviewed subset corrections, not exhaustive truth verification; unknown outcomes remain unlabeled.'}
