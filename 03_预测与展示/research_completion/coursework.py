@@ -109,7 +109,7 @@ def package(destination=None):
     data=active_data();version=data.parent.name
     target=Path(destination) if destination else ROOT/'程序交付/课程程序.zip'
     paths=[]
-    roots=['02_文本分析/topic_analysis','02_文本分析/research_completion','03_预测与展示/downstream','02_文本分析/原始抽取/交付包',
+    roots=['03_预测与展示/topic_analysis','03_预测与展示/research_completion','03_预测与展示/downstream','02_文本分析/原始抽取/交付包',
            '02_文本分析/分析结果/主题分析_全量','02_文本分析/分析结果/研究框架补全','02_文本分析/分析结果/上游接入核验',
            '01_数据准备/上游语料','02_文本分析/全量补标','02_文本分析/分析结果/主题分析_全语料','03_预测与展示/运行结果/'+version]
     omit={'__pycache__','.pytest_cache','.git','.venv','.gpu_runtime','reprepared'}

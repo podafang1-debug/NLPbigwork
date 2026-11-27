@@ -13,7 +13,7 @@ from topic_analysis.validation import validate
 
 class IntegrationTests(unittest.TestCase):
     def test_all_core_exports_and_evidence_variants(self):
-        cfg = configuration(ROOT / "02_文本分析/topic_analysis/config.json")
+        cfg = configuration(ROOT / "03_预测与展示/topic_analysis/config.json")
         with tempfile.TemporaryDirectory() as tmp:
             cfg.update(output=tmp, selected_k=3, k_values=[2, 3], seeds=[cfg["seed"]],
                        robustness_refits=False, min_group_size=2, bootstrap_repeats=5,

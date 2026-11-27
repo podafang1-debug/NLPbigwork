@@ -1,7 +1,11 @@
 # 第三步 预测与展示
 
+本目录还存放接续第二步原始交付编写的主题分析与全量处理程序。第二步保留队友交付和数据结果，程序统一由根目录`run.py`调用。
+
 |位置|作用|
 |---|---|
+|topic_analysis/|五种主题分析方法、来源核查及测试。|
+|research_completion/|全量语料衔接、审核修订、结果构建与版本管理。|
 |downstream/forecast.py|已知正例与未标记观测的排序实验。|
 |downstream/count_forecast.py|三阶段、三时间段、七方法的63组计数预测。|
 |downstream/server.py|本地只读接口。|

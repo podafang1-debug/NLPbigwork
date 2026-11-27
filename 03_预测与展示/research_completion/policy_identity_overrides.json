@@ -1,0 +1,11 @@
+[
+  {
+    "policy_id": "usa_can_tariff_pause_2025_02_03",
+    "basis": "Source-evidence review: the same US 30-day pause of threatened tariffs on Canada, reported on February 4 and 7. Product-scope descriptions differ; raw fields are preserved.",
+    "members": [
+      {"action_id": "act_47bfcc4cf816f324337d", "quote": "will suspend new tariffs on Mexican and Canadian imports for a month"},
+      {"action_id": "act_63e7fcbc4fa67529c36c", "quote": "agreeing to a 30-day pause"},
+      {"action_id": "act_c77d67046ceba2edba43", "quote": "30-day pause on threatened tariffs"}
+    ]
+  }
+]

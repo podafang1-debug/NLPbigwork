@@ -1,8 +1,0 @@
-[
- {"action_id":"act_cb0161002c24f929ff9b","set_tools":["financial_or_asset_freeze"],"reason":"CEIEC原文只明确资产冻结与交易限制，删除无源出口管制标签。"},
- {"action_id":"act_ffd86035aa376c2c7796","set_phase":"context","exclude_from_policy_count":true,"reason":"环球时报对稀土禁供的推测，不是中国政府正式威胁。"},
- {"action_id":"act_8d0395f9aa6a0a5f27a3","set_tools":["trade_restriction"],"reason":"澳5G建设准入排除，不是出口管制。"},
- {"action_id":"act_8fbb5dfaba64a4922a20","set_phase":"relief","set_action_type":"ease_or_exempt","set_is_new_or_upgrade":"no","reason":"reducing punishing tariffs明确降低关税，不能记new_or_upgrade。"},
- {"action_id":"act_c9f64a395c259e070f69","set_tools":["uncertain"],"exclude_from_strict_economic_count":true,"reason":"核合作豁免撤销未明确出口管制工具。"},
- {"action_id":"act_cc1327690e24d1c926d4","set_target_country_code":null,"set_target_scope":"unresolved","exclude_from_policy_count":true,"reason":"法院裁决解除对外国商品关税，不是USA→USA；具体外国目标未由该动作证据限定。"}
-]

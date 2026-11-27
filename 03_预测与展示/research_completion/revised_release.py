@@ -312,9 +312,9 @@ def build():
     pipeline_files=[Path(__file__),Path(__file__).with_name('coursework_data.py'),
                     Path(__file__).with_name('final_checks.py'),Path(__file__).with_name('coursework_analysis.py'),
                     Path(__file__).with_name('coursework.py'),
-                    Path(__file__).with_name('full_corpus.py'),ROOT/'02_文本分析/topic_analysis/experiments.py',
-                    ROOT/'02_文本分析/topic_analysis/models.py',ROOT/'02_文本分析/topic_analysis/corpus.py',ROOT/'run.py',
-                    ROOT/'02_文本分析/topic_analysis/analysis.py',ROOT/'03_预测与展示/downstream/count_forecast.py',
+                    Path(__file__).with_name('full_corpus.py'),ROOT/'03_预测与展示/topic_analysis/experiments.py',
+                    ROOT/'03_预测与展示/topic_analysis/models.py',ROOT/'03_预测与展示/topic_analysis/corpus.py',ROOT/'run.py',
+                    ROOT/'03_预测与展示/topic_analysis/analysis.py',ROOT/'03_预测与展示/downstream/count_forecast.py',
                     ROOT/'03_预测与展示/downstream/forecast.py',ROOT/'03_预测与展示/downstream/integration.py',
                     ROOT/'03_预测与展示/downstream/contracts.py',Path(__file__).with_name('restoration.py'),
                     Path(__file__).with_name('git_largefiles.py'),ROOT/'.gitattributes',ROOT/'03_预测与展示/downstream/server.py',ROOT/'03_预测与展示/downstream/index.html',ROOT/'03_预测与展示/downstream/coursework.js']

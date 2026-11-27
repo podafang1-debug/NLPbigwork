@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
-paths=[str(ROOT/'02_文本分析'),str(ROOT/'03_预测与展示')]
+paths=[str(ROOT/'03_预测与展示')]
 sys.path[:0]=paths
 os.environ['PYTHONPATH']=os.pathsep.join(paths+[os.environ.get('PYTHONPATH','')])
 
@@ -17,7 +17,7 @@ def main():
         return
     if command=='test':
         import unittest
-        suite=unittest.defaultTestLoader.discover(str(ROOT/'02_文本分析/topic_analysis/tests'))
+        suite=unittest.defaultTestLoader.discover(str(ROOT/'03_预测与展示/topic_analysis/tests'))
         result=unittest.TextTestRunner(verbosity=1).run(suite)
         raise SystemExit(not result.wasSuccessful())
     if command=='topics':

@@ -26,7 +26,7 @@ def topic_input_signature(data, portable=True):
     parameters={k:base[k] for k in ['model','model_revision','max_seq_length','seed','selected_k','segment_chars',
                                   'evidence_context_chars','min_cluster_size','mask_countries','experiments','max_features','svd_components']}
     parameters.update(scope='all-english-full-text-v1',torch_dtype='bfloat16')
-    implementations=[(name,digest((ROOT/'02_文本分析/topic_analysis'/name).read_bytes().replace(b'\r\n',b'\n') if portable else (ROOT/'02_文本分析/topic_analysis'/name).read_bytes())) for name in ['models.py','experiments.py','corpus.py']]
+    implementations=[(name,digest((ROOT/'03_预测与展示/topic_analysis'/name).read_bytes().replace(b'\r\n',b'\n') if portable else (ROOT/'03_预测与展示/topic_analysis'/name).read_bytes())) for name in ['models.py','experiments.py','corpus.py']]
     return digest([parameters,implementations,[(name,digest((data/name).read_bytes())) for name in ['articles.jsonl','article_texts.jsonl','policy_actions.jsonl']]])
 
 
